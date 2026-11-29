@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-11-29",
+    "title": "Arjantin 155 mm L/52 ATMOS'u CAESAR'a karşı 19,81 milyon dolarlık ekonomik farkla seçip ilk birliğini açıkladı fakat sözleşmeyi hâlâ imzalamadı, Reunert bünyesindeki Dynateq 20–30 mm top taşıyabilen Rogue silah istasyonunu angajman katmanı yapan bütünleşik bir karşı-dron programı başlattı ve ABD Hava Kuvvetleri, mermi başına 500 bin dolar hedefli CAMP önleyicisi için SNC'ye 124 milyon dolarlık prototip sözleşmesi verdi",
+    "summary": "Günün üç ekseni var. Birincisi topçu: Arjantin Ordusu 155 mm L/52 ATMOS'u Mart 2024'te CAESAR'a karşı 19,81 milyon dolarlık ekonomik farkla seçti, 17 Kasım'da ilk birliği olarak Junín'deki 10. Topçu Grubu'nu açıkladı, ancak alım sözleşmesi hâlâ imzalanmadı ve hiçbir kaynakta ayrı bir 155 mm mühimmat kalemi, adedi ya da bedeli yok; aynı aile Brezilya'da 36 adetle seçilip sözleşme resmîleştirmesi Mayıs 2024'te durdurulmuş, Kolombiya'da 18 sistemlik ihtiyaç tanımlanmış durumda. İkincisi namlulu karşı-dron: Güney Afrika'daki Reunert grubuna bağlı Dynateq International, Reutech RSR610 radarı, elektro-optik sensör ve C2'yi Rogue uzaktan komutalı silah istasyonuyla birleştiren modüler bir karşı-dron programını Avrupa'daki bir silah istasyonu denemesinin ardından geliştirmeye aldı; istasyonun 7,62 ve 12,7 mm makineli tüfekler ile 20–30 mm toplar taşıyabildiği belirtiliyor ve daha önce 40 mm havada infilak eden mermiyle bir deneme yapıldığı aktarılıyor, fakat karşı-dron sistemi için efektör tipi, kalibre, mühimmat, müşteri ve bedel açıklanmadı ve kalem yalnızca ikincil bir aktarımdan teyit edilebildi. Üçüncüsü maliyet: ABD Hava Kuvvetleri, Counter Air Missile Program kapsamında SNC'ye Specter Aerospace ortaklığıyla 124 milyon dolarlık yerden atılan süpersonik önleyici prototip sözleşmesi verdi; programın Kasım 2025 ilanındaki hedefi mermi başına 500 bin doların altı ve en az 1.000, tam üretimde yılda 1.000–3.500 adet. Ayrıca Saab, Ukrayna Savunma Bakanlığı'yla Giraffe 1X hava gözetleme radarları için 450 milyon euroluk sözleşme imzaladı ve Polonya'da M1 Abrams ailesinin bakım-idamesine ilişkin çerçeve anlaşmanın 30 Kasım'da Poznań'da imzalanması bekleniyor; iki kalemde de mühimmat yok.",
+    "lead": "Arjantin Ordusu 155 mm L/52 ATMOS'u Mart 2024'te CAESAR'a karşı 19,81 milyon dolarlık ekonomik farkla seçti ve 17 Kasım…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Topçu",
+      "ATTİLA",
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Rakip",
+      "Polonya"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Arjantin'in ATMOS seçimi ve ilk birliği",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Dynateq'in Rogue silah istasyonlu karşı-dron programı",
+        "home": "rakip"
+      },
+      {
+        "id": "G3",
+        "label": "SNC'nin 124 milyon dolarlık CAMP prototip sözleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Saab'ın 450 milyon euroluk Giraffe 1X sözleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Polonya'da Abrams bakım-idame çerçeve anlaşması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Rheinmetall'in Ukrayna 155 mm tesisini bırakmayı değerlendirmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "ASELSAN ANTIDOT'un 10 bin uçuş saati",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Litvanya'nın 100 adetlik CV90 dilimi",
+        "home": "izleme"
+      },
+      {
+        "id": "G9",
+        "label": "Terra Drone'un Japonya'ya önleyici dron teslimi",
+        "home": "izleme"
+      },
+      {
+        "id": "G10",
+        "label": "Birleşik Krallık'ta haftada altı savunma sözleşmesi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-11-29.html"
+  },
+  {
     "date": "2026-11-28",
     "title": "Kuveyt'te bir hava savunma tesisine yapılan dron saldırısında 35 mm Skyguard radarlarının bakımını yapan iki İtalyan teknisyen öldü, Romanya 30 mm MK30-2/ABM toplu 66 ek Lynx KF41'i 738 milyon euroya sipariş etti ve beş NATO ülkesi 400'den fazla CV9035 MkIV için yaklaşık 6 milyar dolarlık ortak sözleşmeyi imzaladı",
     "summary": "Günün ağırlığı iki yerde: Körfez'de namlulu hava savunmanın bakım ve idame kalemiyle görünür hale gelmesi ve Avrupa'da orta kalibre namlulu katmanın iki büyük zırhlı araç siparişiyle genişlemesi. Kuveyt Savunma Bakanlığı 26 Kasım'da bir 'hayati tesise' dron saldırısı yapıldığını, dört kişinin enkaz parçalarından etkilendiğini ve Rheinmetall Italia'nın 35 mm Skyguard hava savunma radarlarının bakımını yapan iki İtalyan teknisyenin öldüğünü bildirdi; Kuveyt İran'ı sorumlu tutup büyükelçiyi çağırdı, İran sorumluluğu reddetti, saldıran dronun tipi ve hangi sistemin angaje ettiği açıklanmadı ve iddialar bağımsız olarak doğrulanmadı. Romanya Millî Savunma Bakanlığı, Mayıs 2026'daki 298 araçlık çerçeveyi tamamlayan 66 adet Lynx KF41'i yaklaşık 738 milyon euroya sipariş etti; araçlar Lance 2.0 kulesinde 30 mm MK30-2/ABM topu taşıyor, teslimler 2028'de başlayıp 2030'da bitecek ve mühimmat kaleme hiç girmedi. Beş NATO ülkesi — Finlandiya, Litvanya, Hollanda, Norveç ve İsveç — 400'den fazla CV9035 MkIV için yaklaşık 6 milyar dolarlık ortak çerçeveyi 27 Kasım'da Stockholm'de imzaladı; D serisi modüler kule 30/40 mm Bushmaster II ya da 35/50 mm Bushmaster III ile silahlandırılabiliyor, Finlandiya savunma bakanı araçların karşı-dron harekâtına da imkân vereceğini söyledi fakat hiçbir kaynakta mühimmat kalemi, adedi ya da havada infilak eden mermi geçmiyor. ABD ile İsrail ise yaklaşık 20 sistemle ilk kez İsrail'de ortak karşı-dron deneme kampanyası yürüttü; resmî sistem ve firma listesi ile sonuçlar yayımlanmadı.",
