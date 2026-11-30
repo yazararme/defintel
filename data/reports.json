@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "İsviçre seçmeni savunma malzemesi ihracatını silahlı çatışmadaki 36 ortak ülkeye açan yasa değişikliğini %54,29 ile onayladı, Birleşik Krallık karşı-dron lazeri DragonFire siparişini dörtten ikiye indirip konuşlanmayı 2028'e attı ve Harmattan AI, Fransız Silahlı Kuvvetleri'ne Gobi karşı-dron sistemini ilk siparişten iki aydan kısa sürede teslim etti",
+    "summary": "Günün ekseni efektör tercihi ve ihracat rejimi. İsviçre'de 29 Kasım'da yapılan referandumda savunma malzemesi yasası değişikliği %54,29'a %45,71 ile kabul edildi; değişiklik 27 AB ülkesi dahil 36 ortak ülkeye, bunlar silahlı çatışmanın tarafı olsa bile ihracat ruhsatı verilmesini mümkün kılıyor ve alıcının her durumda yeniden ihraç etmeme taahhüdü verme zorunluluğunu kaldırıyor; yürürlük tarihi açıklanmadı ve Ukrayna'ya doğrudan ihracat yasak kalıyor. Aynı gün iki kalem hard-kill katmanının yönünü gösterdi: Birleşik Krallık'ın Kraliyet Donanması için planladığı 1 milyar sterlinlik DragonFire lazer alımı yarıya indirilerek sistem sayısı dörtten ikiye düştü ve gemilere konuşlanma 2027'den en az 2028'e atıldı (ikincil kaynak, doğrulanmamış), buna karşılık Harmattan AI, DGA'nın Eylül 2026 siparişi üzerine Gobi karşı-dron sistemini iki aydan kısa sürede Fransız Silahlı Kuvvetleri'ne teslim etti; önleyici 2,5 kg ağırlığında, 21 kg'lık bir fırlatıcıdan atılıyor ve dronu çarpma ile etkisiz bırakıyor, hiçbir kalibre ya da mühimmat kalemi anılmıyor. Dolanan mühimmat tarafında Tayvan sipariş ettiği 291 Altius-600M'in tamamını teslim aldı ve 2032'ye kadar 33,08 milyar TWD (yaklaşık 1 milyar dolar) bütçeyle 2.032 Altius daha almayı planlıyor. Rheinmetall'in Ukrayna'daki 155 mm tesisi iki yayında genel müdürün yatırımcı günü beyanıyla doğrulandı fakat nihai karar hâlâ açıklanmadı; yıllık 250.000 mermi kapasitesi ve %51/49 ortaklık yapısı kayda geçti. Malezya'nın MERAD ihalesine ilişkin arka plan kalemi, 1,9 milyar ringitlik programda ayrı bir kısa menzil ya da karşı-dron kaleminin tarif edilmediğini gösteriyor.",
+    "lead": "İsviçre seçmeni 29 Kasım'da savunma malzemesi yasası değişikliğini %54,29'a %45,71 ile onaylayarak silahlı çatışmanın t…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Dolanan Mühimmat",
+      "Regülasyon",
+      "Rakip",
+      "Malezya"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "İsviçre savunma malzemesi yasası referandumu",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Birleşik Krallık'ın DragonFire siparişini yarıya indirmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Harmattan AI'nın Fransa'ya Gobi teslimi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Tayvan'ın 2.032 adetlik Altius planı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Rheinmetall'in Ukrayna 155 mm tesisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "ABD Donanması'nın 82 ek Lionfish siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Lockheed Martin'in Ottawa'da ExLS üretimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Robin Radar'ın Las Vegas Grand Prix görevi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Malezya MERAD ihalesi",
+        "home": "izleme"
+      },
+      {
+        "id": "G10",
+        "label": "Slovakya'nın araç üstü 120 mm havanı",
+        "home": "izleme"
+      },
+      {
+        "id": "G11",
+        "label": "Harimau Shakti 2026 karşı-dron eğitimi",
+        "home": "izleme"
+      },
+      {
+        "id": "G12",
+        "label": "Romanya'nın Lynx KF41 dilimini öne çekmesi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-11-30.html"
+  },
+  {
     "date": "2026-11-29",
     "title": "Arjantin 155 mm L/52 ATMOS'u CAESAR'a karşı 19,81 milyon dolarlık ekonomik farkla seçip ilk birliğini açıkladı fakat sözleşmeyi hâlâ imzalamadı, Reunert bünyesindeki Dynateq 20–30 mm top taşıyabilen Rogue silah istasyonunu angajman katmanı yapan bütünleşik bir karşı-dron programı başlattı ve ABD Hava Kuvvetleri, mermi başına 500 bin dolar hedefli CAMP önleyicisi için SNC'ye 124 milyon dolarlık prototip sözleşmesi verdi",
     "summary": "Günün üç ekseni var. Birincisi topçu: Arjantin Ordusu 155 mm L/52 ATMOS'u Mart 2024'te CAESAR'a karşı 19,81 milyon dolarlık ekonomik farkla seçti, 17 Kasım'da ilk birliği olarak Junín'deki 10. Topçu Grubu'nu açıkladı, ancak alım sözleşmesi hâlâ imzalanmadı ve hiçbir kaynakta ayrı bir 155 mm mühimmat kalemi, adedi ya da bedeli yok; aynı aile Brezilya'da 36 adetle seçilip sözleşme resmîleştirmesi Mayıs 2024'te durdurulmuş, Kolombiya'da 18 sistemlik ihtiyaç tanımlanmış durumda. İkincisi namlulu karşı-dron: Güney Afrika'daki Reunert grubuna bağlı Dynateq International, Reutech RSR610 radarı, elektro-optik sensör ve C2'yi Rogue uzaktan komutalı silah istasyonuyla birleştiren modüler bir karşı-dron programını Avrupa'daki bir silah istasyonu denemesinin ardından geliştirmeye aldı; istasyonun 7,62 ve 12,7 mm makineli tüfekler ile 20–30 mm toplar taşıyabildiği belirtiliyor ve daha önce 40 mm havada infilak eden mermiyle bir deneme yapıldığı aktarılıyor, fakat karşı-dron sistemi için efektör tipi, kalibre, mühimmat, müşteri ve bedel açıklanmadı ve kalem yalnızca ikincil bir aktarımdan teyit edilebildi. Üçüncüsü maliyet: ABD Hava Kuvvetleri, Counter Air Missile Program kapsamında SNC'ye Specter Aerospace ortaklığıyla 124 milyon dolarlık yerden atılan süpersonik önleyici prototip sözleşmesi verdi; programın Kasım 2025 ilanındaki hedefi mermi başına 500 bin doların altı ve en az 1.000, tam üretimde yılda 1.000–3.500 adet. Ayrıca Saab, Ukrayna Savunma Bakanlığı'yla Giraffe 1X hava gözetleme radarları için 450 milyon euroluk sözleşme imzaladı ve Polonya'da M1 Abrams ailesinin bakım-idamesine ilişkin çerçeve anlaşmanın 30 Kasım'da Poznań'da imzalanması bekleniyor; iki kalemde de mühimmat yok.",
