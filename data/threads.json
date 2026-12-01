@@ -1,5 +1,30 @@
 [
  {
+  "id": "drdo-20-mm-top-projesi",
+  "name": "DRDO 20 mm top projesi",
+  "son_hareket": "2026-12-01"
+ },
+ {
+  "id": "armory-shield-surge-uretimi",
+  "name": "Armory Shield SURGE üretimi",
+  "son_hareket": "2026-12-01"
+ },
+ {
+  "id": "terra-b1-in-atla-alimi",
+  "name": "Terra B1'in ATLA alımı",
+  "son_hareket": "2026-12-01"
+ },
+ {
+  "id": "moldova-nin-quantum-systems-siparisi",
+  "name": "Moldova'nın Quantum Systems siparişi",
+  "son_hareket": "2026-12-01"
+ },
+ {
+  "id": "oraqon-optik-radari",
+  "name": "Oraqon optik radarı",
+  "son_hareket": "2026-12-01"
+ },
+ {
   "id": "malezya-merad-ihalesi",
   "name": "Malezya MERAD ihalesi",
   "son_hareket": "2026-11-30"

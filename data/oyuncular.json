@@ -146,7 +146,7 @@
    }
   ],
   "son": "2026-11-30",
-  "sayi_30g": 15
+  "sayi_30g": 14
  },
  "nammo": {
   "ad": "Nammo",
@@ -343,6 +343,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-01",
+    "u": "/reports/2026-12-01.html#g1"
+   },
+   {
     "g": "2026-11-29",
     "u": "/reports/2026-11-29.html#g1"
    },
@@ -383,8 +387,8 @@
     "u": "/reports/2026-10-01.html#g11"
    }
   ],
-  "son": "2026-11-29",
-  "sayi_30g": 4
+  "son": "2026-12-01",
+  "sayi_30g": 5
  },
  "hanwha": {
   "ad": "Hanwha",
@@ -957,7 +961,7 @@
    }
   ],
   "son": "2026-11-18",
-  "sayi_30g": 4
+  "sayi_30g": 3
  },
  "saab": {
   "ad": "Saab",
@@ -1123,7 +1127,7 @@
    }
   ],
   "son": "2026-11-16",
-  "sayi_30g": 2
+  "sayi_30g": 1
  },
  "iai": {
   "ad": "Israel Aerospace Industries",
@@ -1156,6 +1160,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-01",
+    "u": "/reports/2026-12-01.html#g9"
+   },
+   {
     "g": "2026-11-20",
     "u": "/reports/2026-11-20.html#g9"
    },
@@ -1168,8 +1176,8 @@
     "u": "/reports/2026-09-23.html#g8"
    }
   ],
-  "son": "2026-11-20",
-  "sayi_30g": 2
+  "son": "2026-12-01",
+  "sayi_30g": 3
  },
  "anduril": {
   "ad": "Anduril",
@@ -1285,12 +1293,16 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-01",
+    "u": "/reports/2026-12-01.html#g7"
+   },
+   {
     "g": "2026-10-01",
     "u": "/reports/2026-10-01.html#g2"
    }
   ],
-  "son": "2026-10-01",
-  "sayi_30g": 0
+  "son": "2026-12-01",
+  "sayi_30g": 1
  },
  "weibel": {
   "ad": "Weibel",
@@ -1319,6 +1331,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-01",
+    "u": "/reports/2026-12-01.html#g10"
+   },
+   {
     "g": "2026-11-13",
     "u": "/reports/2026-11-13.html#g12"
    },
@@ -1335,8 +1351,8 @@
     "u": "/reports/2026-09-28.html#g6"
    }
   ],
-  "son": "2026-11-13",
-  "sayi_30g": 3
+  "son": "2026-12-01",
+  "sayi_30g": 4
  },
  "tata": {
   "ad": "Tata Advanced Systems",
@@ -1531,6 +1547,10 @@
    "hava_savunma"
   ],
   "gunler": [
+   {
+    "g": "2026-12-01",
+    "u": "/haberler/2026-12-01.html?q=Aselsan"
+   },
    {
     "g": "2026-11-30",
     "u": "/haberler/2026-11-30.html?q=Aselsan"
@@ -1756,8 +1776,8 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-11-30",
-  "sayi_30g": 26
+  "son": "2026-12-01",
+  "sayi_30g": 27
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -1844,7 +1864,7 @@
    }
   ],
   "son": "2026-11-26",
-  "sayi_30g": 8
+  "sayi_30g": 7
  },
  "repkon": {
   "ad": "Repkon",
@@ -1948,6 +1968,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-01",
+    "u": "/haberler/2026-12-01.html?q=Baykar"
+   },
    {
     "g": "2026-11-30",
     "u": "/haberler/2026-11-30.html?q=Baykar"
@@ -2065,7 +2089,7 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-11-30",
+  "son": "2026-12-01",
   "sayi_30g": 14
  },
  "tusas": {
@@ -2122,6 +2146,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-01",
+    "u": "/haberler/2026-12-01.html?q=Havelsan"
+   },
    {
     "g": "2026-11-30",
     "u": "/haberler/2026-11-30.html?q=Havelsan"
@@ -2247,8 +2275,8 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-11-30",
-  "sayi_30g": 13
+  "son": "2026-12-01",
+  "sayi_30g": 14
  },
  "stm": {
   "ad": "STM",
@@ -2403,6 +2431,10 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-01",
+    "u": "/haberler/2026-12-01.html?q=Otokar"
+   },
+   {
     "g": "2026-11-30",
     "u": "/haberler/2026-11-30.html?q=Otokar"
    },
@@ -2451,8 +2483,8 @@
     "u": "/haberler/2026-09-19.html?q=Otokar"
    }
   ],
-  "son": "2026-11-30",
-  "sayi_30g": 5
+  "son": "2026-12-01",
+  "sayi_30g": 6
  },
  "bmc": {
   "ad": "BMC",
