@@ -1,5 +1,101 @@
 [
   {
+    "date": "2026-12-02",
+    "title": "ABD'nin dört eski tipin yerine geçecek M1147 120 mm tank mermisinde teslim takvimine bağlı 11.947 merminin yalnızca 180'ini aldığı ve programlanabilir fünyenin güvenilirlik şartlarını karşılamadığı müfettişlik raporuyla kayda geçti, Northrop 155 mm M1128 taban kanamalı barut tanesi için otomatik üretim süreci geliştirme ödülü aldı ve Malezya'nın Türkiye'de inşa edilen üç korvetinin 76 mm ve 30 mm toplu silah donanımı parlamento yanıtıyla belgelendi",
+    "summary": "Günün ekseni mühimmatın kendisi ve namlulu katmanın geri dönüşü. ABD'de M1147 120 mm tank mermisinde üretim yıllarca geriye düştü — 28 Temmuz 2026 itibarıyla takvime bağlı 11.947 merminin yalnızca 180'i (%1,5) teslim edildi, programlanabilir fünye 2018'de kabul denemelerinde başarısız oldu, bazı mermilerde kapsül kaçağı bulundu ve müfettişlik Savunma Bakanlığı'nın 120 mm tank mühimmatında toplam ihtiyaca ulaşamayabileceğini yazdı; mermi artık üretilmeyen dört eski tipin yerine geçecekti ve üretici tek kaynak durumunda. Aynı gün Northrop Grumman 155 mm M1128 menzil uzatan taban kanamalı barut tanesi için yüksek hacimli otomatik üretim süreci geliştirmek üzere ABD Ordusu'ndan ödül aldı — bedel ve takvim açıklanmadı, gerekçe döküp kürleme yöntemini aşmak ve ikinci bir yerli kaynak eklemek olarak veriliyor — ve Malezya'nın Türkiye'de inşa edilen üç Ada sınıfı korvetinin 15 Kasım itibarıyla %69 ilerlemeyle hedefin 8,3 puan önünde olduğu, teslimlerin Ekim–Aralık 2027'ye düştüğü ve gemilerin 76 mm ana top ile 30 mm ikincil topla donatıldığı parlamento yanıtıyla kayda geçti, ancak top modeli ve üreticisi yazılmadı. Körfez'de Naval Group'un sesiyle yazılmış bir savunu metni hava savunmayı füze esaslı deniz katmanına taşımayı önerdi ve hiçbir namlulu yakın savunma kalemi anmadı, IAI hava savunma radarlarını hassas güdümlü saldırı altında çalışır tutmayı amaçlayan Radar Guard'ı tanıttı ve Robin Radar Pentagon'un JIATF-401 karşı-dron pazar yerine katıldı — katalogda mühimmat ve namlulu efektör kategorisi hâlâ yok.",
+    "lead": "ABD'de M1147 120 mm tank mermisinde yüklenici, 28 Temmuz 2026 itibarıyla teslim takvimine bağlı 11.947 merminin yalnızc…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "Barut ve Patlayıcı",
+      "Topçu",
+      "C-UAS",
+      "Deniz Sistemleri",
+      "Malezya",
+      "Körfez",
+      "ABD"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "M1147 AMP 120 mm tank mermisinin üretim gecikmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Northrop'un M1128 155 mm barut üretim süreci ödülü",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Malezya'nın üç Ada sınıfı korvetinin silah donanımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Naval Group'un Körfez'de deniz esaslı hava savunma savı",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "IAI Radar Guard",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Robin Radar'ın JIATF-401 pazar yerine katılması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "ASELSAN–ASMAR KAUX insansız deniz aracı",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "ASELSAN SMASH 30 deniz topu",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Nordic Air Defence K200 önleyicisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "FTC'nin Northrop roket motoru kararını değiştirmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "Hindistan'da mikro-önleyici değerlendirmesi",
+        "home": "izleme"
+      },
+      {
+        "id": "G12",
+        "label": "Birleşik Krallık'ta obüs yedek parça krizi",
+        "home": "izleme"
+      },
+      {
+        "id": "G13",
+        "label": "Nijerya Hava Kuvvetleri'ne ABD mühimmat sevkiyatı",
+        "home": "izleme"
+      },
+      {
+        "id": "G14",
+        "label": "RAF Lakenheath'te izinsiz dron faaliyeti",
+        "home": "izleme"
+      },
+      {
+        "id": "G15",
+        "label": "Almanya'nın Moldova önleyicilerini finanse etmesi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-02.html"
+  },
+  {
     "date": "2026-12-01",
     "title": "Elbit karşı-dron angajmanında gereken mermi sayısını düşürdüğünü söylediği 30 x 173 mm yakınlık fünyeli Skyburst mermisini canlı gösterimde sergiledi, SWEBAL 1998'den bu yana İsveç'in ilk büyük ölçekli TNT hattı öncesinde uzun vadeli tedarik anlaşması imzaladı ve ABD Savunma Bakanlığı yönettiği 25.000'den fazla mühimmat deposu için milyar dolarlık onarım ihtiyacını ölçmeye başladı",
     "summary": "Günün ekseni mühimmatın kendisi. Elbit Systems, Iron Hawk otonom önleyicisini tanıttığı canlı karşı-dron gösteriminde 30 x 173 mm yüksek infilaklı yakınlık fünyeli Skyburst mermisini sergiledi ve merminin bir dronu düşürmek için gereken atış sayısını azalttığını bildirdi; mermiyi hangi silahın attığı, gösterimin tarihi ve yeri, müşteri, adet ve mermi başına maliyet açıklanmadı, kalem firma beyanına dayanıyor. Enerjetik malzeme tarafında SWEBAL, Nora'da yılda 4.000 tonu aşan kapasiteyle 2028'de tam üretim hedeflediği tesis öncesinde dron mühimmatı üreticisi ABX Dynamics'le uzun vadeli TNT tedarik anlaşması imzaladı; bu, Nobelkrut'un Karlskoga tesisinin 1998'de kapanmasından bu yana İsveç'teki ilk büyük ölçekli TNT üretimi olacak, tonaj ve bedel açıklanmadı ve hiçbir kalibre ya da mermi tipi anılmadı. Tedarik yolu tarafında DroneShield, Pentagon'un JIATF-401 karşı-dron pazar yerinden birkaç milyon dolarlık sipariş aldığını bildirdi; pazar yerinin toplamı Ağustos başında 21 milyon dolar, firmaya Eylül'de verilen IDIQ tavanı 500 milyon dolar ve müttefik alıcılar Ordu'nun FMS hızlı şeridiyle aynı kataloğa bağlanıyor. ABD Savunma Bakanlığı 27 Kasım'da yönettiği 25.000'den fazla mühimmat deposunun onarım ve yenilenmesi için bilgi talebi yayımladı ve ihtiyacı milyar dolarlık bir birikmiş iş olarak tarif etti; topçu mermisi, barut ve dökme patlayıcı gerekçeler arasında adlandırılmadı. Körfez'de EDGE Group uçuş denemelerini tamamladığı SHAHEEN otonom karşı-dron önleyicisini tanıttı, imha yöntemini ve hiçbir performans rakamını vermedi. Polonya'da 29 Kasım raporunda beklenen imza gerçekleşti: WZM ile 2. Bölge Lojistik Üssü, M1A1 FEP ve M1A2 SEPv3 tanklarının onarım, muayene ve servisi için tahmini 5 milyar zlotilik 10 yıllık çerçeve anlaşmasını 30 Kasım'da Poznań'da imzaladı ve mühimmat kalemi yine çerçevenin dışında kaldı.",
