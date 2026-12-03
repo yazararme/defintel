@@ -1,5 +1,30 @@
 [
  {
+  "id": "f-35-satisinin-s-400-kosuluna-baglanmasi",
+  "name": "F-35 satışının S-400 koşuluna bağlanması",
+  "son_hareket": "2026-12-03"
+ },
+ {
+  "id": "kuveyt-teki-dron-saldirisinin-hava-savunmayi-ast",
+  "name": "Kuveyt'teki dron saldırısının hava savunmayı aştığı iddiası",
+  "son_hareket": "2026-12-03"
+ },
+ {
+  "id": "cin-de-tank-topundan-atilan-dron",
+  "name": "Çin'de tank topundan atılan dron",
+  "son_hareket": "2026-12-03"
+ },
+ {
+  "id": "mku-nun-drdo-karsi-dron-termal-kamera-siparisi",
+  "name": "MKU'nun DRDO karşı-dron termal kamera siparişi",
+  "son_hareket": "2026-12-03"
+ },
+ {
+  "id": "rusya-nin-17-kritik-hammadde-arama-programi",
+  "name": "Rusya'nın 17 kritik hammadde arama programı",
+  "son_hareket": "2026-12-03"
+ },
+ {
   "id": "hindistan-da-mikro-onleyici-degerlendirmesi",
   "name": "Hindistan'da mikro-önleyici değerlendirmesi",
   "son_hareket": "2026-12-02"

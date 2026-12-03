@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "Çek Cumhuriyeti ikinci tur AB SAFE kredisinden 2,32 milyar euro talep edip mühimmat alımını başvurunun kalemleri arasında adlandırdı, İtalya 120 mm toplu 20 Centauro II için 300 milyon euroluk onay istedi ve mühimmatı kapsam dışında bıraktı, Portekiz 60 milyon euroluk NASAMS alımını yalnızca füzeyle tanımladı",
+    "summary": "Günün ekseni mühimmat talebinin hangi para ve hangi menşe kuralıyla fiyatlanacağı. Çek Savunma Bakanlığı 30 Kasım'da AB'nin SAFE kredi düzeneğinin ikinci turuna 2,32 milyar euroluk bağlayıcı olmayan başvuru yaptı ve kalemler arasında hava ve dron savunması, CV90 araçları ile ordu için mühimmat alımını adlandırdı; düzeneğin şartları Avrupa tedariki, en az iki katılımcı ülke ve 2030 sonuna kadar teslim olarak veriliyor, ülke tahsislerini Avrupa Komisyonu'nun Aralık'ta belirlemesi bekleniyor ve kalem başına kırılım ile mühimmat alımının tutarı açıklanmadı. İtalya'da hükümet 20 ek Centauro II tekerlekli tank avcısı için 300 milyon euroluk programa parlamento onayı istedi; araçlar 120 mm/45 kalibre topla tanımlanıyor fakat paket yalnızca araç, 10 yıllık lojistik destek ve eğitimi kapsıyor, hiçbir mühimmat kalemi yok ve program 2030'da başlayıp 2035'te bitiyor. Portekiz'de Savunma Bakanı Nuno Melo'nun parlamento beyanına dayanan kalem 60 milyon euroluk NASAMS alımını 40 km'ye kadar menzille ve yalnızca füzeyle tarif ediyor, namlulu ya da karşı-dron katmanı anılmıyor, adet ve takvim verilmedi ve imzalanmış sözleşme bildirilmedi. Enerjetik malzeme tarafında Critical Materials Group ile Divergent yeni nesil mühimmat bileşenlerinde eklemeli imalat ve otomatik üretimi birleştirmek üzere keşif amaçlı bir ortaklık duyurdu; sözleşme, bedel, müşteri ve kalibre yok. Polonya'da ABD hükümeti PAC-3 füzeleri için Avrupa servis merkezinin Polonya'da kurulacağına dair yazılı teyidi gönderdi — kapsam yalnızca bakım ve onarım, hiçbir füze ya da mühimmat alımı yok ve onarım süresinin bir düzine aydan 2–3 aya düşmesi bekleniyor.",
+    "lead": "Çek Savunma Bakanlığı AB'nin SAFE düzeneğinin ikinci turuna 2,32 milyar euro (2,53 milyar dolar) talep eden bağlayıcı o…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "Barut ve Patlayıcı",
+      "Hava Savunma",
+      "C-UAS",
+      "AB",
+      "Savunma Bütçesi",
+      "Türkiye"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Çek Cumhuriyeti'nin AB SAFE ikinci tur başvurusu",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "İtalya'nın 20 ek Centauro II onay talebi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Portekiz'in NASAMS alım planı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Critical Materials Group – Divergent enerjetik ortaklığı",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "Polonya'da PAC-3 servis merkezi için ABD'nin yazılı kararı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Elbit ve Al Nasr'ın Fas'ta ortak holdingi",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "F-35 satışının S-400 koşuluna bağlanması",
+        "home": "izleme"
+      },
+      {
+        "id": "G8",
+        "label": "Kuveyt'teki dron saldırısının hava savunmayı aştığı iddiası",
+        "home": "izleme"
+      },
+      {
+        "id": "G9",
+        "label": "Çin'de tank topundan atılan dron",
+        "home": "izleme"
+      },
+      {
+        "id": "G10",
+        "label": "MKU'nun DRDO karşı-dron termal kamera siparişi",
+        "home": "izleme"
+      },
+      {
+        "id": "G11",
+        "label": "Rusya'nın 17 kritik hammadde arama programı",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-03.html"
+  },
+  {
     "date": "2026-12-02",
     "title": "ABD'nin dört eski tipin yerine geçecek M1147 120 mm tank mermisinde teslim takvimine bağlı 11.947 merminin yalnızca 180'ini aldığı ve programlanabilir fünyenin güvenilirlik şartlarını karşılamadığı müfettişlik raporuyla kayda geçti, Northrop 155 mm M1128 taban kanamalı barut tanesi için otomatik üretim süreci geliştirme ödülü aldı ve Malezya'nın Türkiye'de inşa edilen üç korvetinin 76 mm ve 30 mm toplu silah donanımı parlamento yanıtıyla belgelendi",
     "summary": "Günün ekseni mühimmatın kendisi ve namlulu katmanın geri dönüşü. ABD'de M1147 120 mm tank mermisinde üretim yıllarca geriye düştü — 28 Temmuz 2026 itibarıyla takvime bağlı 11.947 merminin yalnızca 180'i (%1,5) teslim edildi, programlanabilir fünye 2018'de kabul denemelerinde başarısız oldu, bazı mermilerde kapsül kaçağı bulundu ve müfettişlik Savunma Bakanlığı'nın 120 mm tank mühimmatında toplam ihtiyaca ulaşamayabileceğini yazdı; mermi artık üretilmeyen dört eski tipin yerine geçecekti ve üretici tek kaynak durumunda. Aynı gün Northrop Grumman 155 mm M1128 menzil uzatan taban kanamalı barut tanesi için yüksek hacimli otomatik üretim süreci geliştirmek üzere ABD Ordusu'ndan ödül aldı — bedel ve takvim açıklanmadı, gerekçe döküp kürleme yöntemini aşmak ve ikinci bir yerli kaynak eklemek olarak veriliyor — ve Malezya'nın Türkiye'de inşa edilen üç Ada sınıfı korvetinin 15 Kasım itibarıyla %69 ilerlemeyle hedefin 8,3 puan önünde olduğu, teslimlerin Ekim–Aralık 2027'ye düştüğü ve gemilerin 76 mm ana top ile 30 mm ikincil topla donatıldığı parlamento yanıtıyla kayda geçti, ancak top modeli ve üreticisi yazılmadı. Körfez'de Naval Group'un sesiyle yazılmış bir savunu metni hava savunmayı füze esaslı deniz katmanına taşımayı önerdi ve hiçbir namlulu yakın savunma kalemi anmadı, IAI hava savunma radarlarını hassas güdümlü saldırı altında çalışır tutmayı amaçlayan Radar Guard'ı tanıttı ve Robin Radar Pentagon'un JIATF-401 karşı-dron pazar yerine katıldı — katalogda mühimmat ve namlulu efektör kategorisi hâlâ yok.",
