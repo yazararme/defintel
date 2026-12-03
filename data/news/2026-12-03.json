@@ -3,12 +3,12 @@
  "window_hours": 48,
  "scanned_sources": 66,
  "failed_sources": 9,
- "collected_items": 622,
- "unique_items": 620,
+ "collected_items": 625,
+ "unique_items": 623,
  "categories": {
   "C-UAS ve Hava Savunma": 66,
   "Deniz ve İnsansız Sistemler": 12,
-  "Genel Savunma Gündemi": 464,
+  "Genel Savunma Gündemi": 467,
   "Hafif Silah ve Mayın": 1,
   "Politika ve Regülasyon": 1,
   "Rakip Duyuruları": 23,
@@ -17,6 +17,58 @@
   "İhale ve Sözleşmeler": 26
  },
  "items": [
+  {
+   "title": "Chinese diplomat hails trilateral summit as major step toward new model of coordination",
+   "url": "https://tass.com/world/2228615",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Çinli Diplomat Üçlü Zirveyi Yeni Koordinasyon Modeline Doğru Önemli Bir Adım Olarak Selamladı",
+   "summary_scope": false
+  },
+  {
+   "title": "White House rejects reports that Trump is looking at replacing Pentagon chief",
+   "url": "https://tass.com/world/2228613",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Beyaz Saray Trump'ın Pentagon Başkanını Değiştirmeyi Düşündüğü Yönündeki Haberleri Reddetti",
+   "summary_scope": false
+  },
+  {
+   "title": "Saudi-led coalition shoots down Houthi ballistic missile over Riyadh",
+   "url": "https://tass.com/world/2228611",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Suudi Liderliğindeki Koalisyon Riyad Üzerinde Husi Balistik Füzesini Düşürdü",
+   "summary_scope": false
+  },
+  {
+   "title": "Europe unable to make any contribution to talks on Ukraine — Russian senator",
+   "url": "https://tass.com/politics/2228597",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Avrupa Ukrayna Görüşmelerine Hiçbir Katkı Sunamıyor — Rus Senatör",
+   "summary_scope": false
+  },
   {
    "title": "Kiev attacks passenger vehicles in Russia with West’s approval — expert",
    "url": "https://tass.com/politics/2228595",
@@ -41,6 +93,32 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Yeni Kompakt Balistik Füze, Çin'in İhracat Versiyonu J-10 Uçaklarına Büyük Güç Katabilir",
+   "summary_scope": false
+  },
+  {
+   "title": "ВС США потеряли около 70 беспилотников с начала конфликта с Ираном",
+   "url": "https://www.interfax.ru/world/1133016",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "ABD Silahlı Kuvvetleri İran'la Çatışmanın Başından Bu Yana Yaklaşık 70 Dron Kaybetti",
+   "summary_scope": false
+  },
+  {
+   "title": "В Иране заявили, что США задействуют до 20 истребителей для сопровождения судов",
+   "url": "https://www.interfax.ru/world/1133015",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "İran ABD'nin Gemilere Eşlik İçin 20'ye Kadar Avcı Uçağı Kullandığını Açıkladı",
    "summary_scope": false
   },
   {
@@ -96,6 +174,33 @@
    "summary_scope": false
   },
   {
+   "title": "Radar LCQ-776 China di Kemboja Berpotensi Jejak Pesawat di Thailand, Vietnam",
+   "url": "https://defencesecurityasia.com/radar-lcq-776-china-ream-kemboja/",
+   "source": "Defence Security Asia",
+   "country": "MY",
+   "lang": "ms",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Kamboçya'daki Çin Yapımı LCQ-776 Radarı Tayland ve Vietnam'daki Uçakları İzleyebilir",
+   "summary_scope": false
+  },
+  {
+   "title": "Trump says U.S. will lift ban on F-35 sales to Turkey once Ankara gives up Russian S-400 air defense systems",
+   "url": "https://defence-industry.eu/trump-says-u-s-will-lift-ban-on-f-35-sales-to-turkey-once-ankara-gives-up-russian-s-400-air-defense-systems/",
+   "source": "Defence Industry Europe",
+   "country": "EU",
+   "lang": "en",
+   "tier": "A",
+   "published": "2026-12-03",
+   "category": "C-UAS ve Hava Savunma",
+   "also": [],
+   "title_tr": "Trump: Ankara Rus S-400 Hava Savunma Sistemlerinden Vazgeçince ABD Türkiye'ye F-35 Satış Yasağını Kaldıracak",
+   "summary_scope": true,
+   "summary_tr": "Başkan Trump, 1 Aralık'ta Türkiye'nin Rus yapımı S-400 hava savunma sistemlerinden vazgeçmeyi kabul ettiğini ve bunun ardından ABD'nin F-35 satışına izin vereceğini söyledi; Türkiye, S-400 nedeniyle Temmuz 2019'da F-35 programından çıkarılmıştı. Savunma Bakanı Pete Hegseth, Trump karar vermeden önce S-400'lerin taşındığının doğrulanması gerektiğini belirtti; ayrıca 40 F-16'lık ayrı satış görüşmeleri sürüyor."
+  },
+  {
    "title": "Navi-madre e basi segrete: gli strascichi del blitz ucraino nel porto di Bengasi",
    "url": "https://www.analisidifesa.it/navi-madre-e-basi-segrete-gli-strascichi-del-blitz-ucraino-nel-porto-di-bengasi/",
    "source": "Analisi Difesa",
@@ -122,6 +227,32 @@
    "title_tr": "Romanya, Rheinmetall'den 66 Lynx Muharebe Aracı Daha Sipariş Etti",
    "summary_scope": true,
    "summary_tr": "Romanya Savunma Bakanlığı, çerçeve sözleşme kapsamında Rheinmetall'den yaklaşık 738 milyon avro değerinde 66 adet daha Lynx muharebe aracı sipariş etti. Mayıs 2026'da verilen çerçeve sözleşme toplam 298 aracı kapsıyor ve 232 adetlik ilk sipariş verilmişti; teslimatlar 2028'de başlayıp 2030'a kadar sürecek."
+  },
+  {
+   "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+   "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "QA",
+   "lang": "en",
+   "tier": "C",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Rubio Ukrayna Savaşının Yayılabileceği Uyarısını Yaparken NATO Nasıl Sürüklenebilir?",
+   "summary_scope": false
+  },
+  {
+   "title": "Iran war live: Houthi missile debris hits Riyadh office tower; four injured",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked?traffic_source=rss",
+   "source": "Al Jazeera",
+   "country": "QA",
+   "lang": "en",
+   "tier": "C",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "İran Savaşı Canlı: Husi Füze Enkazı Riyad'daki Ofis Kulesine Düştü; Dört Yaralı",
+   "summary_scope": false
   },
   {
    "title": "WEFLO Opens California Service Hub to Provide Local Support for U.S. Defense Drone Manufacturers",
@@ -590,6 +721,32 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Kızıldeniz'deki Son Derece Stratejik Ada Hava Üssünde Hangarlar Yerle Bir Edildi",
+   "summary_scope": false
+  },
+  {
+   "title": "Indian Navy seeks long-range drones that can take off vertically from ships, resist enemy jamming",
+   "url": "https://theprint.in/defence/indian-navy-seeks-long-range-drones-that-can-take-off-vertically-from-ships-resist-enemy-jamming/3115190/",
+   "source": "The Print — Defence",
+   "country": "IN",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-02",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Hindistan Deniz Kuvvetleri Gemilerden Dikey Kalkış Yapabilen ve Düşman Karıştırmasına Dayanıklı Uzun Menzilli Dron Arıyor",
+   "summary_scope": false
+  },
+  {
+   "title": "Jagannath Nayak new DRDO chief, Defence Secy keeps ministry R&D dept in first split of roles in 40+ yrs",
+   "url": "https://theprint.in/defence/jagannath-nayak-new-drdo-chief-defence-secy-keeps-ministry-rd-dept-in-first-split-of-roles-in-40-yrs/3115013/",
+   "source": "The Print — Defence",
+   "country": "IN",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-02",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Jagannath Nayak Yeni DRDO Başkanı, Savunma Sekreteri 40 Yılı Aşkın Sürede İlk Görev Ayrımında Bakanlığın Ar-Ge Dairesini Elinde Tutuyor",
    "summary_scope": false
   },
   {
@@ -1830,58 +1987,6 @@
    "summary_scope": false
   },
   {
-   "title": "Evidence of extraterrestrial life may be found within the next 10 years — RAS Academician",
-   "url": "https://tass.com/science/2228207",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Dünya Dışı Yaşamın Kanıtları Önümüzdeki 10 Yıl İçinde Bulunabilir — RAS Akademisyeni",
-   "summary_scope": false
-  },
-  {
-   "title": "Asteroids, comets biggest space threat to life on Earth — scientist",
-   "url": "https://tass.com/science/2228205",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Asteroitler ve Kuyruklu Yıldızlar Dünya'daki Yaşam İçin En Büyük Uzay Tehdidi — Bilim İnsanı",
-   "summary_scope": false
-  },
-  {
-   "title": "Fifteen judokas on Russia’s national team for 2026 Grand Slam Judo stage in Tokyo",
-   "url": "https://tass.com/sports/2228203",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Rusya Milli Takımından On Beş Judoka Tokyo'daki 2026 Grand Slam Judo Etabında",
-   "summary_scope": false
-  },
-  {
-   "title": "Minsk ready to build good neighborly relations with its Western neighbors — diplomat",
-   "url": "https://tass.com/world/2228201",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Minsk Batılı Komşularıyla İyi Komşuluk İlişkileri Kurmaya Hazır — Diplomat",
-   "summary_scope": false
-  },
-  {
    "title": "Steiner-Optik liefert Optronik für Länder im hohen Norden",
    "url": "https://soldat-und-technik.de/2026/12/ausruestung-bekleidung/50958/steiner/",
    "source": "Soldat und Technik",
@@ -1971,7 +2076,7 @@
    "summary_scope": false
   },
   {
-   "title": "North Korea’s Kim stops in Tianjin on way home from China state visit",
+   "title": "North Korean leader Kim tours Tianjin on final stop of China state visit",
    "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
    "source": "SCMP (Çin)",
    "country": "HK",
@@ -2874,32 +2979,6 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Gün Başından Beri Moskova'ya Yaklaşırken Düşürülen İHA Sayısı 54'e Yükseldi",
-   "summary_scope": false
-  },
-  {
-   "title": "Путин принял участие в новогодней акции \"Елка желаний\"",
-   "url": "https://www.interfax.ru/russia/1132991",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Putin Yılbaşı Etkinliği “Dilek Ağacı”na Katıldı",
-   "summary_scope": false
-  },
-  {
-   "title": "Аэропорт Шереметьево приостановил работу",
-   "url": "https://www.interfax.ru/russia/1132990",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Şeremetyevo Havalimanı Çalışmayı Durdurdu",
    "summary_scope": false
   },
   {
@@ -3833,7 +3912,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Huntington Woods Amazon Dronlarını Yasaklayamıyor, Bu Yüzden Opt-Out Başvurusunu Teşvik Ediyor",
-   "summary_scope": true,
+   "summary_scope": false,
    "summary_tr": "Michigan'ın Huntington Woods kentinde 20 Kasım'da bir Amazon MK30 teslimat dronu fiber optik kabloya takılıp bir garajın çatısına düştü; kent yöneticisi Andrew Pazuchowski, 2016 tarihli eyalet yasası ve FAA yetkisi nedeniyle kentin dron yasağı çıkaramayacağını belirterek karşı olan sakinlerden Amazon'dan dron teslimatını kapatmalarını istedi. Olayı FAA ve NTSB inceliyor; Amazon günde yaklaşık 6.000 paket teslim ettiğini ve olayların çok nadir olduğunu söylüyor."
   },
   {
@@ -5194,19 +5273,6 @@
    "summary_tr": "İspanyol özel kuvvetleri (SOMTU), AB'nin Operation ATALANTA kapsamında 1 Aralık'ta AB yaptırım listesindeki ve Rusya'nın gölge filosuyla bağlantılı olduğundan şüphelenilen Soufia 1 tankerine çıktı; operasyonun ilk Flag Verification Boarding'i olan bu çıkarmada geminin bayraksız olduğu doğrulandı. Gemide kargo yoktu ve 24 mürettebat bulunuyordu; sonraki adımlar bulgulara ve geçerli hukuki çerçeveye bağlı olup yaptırım veya varış limanının uyarılması gibi seçenekler arasında."
   },
   {
-   "title": "Patria and NestAI debut SWARMR, a European-built AI drone swarm designed to evolve after deployment",
-   "url": "https://defence-industry.eu/patria-and-nestai-debut-swarmr-a-european-built-ai-drone-swarm-designed-to-evolve-after-deployment/",
-   "source": "Defence Industry Europe",
-   "country": "EU",
-   "lang": "en",
-   "tier": "A",
-   "published": "2026-12-02",
-   "category": "C-UAS ve Hava Savunma",
-   "also": [],
-   "title_tr": "Patria ve NestAI, Konuşlandırma Sonrası Evrilmek Üzere Tasarlanan Avrupa Yapımı Yapay Zekâlı Dron Sürüsü SWARMR'ı Tanıttı",
-   "summary_scope": false
-  },
-  {
    "title": "Ukraine confirms Sapsan ballistic missile tested on Russia",
    "url": "https://defence-blog.com/ukraine-confirms-sapsan-ballistic-missile-tested-on-russia/",
    "source": "Defence Blog",
@@ -5616,7 +5682,7 @@
    "summary_scope": false
   },
   {
-   "title": "Trump administration clears Syria to receive military assistance",
+   "title": "Trump declares Syria eligible to receive US military aid",
    "url": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
    "source": "Al Jazeera",
    "country": "QA",
@@ -5921,19 +5987,6 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Yeni MH-60R/CG ABD Sahil Güvenlik Helikopteri Tanıtıldı (Güncellendi)",
-   "summary_scope": false
-  },
-  {
-   "title": "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
-   "url": "https://www.twz.com/air/yfq-42a-vengeance-fires-its-first-missile-and-did-it-from-its-weapons-bay",
-   "source": "The War Zone",
-   "country": "US",
-   "lang": "en",
-   "tier": "A",
-   "published": "2026-12-01",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "YFQ-42A Vengeance İlk Füzesini Ateşledi, Üstelik Silah Bölmesinden",
    "summary_scope": false
   },
   {
@@ -7702,19 +7755,6 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Fransa Filipinler'e Güney Çin Denizi Devriyeleri için İki Scorpène Denizaltısı Teklif Etti",
-   "summary_scope": false
-  },
-  {
-   "title": "JF-17 Pakistan Kekal Mendahului Tejas India Ketika Penghantaran Mk1A Tertangguh",
-   "url": "https://defencesecurityasia.com/jf-17-pakistan-tejas-mk1a-india-lewat/",
-   "source": "Defence Security Asia",
-   "country": "MY",
-   "lang": "ms",
-   "tier": "B",
-   "published": "2026-12-01",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Pakistan'ın JF-17'si, Mk1A Teslimatları Gecikirken Hindistan'ın Tejas'ının Önünde Kalmayı Sürdürüyor",
    "summary_scope": false
   },
   {
