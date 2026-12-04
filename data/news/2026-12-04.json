@@ -3,12 +3,12 @@
  "window_hours": 48,
  "scanned_sources": 66,
  "failed_sources": 9,
- "collected_items": 625,
- "unique_items": 621,
+ "collected_items": 628,
+ "unique_items": 624,
  "categories": {
-  "C-UAS ve Hava Savunma": 68,
-  "Deniz ve İnsansız Sistemler": 32,
-  "Genel Savunma Gündemi": 451,
+  "C-UAS ve Hava Savunma": 67,
+  "Deniz ve İnsansız Sistemler": 33,
+  "Genel Savunma Gündemi": 454,
   "Rakip Duyuruları": 24,
   "Tedarik Zinciri": 1,
   "Topçu ve Mühimmat": 19,
@@ -39,6 +39,97 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Karadan Fırlatılabilen Yarı Fiyatına JASSM Seyir Füzesi Tanıtıldı",
+   "summary_scope": false
+  },
+  {
+   "title": "US makes progress on European security framework topic — Kushner",
+   "url": "https://tass.com/world/2229353",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "ABD, Avrupa Güvenlik Çerçevesi Konusunda İlerleme Kaydetti — Kushner",
+   "summary_scope": false
+  },
+  {
+   "title": "USAID involved in 2014 Ukrainian state coup — US senator",
+   "url": "https://tass.com/world/2229351",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "USAID 2014 Ukrayna Devlet Darbesine Karıştı — ABD'li Senatör",
+   "summary_scope": false
+  },
+  {
+   "title": "Austria becomes safe haven for Ukrainian economic criminals — newspaper",
+   "url": "https://tass.com/world/2229349",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Avusturya, Ukraynalı Ekonomik Suçlular için Güvenli Liman Oldu — Gazete",
+   "summary_scope": false
+  },
+  {
+   "title": "Only AI, robots can resolve US national debt issue — Musk",
+   "url": "https://tass.com/world/2229347",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "ABD Ulusal Borç Sorununu Yalnızca Yapay Zeka ve Robotlar Çözebilir — Musk",
+   "summary_scope": false
+  },
+  {
+   "title": "Russian diplomat describes Europe’s warnings to Kiev as attempts to shield itself",
+   "url": "https://tass.com/politics/2229345",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Rus Diplomat, Avrupa'nın Kiev'e Yönelik Uyarılarını Kendini Koruma Girişimi Olarak Niteledi",
+   "summary_scope": false
+  },
+  {
+   "title": "Kiev troops shifted to non-discriminate attacks on civilian ships this summer — diplomat",
+   "url": "https://tass.com/society/2229343",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Kiev Güçleri Bu Yaz Sivil Gemilere Yönelik Ayrım Gözetmeyen Saldırılara Yöneldi — Diplomat",
+   "summary_scope": false
+  },
+  {
+   "title": "NATO’s plans to cut off Kaliningrad are 'playing with fire' - Kneissl",
+   "url": "https://tass.com/world/2229341",
+   "source": "TASS",
+   "country": "RU",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "NATO'nun Kaliningrad'ı Kesme Planları 'Ateşle Oynamak' - Kneissl",
    "summary_scope": false
   },
   {
@@ -94,6 +185,19 @@
    "summary_scope": false
   },
   {
+   "title": "A US$16 bag of fried dough twists offers a rare glimpse into Kim Jong-un’s marriage",
+   "url": "https://www.scmp.com/news/china/diplomacy/article/3376796/us16-bag-fried-dough-twists-offers-rare-glimpse-kim-jong-uns-marriage",
+   "source": "SCMP (Çin)",
+   "country": "HK",
+   "lang": "en",
+   "tier": "C",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "US$16'lık Kızarmış Hamur Bükümü Paketi, Kim Jong-un'un Evliliğine Nadir Bir Bakış Sunuyor",
+   "summary_scope": false
+  },
+  {
    "title": "China state media outlet criticises ‘simplistic’ denial of Harbin bathhouse rumour",
    "url": "https://www.scmp.com/news/china/politics/article/3376720/china-state-media-outlet-criticises-simplistic-denial-harbin-bathhouse-rumour",
    "source": "SCMP (Çin)",
@@ -104,6 +208,97 @@
    "category": "Genel Savunma Gündemi",
    "also": [],
    "title_tr": "Çin Devlet Medyası, Harbin Hamamı Söylentisinin 'Basitleştirilmiş' Yalanlanmasını Eleştirdi",
+   "summary_scope": false
+  },
+  {
+   "title": "РЖД обновили более 280 км пути в Восточной Сибири в 2026 году",
+   "url": "https://www.interfax.ru/russia/1133285",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "RZD 2026'da Doğu Sibirya'da 280 km'den Fazla Hattı Yeniledi",
+   "summary_scope": false
+  },
+  {
+   "title": "Рынки акций Европы закрылись без единой динамики в четверг",
+   "url": "https://www.interfax.ru/world/1133284",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Avrupa Hisse Senedi Piyasaları Perşembe Günü Karışık Seyirle Kapandı",
+   "summary_scope": false
+  },
+  {
+   "title": "Таджикистан и МВФ обсудили вопросы макроэкономической устойчивости и экономических реформ",
+   "url": "https://www.interfax.ru/world/1133282",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Tacikistan ve IMF Makroekonomik İstikrar ve Ekonomik Reformları Görüştü",
+   "summary_scope": false
+  },
+  {
+   "title": "Экипажи танков Т-90М сорвали усиление передовых позиций ВСУ в Запорожской области",
+   "url": "https://www.interfax.ru/russia/1133281",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "T-90M Tank Mürettebatları Ukrayna Silahlı Kuvvetleri'nin Zaporijya Bölgesi'ndeki İleri Mevzileri Takviye Etmesini Engelledi",
+   "summary_scope": false
+  },
+  {
+   "title": "Группировка \"Центр\" закрепилась на новых рубежах на днепропетровском направлении",
+   "url": "https://www.interfax.ru/russia/1133280",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "'Merkez' Grubu Dnipropetrovsk Yönünde Yeni Hatlara Yerleşti",
+   "summary_scope": false
+  },
+  {
+   "title": "Корабли РФ и Мьянмы отработали артиллерийские стрельбы на учении в Андаманском море",
+   "url": "https://www.interfax.ru/russia/1133279",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Rusya ve Myanmar Gemileri Andaman Denizi'ndeki Tatbikatta Topçu Atışı Yaptı",
+   "summary_scope": false
+  },
+  {
+   "title": "Российские военные за сутки уничтожили свыше 160 пунктов управления БПЛА ВСУ",
+   "url": "https://www.interfax.ru/russia/1133278",
+   "source": "Interfax",
+   "country": "RU",
+   "lang": "ru",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Rus Askerleri Bir Günde Ukrayna Silahlı Kuvvetleri'nin 160'tan Fazla İHA Komuta Noktasını İmha Etti",
    "summary_scope": false
   },
   {
@@ -159,6 +354,32 @@
    "summary_scope": false
   },
   {
+   "title": "Airbus Selects Paras Defence as Indian Partner to Manufacture Five Unmanned Aircraft Systems",
+   "url": "https://idrw.org/airbus-paras-defence-india-unmanned-aircraft-manufacturing-partnership/",
+   "source": "IDRW",
+   "country": "IN",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Airbus, Beş İnsansız Hava Aracı Sistemi Üretimi için Hintli Ortak Olarak Paras Defence'i Seçti",
+   "summary_scope": false
+  },
+  {
+   "title": "NASM-LR: What We Know About DRDO’s Potential Next Anti-Ship Missile",
+   "url": "https://idrw.org/drdo-nasm-lr-next-anti-ship-missile/",
+   "source": "IDRW",
+   "country": "IN",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "NASM-LR: DRDO'nun Olası Yeni Gemisavar Füzesi Hakkında Bildiklerimiz",
+   "summary_scope": false
+  },
+  {
    "title": "Indonesia Becomes Launch Customer of the Brand-New PC-21 Next Level Training System – To Be Unveiled in Early 2027",
    "url": "http://defense-studies.blogspot.com/2026/12/indonesia-becomes-launch-customer-of.html",
    "source": "Defense Studies",
@@ -211,6 +432,20 @@
    "title_tr": "L3Harris ve ABD Deniz Kuvvetleri İmalat Anlaşmasını Tomahawk Seyir Füzesi Harp Başlıklarını Kapsayacak Şekilde Genişletti",
    "summary_scope": true,
    "summary_tr": "L3Harris ve ABD Donanması, Raytheon'un Tomahawk seyir füzesi için unitary harp başlıklarının üretimini kapsayacak şekilde mevcut imalat anlaşmasını genişletti; anlaşma, NSWC Indian Head Division ile Mk 104 katı yakıtlı roket motoru üretimini artırma çalışmasının üzerine kuruluyor. L3Harris 30 yılı aşkın süredir Tomahawk üretimini destekliyor; genişleme füzenin harekât için hazır tutulmasına yardımcı olacak."
+  },
+  {
+   "title": "Larsen & Toubro to build two corvettes for the Indian Navy",
+   "url": "https://www.asianmilitaryreview.com/2026/12/larsen-toubro-to-build-two-corvettes-for-the-indian-navy-foc/",
+   "source": "Asian Military Review",
+   "country": "SG",
+   "lang": "en",
+   "tier": "B",
+   "published": "2026-12-04",
+   "category": "Deniz ve İnsansız Sistemler",
+   "also": [],
+   "title_tr": "Larsen & Toubro, Hindistan Deniz Kuvvetleri için İki Korvet İnşa Edecek",
+   "summary_scope": true,
+   "summary_tr": "Larsen & Toubro (L&T), Hindistan Savunma Bakanlığı'nın 2 Kasım 2026'da 538 milyar INR (5,9 milyar ABD doları) değerinde sekiz Yeni Nesil Korvet (NGC) için verdiği sözleşmeler kapsamında, GRSE'nin inşa edeceği beş geminin ikisini Kattupalli tersanesinde yapacak; L&T bunu 1 Aralık 2026'da duyurdu. Kalan üç gemiyi Goa Shipyard Limited inşa edecek; program, ortak tersanelerin rekabetçi süreçle seçildiği ilk Hindistan projesi."
   },
   {
    "title": "Drones for Medical Transport: Rome Hosts First Night Flight Under Real-World Urban Conditions Between Two Hospitals",
@@ -399,7 +634,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "IAI Katmanlı Hava Savunma/C-UAS Sistemi Radar Guard'ı Tanıttı",
-   "summary_scope": true,
+   "summary_scope": false,
    "summary_tr": "Israel Aerospace Industries (IAI), kritik radar varlıklarını anti-radyasyon füzeleri, uydu navigasyonuna dayalı ve elektro-optik güdümlü tehditlere karşı korumak için tasarlanan çok katmanlı Radar Guard sistemini tanıttı. Sistem, korunan radarın çevresine yerleştirilen taklit birimlerle 360 derece koruma sağlıyor; RF aldatma, GNSS karıştırma ve optik aldatma modüllerinden oluşuyor ve radarın kesintisiz yayın yapmasına imkân veriyor."
   },
   {
@@ -1827,97 +2062,6 @@
    "summary_scope": false
   },
   {
-   "title": "US places detained Russian journalist in immigration detention center near Washington DC",
-   "url": "https://tass.com/world/2228963",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "ABD Gözaltındaki Rus Gazeteciyi Washington DC Yakınındaki Göçmen Gözaltı Merkezine Yerleştirdi",
-   "summary_scope": false
-  },
-  {
-   "title": "US reviewing Arctic defense strategy — BBC",
-   "url": "https://tass.com/world/2228961",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "ABD Arktik Savunma Stratejisini Gözden Geçiriyor — BBC",
-   "summary_scope": false
-  },
-  {
-   "title": "Suspension of imports of certain Georgian beverages to Russia is temporary — diplomat",
-   "url": "https://tass.com/politics/2228953",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Bazı Gürcü İçeceklerinin Rusya'ya İthalatının Askıya Alınması Geçici — Diplomat",
-   "summary_scope": false
-  },
-  {
-   "title": "Gold price above $3,750 per Troy ounce — market data",
-   "url": "https://tass.com/economy/2228951",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Altın Fiyatı Troy Onsu Başına $3.750'nin Üzerinde — Piyasa Verileri",
-   "summary_scope": false
-  },
-  {
-   "title": "Putin, Pashinyan discussed in detail all Russian-Armenian projects — Kremlin",
-   "url": "https://tass.com/politics/2228945",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Putin ile Pashinyan Tüm Rus-Ermeni Projelerini Ayrıntılı Olarak Görüştü — Kremlin",
-   "summary_scope": false
-  },
-  {
-   "title": "Threat of drone attacks against Russia remains — Kremlin",
-   "url": "https://tass.com/politics/2228949",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "C-UAS ve Hava Savunma",
-   "also": [],
-   "title_tr": "Rusya'ya Yönelik Dron Saldırısı Tehdidi Sürüyor — Kremlin",
-   "summary_scope": false
-  },
-  {
-   "title": "Ukraine's agriculture faces bankruptcy without Belarus grain transit — lawmaker",
-   "url": "https://tass.com/economy/2228939",
-   "source": "TASS",
-   "country": "RU",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Belarus Tahıl Transiti Olmazsa Ukrayna Tarımı İflasla Karşı Karşıya — Milletvekili",
-   "summary_scope": false
-  },
-  {
    "title": "630 mobile Tanksysteme für niederländische Streitkräfte",
    "url": "https://soldat-und-technik.de/2026/12/mobilitaet/50980/mobile-tanksysteme/",
    "source": "Soldat und Technik",
@@ -2300,7 +2444,7 @@
    "category": "Rakip Duyuruları",
    "also": [],
    "title_tr": "Thales Avrupa Kara İşbirlikçi Muharebe Projesi LATACC'ın İkinci Aşamasını Başlattı",
-   "summary_scope": true,
+   "summary_scope": false,
    "summary_tr": "Thales, FEDef tarafından yaklaşık 45 milyon euro ile finanse edilen ve 13 ülkeden yaklaşık 30 sanayi kuruluşunu içeren LATACC projesinin 1. aşamasının 30 Kasım'da tamamlandığını ve hemen ardından 2. aşamanın (LATACC 2) başladığını duyurdu. 45 milyon euro FEDef finansmanlı, dört yıl sürecek yeni aşama teknoloji demonstratörlerini olgunlaştıracak; işbirlikçi angajman ile piyade sistemleri ve helikopterlerle ek arayüzleri kapsamına alacak."
   },
   {
@@ -2587,6 +2731,19 @@
    "summary_scope": false
   },
   {
+   "title": "국방부조사본부, 2026 국방 법과학 세미나 개최",
+   "url": "http://kookbang.dema.mil.kr/newsWeb/20261204/11/ATCE_CTGR_0010010000/view.do",
+   "source": "Kookbang Ilbo",
+   "country": "KR",
+   "lang": "ko",
+   "tier": "B",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Savunma Bakanlığı Soruşturma Başkanlığı 2026 Savunma Adli Bilimler Semineri Düzenledi",
+   "summary_scope": false
+  },
+  {
    "title": "[빛의 혁명 2주년] “국민 용기, 대한민국 힘이자 원동력”",
    "url": "http://kookbang.dema.mil.kr/newsWeb/20261204/10/ATCE_CTGR_0010010000/view.do",
    "source": "Kookbang Ilbo",
@@ -2860,97 +3017,6 @@
    "summary_scope": false
   },
   {
-   "title": "Шесть беспилотников уничтожено над Севастополем",
-   "url": "https://www.interfax.ru/russia/1133258",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Sivastopol Üzerinde Altı Dron İmha Edildi",
-   "summary_scope": false
-  },
-  {
-   "title": "Аэропорты Пензы и Саратова приостановили работу",
-   "url": "https://www.interfax.ru/russia/1133259",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Penza ve Saratov Havalimanları Çalışmayı Durdurdu",
-   "summary_scope": false
-  },
-  {
-   "title": "Киргизия рассчитывает на взаимодействие с ОБСЕ при проведении президентских выборов",
-   "url": "https://www.interfax.ru/world/1133257",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Kırgızistan Cumhurbaşkanlığı Seçimlerinde AGİT ile İş Birliği Bekliyor",
-   "summary_scope": false
-  },
-  {
-   "title": "Норвегия и Великобритания расширяют оборонное сотрудничество",
-   "url": "https://www.interfax.ru/world/1133256",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Norveç ve Birleşik Krallık Savunma İş Birliğini Genişletiyor",
-   "summary_scope": false
-  },
-  {
-   "title": "Два жителя Энергодара пострадали вследствие украинских атак",
-   "url": "https://www.interfax.ru/russia/1133255",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Enerjodar'da İki Sakin Ukrayna Saldırılarında Yaralandı",
-   "summary_scope": false
-  },
-  {
-   "title": "Лавров заявил об основаниях считать аутентичной стенограмму Макрона и Бернема",
-   "url": "https://www.interfax.ru/russia/1133253",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Lavrov Macron ve Burnham Görüşme Tutanağının Özgün Sayılması için Gerekçeler Olduğunu Söyledi",
-   "summary_scope": false
-  },
-  {
-   "title": "Партия Вучича не планирует участвовать в президентских выборах в Сербии",
-   "url": "https://www.interfax.ru/world/1133254",
-   "source": "Interfax",
-   "country": "RU",
-   "lang": "ru",
-   "tier": "B",
-   "published": "2026-12-03",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Vucic'in Partisi Sırbistan Cumhurbaşkanlığı Seçimlerine Katılmayı Planlamıyor",
-   "summary_scope": false
-  },
-  {
    "title": "DRDO’s 180 Kmph High-Speed Underwater Platform Aims To Boost India’s Counter-Submarine And Unmanned Threat Capabilities",
    "url": "https://www.indiandefensenews.in/2026/12/drdos-180-kmph-high-speed-underwater.html",
    "source": "Indian Defence News",
@@ -2961,7 +3027,7 @@
    "category": "Deniz ve İnsansız Sistemler",
    "also": [],
    "title_tr": "DRDO'nun 180 Kmph Hızlı Su Altı Platformu Hindistan'ın Karşı-Denizaltı ve İnsansız Tehdit Kabiliyetlerini Artırmayı Hedefliyor",
-   "summary_scope": true
+   "summary_scope": false
   },
   {
    "title": "Russia Emerges As Pakistan’s New Space Partner Alongside China After Major Satellite And Rocket Cooperation Deal",
@@ -3404,7 +3470,8 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Hint Deniz Kuvvetleri INS Hansa için Karşı-Dron Ağı İhalesi Yayımladı",
-   "summary_scope": false
+   "summary_scope": true,
+   "summary_tr": "Hindistan Donanması, Goa'daki INS Hansa üssüne bir anti-drone ağının temini ve montajı için 30 Kasım 2026'da GeM üzerinden ihale (GEM/2026/B/8290929) açtı; ihale 10 Aralık'ta kapanıyor. Ekim ayında INAS 316 için üç hangara yaklaşık 3.744 m² ağ alımı öngören benzer bir ihale yapılmıştı, 25 Kasım'da ise INS Dwarka için de benzer bir ihale yayımlandı; yeni ihalenin öncekinin tekrarı mı yoksa ek talep mi olduğu metinden anlaşılamıyor."
   },
   {
    "title": "BEL to Finalise UNICORN Mast Costing With Navy by Early 2027",
@@ -3677,7 +3744,8 @@
    "category": "Rakip Duyuruları",
    "also": [],
    "title_tr": "KNDS Deutschland Münih Tesisini 300 Milyon Euro Yatırımla Genişletiyor",
-   "summary_scope": false
+   "summary_scope": true,
+   "summary_tr": "KNDS Deutschland, Münih'in Allach bölgesindeki tesisini 2029'a kadar 165.000 m² alanda yeni üretim ve test hallerini ile boyahane ekleyerek yaklaşık 300 milyon euroluk yatırımla genişletecek. Şirket, üretimde 200'den fazla ek çalışan, genel olarak ise Münih'te 1.000'den fazla yeni iş yeri oluşmasını bekliyor."
   },
   {
    "title": "Safran will griechischen Optronikspezialisten THEON übernehmen",
@@ -3833,7 +3901,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "DJI Amazon Fırsatları: Mini 5 Pro Paketlerinde İndirim, Biri Daha Pahalı",
-   "summary_scope": true,
+   "summary_scope": false,
    "summary_tr": "DroneXL'e göre Amazon'da üç DJI Mini 5 Pro paketi %5 ile %8 arasında indirimde; en iyi fiyat, RC 2 kumandalı Fly More Combo Plus paketinde 1.149,99 dolar. %7 indirimli gösterilen 1.119,99 dolarlık paket ise rozetsiz 1.089 dolarlık standart kombodan daha pahalı."
   },
   {
@@ -3847,7 +3915,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Flock Safety Personelin %28'ini Çıkardı, Aerodome'u Kendi Dron Markası Yaptı",
-   "summary_scope": true,
+   "summary_scope": false,
    "summary_tr": "Flock Safety, Georgia'ya sunduğu WARN bildirimine göre 1.409 çalışanın 391'ini (yaklaşık %28) 2 Aralık'ta işten çıkardı; şirket, bu sonbahar gönüllü ayrılma programıyla ayrılan yaklaşık 270 kişiyle birlikte toplam yaklaşık 660 kişinin ayrıldığını belirtiyor. CEO Garrett Langley ve Paige Todd, Flock'un drone'lara \"all in\" gideceğini, drone donanım ve yazılım ekiplerini tek çatıda toplayacağını ve Ekim 2024'te 300 milyon doların üzerinde bir bedelle satın alınan Aerodome'u bağımsız bir marka ve mühendislik ekibi olarak yöneteceğini duyurdu."
   },
   {
@@ -3861,7 +3929,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Pentagon 69 Kayıp Dronla İlgili NYT Haberini Büyük Oranda Yanlış Buldu",
-   "summary_scope": true,
+   "summary_scope": false,
    "summary_tr": "The New York Times, ABD yetkililerine dayanarak İran savaşında 51 MQ-9 Reaper ve 18 MQ-1C Gray Eagle olmak üzere 69 ABD insansız hava aracının kaybedildiğini bildirdi; bunların 8'i Kasım'da düştü. Pentagon sözcüsü Sean Parnell, operasyonel güvenlik gerekçesiyle hasar bilgisi vermeyeceğini söyleyip \"bilgilerin çoğunun\" yanlış olduğunu belirtti ancak hangi kısımların yanlış olduğunu açıklamadı."
   },
   {
@@ -4233,6 +4301,19 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Dron Üstünlüğü Parçalarla Yürüyor",
+   "summary_scope": false
+  },
+  {
+   "title": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
+   "url": "https://www.defenseone.com/business/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417561/",
+   "source": "Defense One",
+   "country": "US",
+   "lang": "en",
+   "tier": "A",
+   "published": "2026-12-03",
+   "category": "Genel Savunma Gündemi",
+   "also": [],
+   "title_tr": "Nvidia CEO'su, Çin Casusluğu Endişelerini Artıran İlişkiyi Hiç Bildirmediğini Söyledi",
    "summary_scope": false
   },
   {
@@ -5867,7 +5948,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "EDGE, SHAHEEN C-UAS Kinetik Dron Önleyicisini Tanıttı",
-   "summary_scope": false,
+   "summary_scope": true,
    "summary_tr": "EDGE, kritik altyapıyı, sınırları ve ileri mevzileri düşman dronlarına karşı korumak için tasarlanmış otonom kinetik drone önleyicisi SHAHEEN'i tanıttı. Araç üstü fırlatıcılardan konuşlandırılabilen ve yer sensörleriyle yönlendirilen SHAHEEN, grubun VORTEX-E ve SHADOW 3 önleyicilerinden oluşan kinetik ürün ailesine katılıyor."
   },
   {
@@ -5881,7 +5962,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Solar Defense, Tonbo Imaging'in T-Rex Sensör Sistemini Bhargavastra C-UAS Sistemine Entegre Etti",
-   "summary_scope": false,
+   "summary_scope": true,
    "summary_tr": "Hindistan basınındaki haberlere göre Solar Defence and Aerospace Limited (SDAL), Tonbo Imaging'in T-REX sensör sistemini araç üstü Bhargavastra karşı-dron platformuna entegre etti. T-REX, platformun radar ve pasif RF dedektörlerinin yanında elektro-optik ve kızılötesi gözetleme katmanı sağlıyor."
   },
   {
@@ -6343,19 +6424,6 @@
    "summary_scope": false
   },
   {
-   "title": "The Quiet Rise of Private Chinese OEMs in the Global Defence Market",
-   "url": "https://quwa.org/china/market-intelligence-china/the-quiet-rise-of-private-chinese-oems-in-the-global-defence-market/",
-   "source": "Quwa Defence News",
-   "country": "PK",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Çinli Özel OEM'lerin Küresel Savunma Pazarında Sessiz Yükselişi",
-   "summary_scope": false
-  },
-  {
    "title": "La ministre des Armées va visiter la chaîne d’assemblage du Falcon 10X, pourtant écarté du programme PATMAR futur",
    "url": "https://www.opex360.com/2026/12/02/la-ministre-des-armees-va-visiter-la-chaine-dassemblage-du-falcon-10x-pourtant-ecarte-du-programme-patmar-futur/",
    "source": "Opex360",
@@ -6727,32 +6795,6 @@
    "summary_scope": false
   },
   {
-   "title": "DRDO’s ‘Plug and Play’ Missile Vision Explains New ToT Push",
-   "url": "https://idrw.org/drdo-plug-and-play-missile-technology-transfer-industry/",
-   "source": "IDRW",
-   "country": "IN",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "DRDO'nun 'Tak ve Çalıştır' Füze Vizyonu Yeni ToT Hamlesini Açıklıyor",
-   "summary_scope": false
-  },
-  {
-   "title": "Navy Chief Rules Out Mogami Purchase, Seeks Technology Collaboration",
-   "url": "https://idrw.org/navy-chief-rules-out-mogami-purchase-seeks-technology-collaboration/",
-   "source": "IDRW",
-   "country": "IN",
-   "lang": "en",
-   "tier": "B",
-   "published": "2026-12-02",
-   "category": "Genel Savunma Gündemi",
-   "also": [],
-   "title_tr": "Deniz Kuvvetleri Komutanı Mogami Alımını Reddetti, Teknoloji İş Birliği Arıyor",
-   "summary_scope": false
-  },
-  {
    "title": "Diehl Defence hat Schlüsseltechnologien für den künftigen Marschflugkörper FEANIX im Flug getestet",
    "url": "https://www.hartpunkt.de/diehl-defence-hat-schluesseltechnologien-fuer-den-kuenftigen-marschflugkoerper-feanix-im-flug-getestet/",
    "source": "Hartpunkt",
@@ -6829,7 +6871,7 @@
    "category": "C-UAS ve Hava Savunma",
    "also": [],
    "title_tr": "Elbit Systems Yeni C-UAS Etki Sistemlerini ve Mühimmatını Tanıttı ve Sergiledi",
-   "summary_scope": false,
+   "summary_scope": true,
    "summary_tr": "Elbit Systems, Kasım sonunda güney İsrail'de yaptığı gösteride, mevcut taret ve silah sistemlerini radar ve elektro-optik sensörlerle İHA karşıtı göreve uyarlayan üç yeni C-UAS çözümü sundu: iki adet 30×173 mm sistem (UT30 MkIII Thunderbolt ve Lightning 30) ve bir adet 7.62 mm sistem. 30 mm sistemlerde kullanılan M209 HEP (RF) SkyBurst mühimmatı, Class 1 ve Class 2 İHA'ları 150–2.000 metre menzilde etkisiz hale getirebiliyor."
   },
   {
