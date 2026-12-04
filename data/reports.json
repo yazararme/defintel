@@ -1,5 +1,110 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "Elbit 30x173 mm yakınlık fünyeli karşı-dron mermisini tam teknik veriyle ve 'her top atabilsin' gerekçesiyle tanıttı, piyade kalibrelerinde çok parçacıklı karşı-dron mühimmatı altı üreticili bir ürün sınıfına dönüştü ve ABD Deniz Piyadeleri'nin 5,56 mm Drone Round IDIQ'su müzakere aşamasında belgelendi",
+    "summary": "Günün ekseni karşı-dron mühimmatının kendisi: namlulu katman bir kez daha adlandırılmış mermi kalemleriyle, bu kez tam teknik veriyle kayda geçti. Elbit Systems Kasım sonunda güney İsrail'de üç karşı-dron efektörünü tanıtıp atışlarını görüntüyle gösterdi; merkezdeki kalem 30x173 mm M209 HEP (RF) 'SkyBurst' yakınlık fünyeli mermidir — 980 ±10 m/s namlu hızı, namludan 100 m sonra tahkim, hedef yoksa 5 saniyeden kısa sürede kendini imha, Sınıf 1 ve 2 dronlara karşı 150–2.000 m tesir bandı, -46/+63 °C çalışma ve 15 yıl raf ömrü. Firma programlanabilir fünye yerine zaman/yakınlık fünyesi yaklaşımını seçtiğini ve gerekçesinin mermiyi herhangi bir topun atabilmesi olduğunu belirtiyor; mermi 30 mm çift beslemeli UT30 MkIII Thunderbolt ve Lightning 30 silah istasyonlarıyla, 7,62x51 mm'lik Samurai-D ise iki makineli tüfekle gösterildi. Müşteri, sözleşme, adet ve mermi başına maliyet yok. Aynı gün Hartpunkt'un uzman incelemesi piyade kalibrelerinde karşı-dron mühimmatını altı üreticili bir ürün sınıfı olarak belgeledi: 5,56x45, 5,45x39, 7,62x51, 6,8x51, .300 AAC Blackout ve 12,7x99 kalibrelerinde sabo içinde dört ila yirmi üç parçacık taşıyan mermiler, 50–100 m tesir mesafeleri ve tungsten ile kurşun arasındaki maliyet farkı. Rapor ABD Deniz Piyadeleri'nin Haziran 2026 başındaki tek kaynak bildirimine dayanarak 5,56x45 mm L varyantı için bir IDIQ sözleşmesinin müzakere edildiğini, ödülün 2026 sonunda beklendiğini ve bağlayıcı bir alım adedi ile bedel bulunmadığını yazıyor. Maliyet tarafında ABD Ordusu yaklaşık 30 milyon doları 35 VAMPIRE sistemi için 840 adet APKWS lazer güdümlü 70 mm roketine yönlendirdi ve fonun karşılığı havan, el bombası, topçu barutu, fünye ve kapsül kalemlerinden alındı. Barut ve patlayıcı tarafında Birleşik Krallık'ta ilk enerjetik malzeme fabrikasında inşaat başladı ve ilk üretim 2027 ilkbaharında bekleniyor; 1,5 milyar sterlinlik yatırım en az altı fabrikalık 6 milyar sterlinlik mühimmat programının parçası, firma, yer ve kapasite açıklanmadı.",
+    "lead": "Elbit Systems, 30x173 mm M209 HEP (RF) \"SkyBurst\" yakınlık fünyeli karşı-dron mermisini 150–2.000 m tesir bandı, 980 ±1…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "C-UAS",
+      "Barut ve Patlayıcı",
+      "Hava Savunma",
+      "Hafif Silah",
+      "ABD",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Elbit'in 30x173 mm yakınlık fünyeli karşı-dron mermisi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Piyade kalibrelerinde karşı-dron mühimmatı ürün sınıfı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "35 VAMPIRE için 840 APKWS roketinin Orta Doğu'ya yönlendirilmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Birleşik Krallık'ın ilk enerjetik malzeme fabrikası",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Lockheed'in PAC-3 MSE kapasitesini üçe katlama beyanı",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Hindistan Donanması'nın INS Hansa dron ağı ihalesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "L3Harris'in Tomahawk harp başlığı imalat anlaşması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "EDGE SHAHEEN kinetik dron önleyicisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "SEC MDC yüksek güçlü mikrodalga sistemi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "Hanwha–Nammo Raufoss 155 mm deneme altyapısı anlaşması",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "Anduril'in Ursa Major'a ikinci kaynak roket motoru sözleşmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G12",
+        "label": "PGZ–Anduril Barracuda-500 Polonya anlaşması",
+        "home": "rakip"
+      },
+      {
+        "id": "G13",
+        "label": "KNDS'nin Münih-Allach yatırımı",
+        "home": "rakip"
+      },
+      {
+        "id": "G14",
+        "label": "Lockheed JASSM ACE GL",
+        "home": "rakip"
+      },
+      {
+        "id": "G15",
+        "label": "Elbit'in beş Afrika ordusuna dron satışı",
+        "home": "rakip"
+      },
+      {
+        "id": "G16",
+        "label": "ELT ADRIAN'ın FREMM EVO'ya seçilmesi",
+        "home": "izleme"
+      },
+      {
+        "id": "G17",
+        "label": "Bhargavastra'ya Tonbo sensörü entegrasyonu",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-04.html"
+  },
+  {
     "date": "2026-12-03",
     "title": "Çek Cumhuriyeti ikinci tur AB SAFE kredisinden 2,32 milyar euro talep edip mühimmat alımını başvurunun kalemleri arasında adlandırdı, İtalya 120 mm toplu 20 Centauro II için 300 milyon euroluk onay istedi ve mühimmatı kapsam dışında bıraktı, Portekiz 60 milyon euroluk NASAMS alımını yalnızca füzeyle tanımladı",
     "summary": "Günün ekseni mühimmat talebinin hangi para ve hangi menşe kuralıyla fiyatlanacağı. Çek Savunma Bakanlığı 30 Kasım'da AB'nin SAFE kredi düzeneğinin ikinci turuna 2,32 milyar euroluk bağlayıcı olmayan başvuru yaptı ve kalemler arasında hava ve dron savunması, CV90 araçları ile ordu için mühimmat alımını adlandırdı; düzeneğin şartları Avrupa tedariki, en az iki katılımcı ülke ve 2030 sonuna kadar teslim olarak veriliyor, ülke tahsislerini Avrupa Komisyonu'nun Aralık'ta belirlemesi bekleniyor ve kalem başına kırılım ile mühimmat alımının tutarı açıklanmadı. İtalya'da hükümet 20 ek Centauro II tekerlekli tank avcısı için 300 milyon euroluk programa parlamento onayı istedi; araçlar 120 mm/45 kalibre topla tanımlanıyor fakat paket yalnızca araç, 10 yıllık lojistik destek ve eğitimi kapsıyor, hiçbir mühimmat kalemi yok ve program 2030'da başlayıp 2035'te bitiyor. Portekiz'de Savunma Bakanı Nuno Melo'nun parlamento beyanına dayanan kalem 60 milyon euroluk NASAMS alımını 40 km'ye kadar menzille ve yalnızca füzeyle tarif ediyor, namlulu ya da karşı-dron katmanı anılmıyor, adet ve takvim verilmedi ve imzalanmış sözleşme bildirilmedi. Enerjetik malzeme tarafında Critical Materials Group ile Divergent yeni nesil mühimmat bileşenlerinde eklemeli imalat ve otomatik üretimi birleştirmek üzere keşif amaçlı bir ortaklık duyurdu; sözleşme, bedel, müşteri ve kalibre yok. Polonya'da ABD hükümeti PAC-3 füzeleri için Avrupa servis merkezinin Polonya'da kurulacağına dair yazılı teyidi gönderdi — kapsam yalnızca bakım ve onarım, hiçbir füze ya da mühimmat alımı yok ve onarım süresinin bir düzine aydan 2–3 aya düşmesi bekleniyor.",
