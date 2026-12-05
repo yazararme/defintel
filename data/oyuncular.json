@@ -2049,10 +2049,6 @@
   "segmentler": [],
   "gunler": [
    {
-    "g": "2026-12-05",
-    "u": "/haberler/2026-12-05.html?q=Baykar"
-   },
-   {
     "g": "2026-12-04",
     "u": "/haberler/2026-12-04.html?q=Baykar"
    },
@@ -2185,8 +2181,8 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-05",
-  "sayi_30g": 16
+  "son": "2026-12-04",
+  "sayi_30g": 15
  },
  "tusas": {
   "ad": "TUSAŞ",
