@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-05",
+    "title": "Rheinmetall Bundeswehr'e 30x173 mm DM58 talim mermisini orta iki haneli milyon euroluk bir icra siparişiyle teslim ediyor, AB'nin SAFE düzeneği ilk ortak alım icra anlaşmalarını Litvanya ve Hollanda için Piorun'da imzaladı ve Komisyon Ukrayna'ya mühimmat ile hava savunma alımı için %70 AB menşe payı taşıyan 1,79 milyar euro ödedi",
+    "summary": "Günün ekseni mühimmat talebinin hangi para, hangi menşe kuralı ve hangi kalemle fiyatlandığı. Rheinmetall, Bundeswehr'le mevcut çerçeve sözleşmesinden 30x173 mm DM58 izli talim mermisi için yeni bir icra siparişi aldı: çerçevenin değeri yüksek iki haneli milyon euro bandında ve altı haneli sayıda fişek içeriyor, bu siparişin değeri orta iki haneli milyon euro, teslimler 2026–2028, mermi Puma ve Schakal piyade muharebe araçları ile Schwerer Waffenträger Infanterie üzerindeki MK30-2/ABM topuna gidiyor; tam bedel, tam adet ve üretim yeri açıklanmadı. Polonya'da Mesko'nun Skarżysko-Kamienna tesisinde Litvanya ve Hollanda için Piorun taşınabilir hava savunma sistemlerine ilişkin icra anlaşmaları imzalandı; alımı Polonya Silahlanma Ajansı iki ülke adına yapıyor, finansman AB'nin SAFE düzeneğinden ve düzeneğin ortak alım usulünden geliyor, Hollanda ilk kez Polonya yapımı bir taşınabilir sistem alıyor ve iki sözleşmede de adet ile bedel açıklanmadı; aynı gün PGZ'nin 368,75 milyon zlotilik sermaye artırımında Mesko'nun payı Piorun ve Piorun 2 üretimini 2028'e kadar yılda yaklaşık 1.500 setten 2.500 sete çıkarmaya bağlandı. Avrupa Komisyonu 90 milyar euroluk Ukrayna Destek Kredisi'nin savunma diliminden dokuzuncu ödemeyi, 1,79 milyar euroyu yaptı; para dron, mühimmat ve hava savunma sistemi alımına gidiyor, sözleşmelerin yaklaşık %70'i AB menşeli ekipmanı kapsıyor, adlandırılan sistemler SAMP/T NG ile Piorun'dur ve savunma diliminde bugüne kadarki toplam 19,9 milyar euroya ulaştı; kategori kırılımı ve kalan %30'un menşe kuralı yok. Birleşik Krallık'ta Savunma Hazırlık ve Sanayi Bakanı, sermaye hibesi programıyla mühimmat ya da enerjetik malzeme kapasitesi kurmanın kendi başına offset yükümlülüğü doğurmadığını, ancak firma sonradan bir Savunma Bakanlığı ihalesine girerse politikanın ayrıca değerlendirileceğini yazılı soru yanıtında belirtti. NATO'nun Doğu Kanadı Caydırma Girişimi'nde karşı-dron harekâtı için ilk harekât kabiliyeti hedefi 2027; ilk konuşlanma dilimi sekiz ülkeyi kapsıyor, veri omurgası açık kaynak ve efektör olarak hiçbir top, füze, önleyici ya da mühimmat kalemi adlandırılmadı.",
+    "lead": "Rheinmetall, Bundeswehr'e 30x173 mm DM58 izli talim mermisi için orta iki haneli milyon euro değerinde bir icra sipariş…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "C-UAS",
+      "Hava Savunma",
+      "AB",
+      "Savunma Bütçesi",
+      "Rakip",
+      "Mayın ve Geçit Açma"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Rheinmetall 30x173 mm DM58 talim mermisi icra siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "SAFE'in ilk ortak alım icra anlaşmaları — Litvanya ve Hollanda için Piorun",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "AB'nin Ukrayna'ya 1,79 milyar euroluk dokuzuncu savunma ödemesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Birleşik Krallık'ta fabrika hibelerinin offset yükümlülüğü doğurmaması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "NATO Doğu Kanadı Caydırma Girişimi'nin karşı-dron kabiliyeti",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Hindistan'ın 767 crore rupilik kendi yürüyen mayın döşeme aracı sözleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Leonardo UK MIPS'in dron ve RPG'yi ilk kez imha etmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Raytheon'un 10.000. Tomahawk teslimi ve yılda 1.000 hedefi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Razor-01'in JIATF-401 karşı-dron pazar yerine kabulü",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "ArcSpear yeniden kullanılabilir önleyici dronu",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "NATO-Körfez masa başı karşı-dron tatbikatı",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-05.html"
+  },
+  {
     "date": "2026-12-04",
     "title": "Elbit 30x173 mm yakınlık fünyeli karşı-dron mermisini tam teknik veriyle ve 'her top atabilsin' gerekçesiyle tanıttı, piyade kalibrelerinde çok parçacıklı karşı-dron mühimmatı altı üreticili bir ürün sınıfına dönüştü ve ABD Deniz Piyadeleri'nin 5,56 mm Drone Round IDIQ'su müzakere aşamasında belgelendi",
     "summary": "Günün ekseni karşı-dron mühimmatının kendisi: namlulu katman bir kez daha adlandırılmış mermi kalemleriyle, bu kez tam teknik veriyle kayda geçti. Elbit Systems Kasım sonunda güney İsrail'de üç karşı-dron efektörünü tanıtıp atışlarını görüntüyle gösterdi; merkezdeki kalem 30x173 mm M209 HEP (RF) 'SkyBurst' yakınlık fünyeli mermidir — 980 ±10 m/s namlu hızı, namludan 100 m sonra tahkim, hedef yoksa 5 saniyeden kısa sürede kendini imha, Sınıf 1 ve 2 dronlara karşı 150–2.000 m tesir bandı, -46/+63 °C çalışma ve 15 yıl raf ömrü. Firma programlanabilir fünye yerine zaman/yakınlık fünyesi yaklaşımını seçtiğini ve gerekçesinin mermiyi herhangi bir topun atabilmesi olduğunu belirtiyor; mermi 30 mm çift beslemeli UT30 MkIII Thunderbolt ve Lightning 30 silah istasyonlarıyla, 7,62x51 mm'lik Samurai-D ise iki makineli tüfekle gösterildi. Müşteri, sözleşme, adet ve mermi başına maliyet yok. Aynı gün Hartpunkt'un uzman incelemesi piyade kalibrelerinde karşı-dron mühimmatını altı üreticili bir ürün sınıfı olarak belgeledi: 5,56x45, 5,45x39, 7,62x51, 6,8x51, .300 AAC Blackout ve 12,7x99 kalibrelerinde sabo içinde dört ila yirmi üç parçacık taşıyan mermiler, 50–100 m tesir mesafeleri ve tungsten ile kurşun arasındaki maliyet farkı. Rapor ABD Deniz Piyadeleri'nin Haziran 2026 başındaki tek kaynak bildirimine dayanarak 5,56x45 mm L varyantı için bir IDIQ sözleşmesinin müzakere edildiğini, ödülün 2026 sonunda beklendiğini ve bağlayıcı bir alım adedi ile bedel bulunmadığını yazıyor. Maliyet tarafında ABD Ordusu yaklaşık 30 milyon doları 35 VAMPIRE sistemi için 840 adet APKWS lazer güdümlü 70 mm roketine yönlendirdi ve fonun karşılığı havan, el bombası, topçu barutu, fünye ve kapsül kalemlerinden alındı. Barut ve patlayıcı tarafında Birleşik Krallık'ta ilk enerjetik malzeme fabrikasında inşaat başladı ve ilk üretim 2027 ilkbaharında bekleniyor; 1,5 milyar sterlinlik yatırım en az altı fabrikalık 6 milyar sterlinlik mühimmat programının parçası, firma, yer ve kapasite açıklanmadı.",
