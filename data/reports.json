@@ -1,5 +1,85 @@
 [
   {
+    "date": "2026-12-06",
+    "title": "ABD'nin çok yıllı mühimmat çerçevelerinde ilk kesinleşmiş sözleşmeler günler içinde bekleniyor, ATACMS'in ABD dışındaki ilk ve tek üretim yeri Rheinmetall'in Unterlüß tesisinde kuruluyor ve Lockheed karadan atışlı JASSM ACE GL için Almanya'da ortak arıyor",
+    "summary": "Günün ekseni mühimmat ve füze üretiminin hangi sözleşme biçimiyle ve hangi coğrafyada bağlandığı: ABD Savunma Bakanlığı kritik mühimmat için bu yıl müzakere edilen çok yıllı çerçeve anlaşmalarında ilk kesinleşmiş sözleşmelerin günler içinde geldiğini açıkladı, Lockheed Martin ile Rheinmetall ATACMS'in ABD dışındaki ilk ve tek üretim yerini Unterlüß'te kurma planında ilerleme bildirdi ve Lockheed karadan atışlı JASSM ACE GL için Almanya'da olası ortak olarak Rheinmetall ile Diehl'i andı. Türkiye tarafında SIPER-1D TCG İstanbul'dan MİDLAS ile niteliklendirme atışını yaptı ve SAHA İstanbul ile Kore Anti-Drone Sanayi Derneği üçüncü ülke pazarlarını hedefleyen bir karşı-dron mutabakatı imzaladı.",
+    "lead": "ABD Savunma Bakanlığı'nın tedarikten sorumlu üst düzey yetkilisi, kritik mühimmat üretimini artırmak için bu yıl müzake…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "Roket ve Füze",
+      "C-UAS",
+      "Hava Savunma",
+      "ABD",
+      "Türkiye",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Çok yıllı mühimmat çerçevelerinin kesinleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "ATACMS'in Unterlüß'te üretimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G3",
+        "label": "JASSM ACE GL ve Avrupa ortağı arayışı",
+        "home": "rakip"
+      },
+      {
+        "id": "G4",
+        "label": "SIPER-1D'nin TCG İstanbul'dan niteliklendirme atışı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "SAHA İstanbul–KADIA karşı-dron mutabakatı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "AFWERX'in karşı-dron analitiği kalemi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "KNDS'nin Münih-Allach yatırımı",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "ATOMZA LED efektörü ortaklığı",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "ASELSAN–ASMAR KAUX takım anlaşması",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "X-Bow Buckler'ın üç deneme uçuşu",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "Hindistan'da otonom mühimmat ikmali gereksinimi",
+        "home": "izleme"
+      },
+      {
+        "id": "G12",
+        "label": "Türkiye'nin Romanya'daki NATO hava savunma görevi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-06.html"
+  },
+  {
     "date": "2026-12-05",
     "title": "Rheinmetall Bundeswehr'e 30x173 mm DM58 talim mermisini orta iki haneli milyon euroluk bir icra siparişiyle teslim ediyor, AB'nin SAFE düzeneği ilk ortak alım icra anlaşmalarını Litvanya ve Hollanda için Piorun'da imzaladı ve Komisyon Ukrayna'ya mühimmat ile hava savunma alımı için %70 AB menşe payı taşıyan 1,79 milyar euro ödedi",
     "summary": "Günün ekseni mühimmat talebinin hangi para, hangi menşe kuralı ve hangi kalemle fiyatlandığı. Rheinmetall, Bundeswehr'le mevcut çerçeve sözleşmesinden 30x173 mm DM58 izli talim mermisi için yeni bir icra siparişi aldı: çerçevenin değeri yüksek iki haneli milyon euro bandında ve altı haneli sayıda fişek içeriyor, bu siparişin değeri orta iki haneli milyon euro, teslimler 2026–2028, mermi Puma ve Schakal piyade muharebe araçları ile Schwerer Waffenträger Infanterie üzerindeki MK30-2/ABM topuna gidiyor; tam bedel, tam adet ve üretim yeri açıklanmadı. Polonya'da Mesko'nun Skarżysko-Kamienna tesisinde Litvanya ve Hollanda için Piorun taşınabilir hava savunma sistemlerine ilişkin icra anlaşmaları imzalandı; alımı Polonya Silahlanma Ajansı iki ülke adına yapıyor, finansman AB'nin SAFE düzeneğinden ve düzeneğin ortak alım usulünden geliyor, Hollanda ilk kez Polonya yapımı bir taşınabilir sistem alıyor ve iki sözleşmede de adet ile bedel açıklanmadı; aynı gün PGZ'nin 368,75 milyon zlotilik sermaye artırımında Mesko'nun payı Piorun ve Piorun 2 üretimini 2028'e kadar yılda yaklaşık 1.500 setten 2.500 sete çıkarmaya bağlandı. Avrupa Komisyonu 90 milyar euroluk Ukrayna Destek Kredisi'nin savunma diliminden dokuzuncu ödemeyi, 1,79 milyar euroyu yaptı; para dron, mühimmat ve hava savunma sistemi alımına gidiyor, sözleşmelerin yaklaşık %70'i AB menşeli ekipmanı kapsıyor, adlandırılan sistemler SAMP/T NG ile Piorun'dur ve savunma diliminde bugüne kadarki toplam 19,9 milyar euroya ulaştı; kategori kırılımı ve kalan %30'un menşe kuralı yok. Birleşik Krallık'ta Savunma Hazırlık ve Sanayi Bakanı, sermaye hibesi programıyla mühimmat ya da enerjetik malzeme kapasitesi kurmanın kendi başına offset yükümlülüğü doğurmadığını, ancak firma sonradan bir Savunma Bakanlığı ihalesine girerse politikanın ayrıca değerlendirileceğini yazılı soru yanıtında belirtti. NATO'nun Doğu Kanadı Caydırma Girişimi'nde karşı-dron harekâtı için ilk harekât kabiliyeti hedefi 2027; ilk konuşlanma dilimi sekiz ülkeyi kapsıyor, veri omurgası açık kaynak ve efektör olarak hiçbir top, füze, önleyici ya da mühimmat kalemi adlandırılmadı.",
