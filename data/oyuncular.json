@@ -1624,6 +1624,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-07",
+    "u": "/haberler/2026-12-07.html?q=Aselsan"
+   },
+   {
     "g": "2026-12-06",
     "u": "/reports/2026-12-06.html#g9"
    },
@@ -1872,8 +1876,8 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-12-06",
-  "sayi_30g": 26
+  "son": "2026-12-07",
+  "sayi_30g": 27
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -1882,6 +1886,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2026-12-07",
+    "u": "/haberler/2026-12-07.html?q=Roketsan"
+   },
    {
     "g": "2026-12-06",
     "u": "/reports/2026-12-06.html#g4"
@@ -1967,8 +1975,8 @@
     "u": "/haberler/2026-09-23.html?q=Roketsan"
    }
   ],
-  "son": "2026-12-06",
-  "sayi_30g": 9
+  "son": "2026-12-07",
+  "sayi_30g": 10
  },
  "repkon": {
   "ad": "Repkon",
