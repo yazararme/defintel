@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-08",
+    "title": "ABD Ordusu 30x113 mm yakınlık fünyeli havada infilak eden karşı-dron mermisini (XM1223) niteliklendirme fazına aldı",
+    "summary": "Karşı-dron mühimmatı ilk kez adlandırılmış bir mermi, bütünleşik fünye ve niteliklendirme fazıyla kayda geçti: ABD Ordusu 30x113 mm XM1223 Multi-Mode Proximity Airburst mermisinin ikinci fazını GD-OTS ile fünye ortağı L3Harris'e verdi; mermi XM914 topundan ve M-SHORAD aracından atılıyor, bedel ve adet yok. Aynı gün Avrupa'nın patlayıcı dolum darboğazı ilk kez tonajla yayımlandı — yılda 30–35 bin tonluk ihtiyaca karşı 2028'den sonra 20–25 bin ton kapasite, bugün AB'de tek büyük TNT üreticisi var — ve Pentagon olası bir ek bütçede kritik mühimmat için yaklaşık 45 milyar dolar istedi.",
+    "lead": "ABD Ordusu 30x113 mm XM1223 Multi-Mode Proximity Airburst karşı-dron mermisinin niteliklendirme ve üretim fazını GD-OTS…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "C-UAS",
+      "Barut ve Patlayıcı",
+      "Hava Savunma",
+      "ABD",
+      "AB",
+      "Suudi Arabistan"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "XM1223 MMPA 30x113 mm karşı-dron mermisi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Avrupa'nın TNT kapasite açığının tonajlanması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Pentagon'un 45 milyar dolarlık mühimmat ek bütçe talebi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Riyad'a atılan balistik füzenin önlenmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Rheinmetall Flarakpanzer IRIS-T SLS",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Baltık hava polisliğinin IAMD kalkanına dönüşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "HMS Prince of Wales'e yönelen dronun ASRAAM ile düşürülmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "AVIC CS-200 ve CS-500 seri üretim kapasitesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "FAA'in Part 108 BVLOS son tarihini kaçırması",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-08.html"
+  },
+  {
     "date": "2026-12-07",
     "title": "Küresel mühimmat açığı ilk kez 40 mm'de rakamlandı — yılda ~100 milyon adet talebe karşı ~50 milyon adet arz, sipariş defterleri iki yıl",
     "summary": "Günün ekseni mühimmat arzının kendisi: 40 mm bombaatar mühimmatında yılda yaklaşık 100 milyon adetlik küresel talebe karşı tüm üreticilerin toplam çıktısı yaklaşık 50 milyon adet olarak verildi, 155 mm'de üretici stokları tükenmiş durumda ve Türk üreticilerinde sipariş defterleri yaklaşık iki yıl, görüşmeler 2030'a uzanıyor; darboğaz dolum tarafındadır. ABD Deniz Piyadeleri MADIS ve L-MADIS için 250'ye kadar ticari hazır radar arıyor, teklifler 10 Aralık'ta kapanıyor ve gösterimler 11–22 Ocak 2027'de; radarın 30 mm XM914 topunu ve Stinger'ı yönlendirmesi isteniyor fakat ne top ne mühimmat kalemin parçası. Hedef pazar tarafında Riyad'daki Al Faisaliah Kulesi'ne bir dron isabet etti — 3 Aralık'ta yakındaki bir binada dört kişi yaralanmıştı — ve resmî açıklamalarda hava savunmasının angaje olup olmadığı ile bir karşı-dron alım adımı yer almadı. Çin, Zhuhai'de 100 fişek kapasiteli, 100 m tesir mesafeli ve robot üstüne alınmış bantlı bir karşı-dron makineli av tüfeğini gösterdi; üretici ve kalibre açıklanmadı. Malezya'nın Tunku (Ada) sınıfı üç korvetinde hava savunma katmanı K-SAAM ile doldu, 76 mm ve 30 mm topların modeli ile ayrı mühimmat kalemi yine yazılmadı.",
