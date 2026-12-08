@@ -2109,10 +2109,6 @@
   "segmentler": [],
   "gunler": [
    {
-    "g": "2026-12-08",
-    "u": "/haberler/2026-12-08.html?q=Baykar"
-   },
-   {
     "g": "2026-12-07",
     "u": "/haberler/2026-12-07.html?q=Baykar"
    },
@@ -2253,8 +2249,8 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-08",
-  "sayi_30g": 17
+  "son": "2026-12-07",
+  "sayi_30g": 16
  },
  "tusas": {
   "ad": "TUSAŞ",
@@ -2602,6 +2598,10 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-08",
+    "u": "/haberler/2026-12-08.html?q=FNSS"
+   },
+   {
     "g": "2026-11-22",
     "u": "/haberler/2026-11-22.html?q=FNSS"
    },
@@ -2622,8 +2622,8 @@
     "u": "/haberler/2026-09-17.html?q=FNSS"
    }
   ],
-  "son": "2026-11-22",
-  "sayi_30g": 2
+  "son": "2026-12-08",
+  "sayi_30g": 3
  },
  "otokar": {
   "ad": "Otokar",
