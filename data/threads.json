@@ -1,5 +1,230 @@
 [
  {
+  "id": "abd-deniz-piyadeleri-drone-round",
+  "name": "ABD Deniz Piyadeleri \"Drone Round\" 5,56x45 mm çok parçacıklı mermi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "polonya-da-hava-savunma-ve-karsi-dron-mimarisini",
+  "name": "Polonya'da hava savunma ve karşı-dron mimarisinin kalemlere bölünmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "angajman-basina-ve-mermi-basina-maliyetin-resm-k",
+  "name": "Angajman başına ve mermi başına maliyetin resmî kriter olması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "hard-kill-de-namlulu-cozum-yerine-fuze-lazer-ya-",
+  "name": "Hard-kill'de namlulu çözüm yerine füze, lazer ya da havadan önleyici tercihi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "havada-infilak-eden-programlanabilir-muhimmatin-",
+  "name": "Havada infilak eden / programlanabilir mühimmatın ve yakınlık fünyesinin karşı-dron kaleminde ayrı tanımlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "patriot-ve-thaad-stok-acigi-ile-ana-yuklenici-ka",
+  "name": "Patriot ve THAAD stok açığı ile ana yüklenici kapasite yatırımları",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "yerli-icerik-offset-ve-mense-sartlarinin-sartnam",
+  "name": "Yerli içerik, offset ve menşe şartlarının şartnamelere yayılması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "korfez-ve-orta-dogu-da-karsi-dron-kalemlerinin-a",
+  "name": "Körfez ve Orta Doğu'da karşı-dron kalemlerinin ayrı sözleşmeye bağlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "suudi-arabistan-da-yerli-uretim-ve-ortak-girisim",
+  "name": "Suudi Arabistan'da yerli üretim ve ortak girişim şartının yaygınlaşması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "malezya-merad-rmk-13-kisa-menzil-ve-karsi-dron-k-2",
+  "name": "Malezya MERAD / RMK-13 kısa menzil ve karşı-dron kaleminin bütçelenmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "hindistan-da-karsi-dron-topcu-ve-muhimmat-kaleml",
+  "name": "Hindistan'da karşı-dron, topçu ve mühimmat kalemlerinin kırılımı",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "romanya-da-namlulu-hava-savunma-modernizasyonunu",
+  "name": "Romanya'da namlulu hava savunma modernizasyonunun takvim ve kalite riski",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "birlesik-krallik-ta-karsi-dron-ve-karsi-atis-kal",
+  "name": "Birleşik Krallık'ta karşı-dron ve karşı-atış kalemlerinin ayrı ihale edilmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "balkanlar-baltiklar-kafkasya-ve-afrika-da-kalem-",
+  "name": "Balkanlar, Baltıklar, Kafkasya ve Afrika'da kalem kırılımı",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "bos-mermi-govdesi-ve-dovme-kaleminde-ikinci-kayn",
+  "name": "Boş mermi gövdesi ve dövme kaleminde ikinci kaynak",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "105-mm-ve-155-mm-namlu-ile-mermi-uretiminin-ulus",
+  "name": "105 mm ve 155 mm namlu ile mermi üretiminin ulusallaşması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "orta-kalibre-muhimmatin-ayri-adetli-kalem-olarak",
+  "name": "Orta kalibre mühimmatın ayrı adetli kalem olarak ilan edilmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "barut-patlayici-ve-enerjetik-malzeme-darbogazini",
+  "name": "Barut, patlayıcı ve enerjetik malzeme darboğazının ayrı kalem olarak fiyatlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "avrupa-ve-nato-muhimmat-talebine-ucuncu-ulke-arz",
+  "name": "Avrupa ve NATO mühimmat talebine üçüncü ülke arzının girmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "dolum-kapasitesinde-otomasyonun-rekabet-olcutune",
+  "name": "Dolum kapasitesinde otomasyonun rekabet ölçütüne dönüşmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "muhimmat-deposu-ve-stok-guvenliginin-ayri-risk-k",
+  "name": "Mühimmat deposu ve stok güvenliğinin ayrı risk kalemi olması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "karsi-dron-sensorunun-efektorden-ayri-ihale-edil-2",
+  "name": "Karşı-dron sensörünün efektörden ayrı ihale edilmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "karsi-dron-yetkilerinin-ve-sertifikasyon-rejimin",
+  "name": "Karşı-dron yetkilerinin ve sertifikasyon rejiminin tanımlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "yonlendirilmis-enerjinin-muhimmat-esasli-son-kat",
+  "name": "Yönlendirilmiş enerjinin mühimmat esaslı son katmana alternatif olarak sunulması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "soft-kill-karistirmanin-arac-ustu-ayri-tedarik-k",
+  "name": "Soft-kill karıştırmanın araç üstü ayrı tedarik kalemi olması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "akustik-tespitin-karsi-dron-sartnamelerinde-ayri",
+  "name": "Akustik tespitin karşı-dron şartnamelerinde ayrı kalem olması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "dolanan-muhimmatta-platform-ile-harp-basliginin-",
+  "name": "Dolanan mühimmatta platform ile harp başlığının ayrı tedarik kalemi olması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "er-seviyesi-karsi-dron-kabiliyetinin-kalibre-tal-2",
+  "name": "Er seviyesi karşı-dron kabiliyetinin kalibre talebi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "omuzdan-atilan-ve-tek-kullanimlik-muhimmat-kalem",
+  "name": "Omuzdan atılan ve tek kullanımlık mühimmat kaleminin çerçeve sözleşmelere bağlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "avrupa-da-hava-savunma-aciginin-ithal-onleyiciyl",
+  "name": "Avrupa'da hava savunma açığının ithal önleyiciyle kapatılması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "latin-amerika-da-155-mm-arac-ustu-obus-sinifinin",
+  "name": "Latin Amerika'da 155 mm araç üstü obüs sınıfının tek aileye bağlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "guneydogu-ve-dogu-asya-da-topcu-ve-karsi-dron-ka",
+  "name": "Güneydoğu ve Doğu Asya'da topçu ve karşı-dron kalemlerinin kaynağa bağlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "orta-kalibre-ve-tank-platformu-siparislerinde-mu",
+  "name": "Orta kalibre ve tank platformu siparişlerinde mühimmatın yazılmaması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "muhimmat-raf-omru-stok-tazeleme-ve-idamenin-ayri",
+  "name": "Mühimmat raf ömrü, stok tazeleme ve idamenin ayrı tanımlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "tek-kaynak-riski-ve-ikinci-uretim-kaynagi-planla",
+  "name": "Tek kaynak riski ve ikinci üretim kaynağı planları",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "talim-ve-menzili-azaltilmis-muhimmatin-ayri-urun",
+  "name": "Talim ve menzili azaltılmış mühimmatın ayrı ürün hattı olarak kodlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "savunma-butcesi-ve-kredi-duzeneklerinin-muhimmat",
+  "name": "Savunma bütçesi ve kredi düzeneklerinin mühimmat kalemine dönüşmesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "rakip-kapasite-ve-buyume-beklentisinin-asagi-yon",
+  "name": "Rakip kapasite ve büyüme beklentisinin aşağı yönlü revizyonu",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "harp-basligi-ve-patlayici-dolumun-ayri-imalat-ka",
+  "name": "Harp başlığı ve patlayıcı dolumun ayrı imalat kalemi olması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "karsi-dron-tedarikinin-merkez-katalog-cerceve-ve",
+  "name": "Karşı-dron tedarikinin merkezî katalog, çerçeve ve hızlı alım yollarında toplanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "namlulu-yakin-savunmanin-insansiz-deniz-araci-ve",
+  "name": "Namlulu yakın savunmanın insansız deniz aracı ve mayın tehdidinde ayrı kalem olarak tanımlanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "tank-topu-ve-namlu-esasli-firlatmanin-yeni-muhim",
+  "name": "Tank topu ve namlu esaslı fırlatmanın yeni mühimmat tiplerine açılması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "hafif-silah-muhimmati-talebinin-ek-siparislerle-",
+  "name": "Hafif silah mühimmatı talebinin ek siparişlerle büyümesi",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "rakip-ekosisteminde-kritik-bilesen-tedarikinin-d",
+  "name": "Rakip ekosisteminde kritik bileşen tedarikinin dikey olarak içe alınması",
+  "son_hareket": "2026-12-09"
+ },
+ {
+  "id": "cin-ve-rusya-kritik-hammadde-rejimlerinin-muhimm",
+  "name": "Çin ve Rusya kritik hammadde rejimlerinin mühimmat ile fünye bileşenlerine uzanması",
+  "son_hareket": "2026-12-09"
+ },
+ {
   "id": "faa-in-part-108-bvlos-son-tarihini-kacirmasi",
   "name": "FAA'in Part 108 BVLOS son tarihini kaçırması",
   "son_hareket": "2026-12-08"
@@ -185,31 +410,6 @@
   "son_hareket": "2026-11-25"
  },
  {
-  "id": "abd-deniz-piyadeleri-drone-round",
-  "name": "ABD Deniz Piyadeleri \"Drone Round\" 5,56x45 mm çok parçacıklı mermi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "polonya-da-hava-savunma-ve-karsi-dron-mimarisini",
-  "name": "Polonya'da hava savunma ve karşı-dron mimarisinin kalemlere bölünmesi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "angajman-basina-ve-mermi-basina-maliyetin-resm-k",
-  "name": "Angajman başına ve mermi başına maliyetin resmî kriter olması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "hard-kill-de-namlulu-cozum-yerine-fuze-lazer-ya-",
-  "name": "Hard-kill'de namlulu çözüm yerine füze, lazer ya da havadan önleyici tercihi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "havada-infilak-eden-programlanabilir-muhimmatin-",
-  "name": "Havada infilak eden / programlanabilir mühimmatın ve yakınlık fünyesinin karşı-dron kaleminde ayrı tanımlanması",
-  "son_hareket": "2026-11-24"
- },
- {
   "id": "cok-ureticili-entegrasyon-ve-arayuz-uyumlulugu",
   "name": "Çok üreticili entegrasyon ve arayüz uyumluluğu",
   "son_hareket": "2026-11-24"
@@ -220,33 +420,8 @@
   "son_hareket": "2026-11-24"
  },
  {
-  "id": "patriot-ve-thaad-stok-acigi-ile-ana-yuklenici-ka",
-  "name": "Patriot ve THAAD stok açığı ile ana yüklenici kapasite yatırımları",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "yerli-icerik-offset-ve-mense-sartlarinin-sartnam",
-  "name": "Yerli içerik, offset ve menşe şartlarının şartnamelere yayılması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "korfez-ve-orta-dogu-da-karsi-dron-kalemlerinin-a",
-  "name": "Körfez ve Orta Doğu'da karşı-dron kalemlerinin ayrı sözleşmeye bağlanması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "suudi-arabistan-da-yerli-uretim-ve-ortak-girisim",
-  "name": "Suudi Arabistan'da yerli üretim ve ortak girişim şartının yaygınlaşması",
-  "son_hareket": "2026-11-24"
- },
- {
   "id": "deniz-mayininin-ve-insansiz-deniz-aracinin-ticar",
   "name": "Deniz mayınının ve insansız deniz aracının ticari ve askerî deniz trafiğine etkisinin bölgesel risk kalemi olarak anılması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "malezya-merad-rmk-13-kisa-menzil-ve-karsi-dron-k-2",
-  "name": "Malezya MERAD / RMK-13 kısa menzil ve karşı-dron kaleminin bütçelenmesi",
   "son_hareket": "2026-11-24"
  },
  {
@@ -255,48 +430,8 @@
   "son_hareket": "2026-11-24"
  },
  {
-  "id": "hindistan-da-karsi-dron-topcu-ve-muhimmat-kaleml",
-  "name": "Hindistan'da karşı-dron, topçu ve mühimmat kalemlerinin kırılımı",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "romanya-da-namlulu-hava-savunma-modernizasyonunu",
-  "name": "Romanya'da namlulu hava savunma modernizasyonunun takvim ve kalite riski",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "birlesik-krallik-ta-karsi-dron-ve-karsi-atis-kal",
-  "name": "Birleşik Krallık'ta karşı-dron ve karşı-atış kalemlerinin ayrı ihale edilmesi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "balkanlar-baltiklar-kafkasya-ve-afrika-da-kalem-",
-  "name": "Balkanlar, Baltıklar, Kafkasya ve Afrika'da kalem kırılımı",
-  "son_hareket": "2026-11-24"
- },
- {
   "id": "avrupa-da-orta-ve-uzun-menzil-hava-savunma-acigi",
   "name": "Avrupa'da orta ve uzun menzil hava savunma açığının ithal önleyiciyle kapatılması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "bos-mermi-govdesi-ve-dovme-kaleminde-ikinci-kayn",
-  "name": "Boş mermi gövdesi ve dövme kaleminde ikinci kaynak",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "105-mm-ve-155-mm-namlu-ile-mermi-uretiminin-ulus",
-  "name": "105 mm ve 155 mm namlu ile mermi üretiminin ulusallaşması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "orta-kalibre-muhimmatin-ayri-adetli-kalem-olarak",
-  "name": "Orta kalibre mühimmatın ayrı adetli kalem olarak ilan edilmesi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "barut-patlayici-ve-enerjetik-malzeme-darbogazini",
-  "name": "Barut, patlayıcı ve enerjetik malzeme darboğazının ayrı kalem olarak fiyatlanması",
   "son_hareket": "2026-11-24"
  },
  {
@@ -305,33 +440,8 @@
   "son_hareket": "2026-11-24"
  },
  {
-  "id": "avrupa-ve-nato-muhimmat-talebine-ucuncu-ulke-arz",
-  "name": "Avrupa ve NATO mühimmat talebine üçüncü ülke arzının girmesi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "dolum-kapasitesinde-otomasyonun-rekabet-olcutune",
-  "name": "Dolum kapasitesinde otomasyonun rekabet ölçütüne dönüşmesi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "muhimmat-deposu-ve-stok-guvenliginin-ayri-risk-k",
-  "name": "Mühimmat deposu ve stok güvenliğinin ayrı risk kalemi olması",
-  "son_hareket": "2026-11-24"
- },
- {
   "id": "namlulu-yakin-savunmanin-insansiz-deniz-araci-te",
   "name": "Namlulu yakın savunmanın insansız deniz aracı tehdidinde ayrı kalem olarak tanımlanması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "karsi-dron-sensorunun-efektorden-ayri-ihale-edil-2",
-  "name": "Karşı-dron sensörünün efektörden ayrı ihale edilmesi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "karsi-dron-yetkilerinin-ve-sertifikasyon-rejimin",
-  "name": "Karşı-dron yetkilerinin ve sertifikasyon rejiminin tanımlanması",
   "son_hareket": "2026-11-24"
  },
  {
@@ -340,38 +450,8 @@
   "son_hareket": "2026-11-24"
  },
  {
-  "id": "yonlendirilmis-enerjinin-muhimmat-esasli-son-kat",
-  "name": "Yönlendirilmiş enerjinin mühimmat esaslı son katmana alternatif olarak sunulması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "soft-kill-karistirmanin-arac-ustu-ayri-tedarik-k",
-  "name": "Soft-kill karıştırmanın araç üstü ayrı tedarik kalemi olması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "akustik-tespitin-karsi-dron-sartnamelerinde-ayri",
-  "name": "Akustik tespitin karşı-dron şartnamelerinde ayrı kalem olması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "dolanan-muhimmatta-platform-ile-harp-basliginin-",
-  "name": "Dolanan mühimmatta platform ile harp başlığının ayrı tedarik kalemi olması",
-  "son_hareket": "2026-11-24"
- },
- {
   "id": "insansiz-deniz-aracinin-harp-basligi-ve-patlayic",
   "name": "İnsansız deniz aracının harp başlığı ve patlayıcı dolumunun ayrı kalem olarak tanımlanması",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "er-seviyesi-karsi-dron-kabiliyetinin-kalibre-tal-2",
-  "name": "Er seviyesi karşı-dron kabiliyetinin kalibre talebi",
-  "son_hareket": "2026-11-24"
- },
- {
-  "id": "omuzdan-atilan-ve-tek-kullanimlik-muhimmat-kalem",
-  "name": "Omuzdan atılan ve tek kullanımlık mühimmat kaleminin çerçeve sözleşmelere bağlanması",
   "son_hareket": "2026-11-24"
  },
  {

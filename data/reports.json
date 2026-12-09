@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "Bir Türk üreticisi 30x113 mm top kapasitesini Birleşik Krallık'ta dört katına çıkarıyor",
+    "summary": "Günün ekseni namlulu karşı-dron katmanının hem top hem mühimmat tarafında kalemlere bağlanması: CANiK'in Birleşik Krallık iştiraki AEI Systems, 30x113 mm VENOM LR döner namlulu topunun kapasitesini 2028 ortasına kadar dört katına çıkaracak ve ilk faz Mart 2027'de başlıyor — kalibre, 7 Aralık raporundaki XM1223 karşı-dron merminin kalibresidir. ABD Hava Kuvvetleri çift modlu APKWS'i 145 milyon dolarlık IDIQ ve 200 prototiple, uzun dalga kızılötesi arayıcı ve hedefe özgü tam tesirli yakınlık fünyesi taşıyan bir hava-hava roket sistemi olarak bağladı. Aynı gün angajman maliyeti ilk kez dolarla yayımlandı: karşı-hava APKWS II roketi yaklaşık 35 bin dolar, AIM-9X yaklaşık 450 bin dolar. ABD Ordusu'nun 500 milyon dolarlık karşı-dron sözleşmesi ise yine yalnızca elektro-optik sensördür ve Hanwha, K239 Chunmoo'dan THUNDART güdümlü roketi atma olasılığı için Safran ile MBDA'ya mutabakatla bağlandı.",
+    "lead": "CANiK'in Birleşik Krallık iştiraki AEI Systems, Ascot'ta 30x113 mm VENOM LR döner namlulu topunun kapasitesini 2028 ort…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Mühimmat",
+      "Hava Savunma",
+      "Topçu",
+      "ABD",
+      "Türkiye",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "AEI Systems'ta 30x113 mm top kapasitesinin dört katına çıkarılması",
+        "home": "rakip"
+      },
+      {
+        "id": "G2",
+        "label": "Çift modlu APKWS'te 145 milyon dolar ve yakınlık fünyesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "70 mm kovandan atılan RF arayıcılı önleyici ve angajman maliyetinin dolarlanması",
+        "home": "rakip"
+      },
+      {
+        "id": "G4",
+        "label": "ABD Ordusu'nun 500 milyon dolarlık karşı-dron sensör sözleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Hanwha–Safran–MBDA uzun menzilli taarruz mutabakatı",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Almanya'nın 248 adetlik Patria CAVS siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Beş NATO ülkesinin ortak CV90 alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "SIPRI İlk 100'de 766 milyar dolarlık rekor hasılat",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G9",
+        "label": "PAC-3 ACE'in yarı fiyat iddiası",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "WB Group'un 155 mm gaz jeneratörü lisansı",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "Tekne'nin Körfez kritik tesis programındaki birinci faz siparişi",
+        "home": "rakip"
+      }
+    ],
+    "path": "reports/2026-12-09.html"
+  },
+  {
     "date": "2026-12-08",
     "title": "ABD Ordusu 30x113 mm yakınlık fünyeli havada infilak eden karşı-dron mermisini (XM1223) niteliklendirme fazına aldı",
     "summary": "Karşı-dron mühimmatı ilk kez adlandırılmış bir mermi, bütünleşik fünye ve niteliklendirme fazıyla kayda geçti: ABD Ordusu 30x113 mm XM1223 Multi-Mode Proximity Airburst mermisinin ikinci fazını GD-OTS ile fünye ortağı L3Harris'e verdi; mermi XM914 topundan ve M-SHORAD aracından atılıyor, bedel ve adet yok. Aynı gün Avrupa'nın patlayıcı dolum darboğazı ilk kez tonajla yayımlandı — yılda 30–35 bin tonluk ihtiyaca karşı 2028'den sonra 20–25 bin ton kapasite, bugün AB'de tek büyük TNT üreticisi var — ve Pentagon olası bir ek bütçede kritik mühimmat için yaklaşık 45 milyar dolar istedi.",
