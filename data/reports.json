@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "Namlulu karşı-dron katmanının angajman maliyeti ilk kez resmî bir oturumda rakamlandı — 20 mm topla dron başına ~1.200 euro",
+    "summary": "Bir aydır izlenen angajman maliyeti dosyası ilk kez namlulu katmanın lehine kapandı: ABD Temsilciler Meclisi Dış İlişkiler Komitesi'nin 2 Aralık oturumunda emekli Tuğamiral Mark Montgomery, bir Ukraynalı pilotun 20 mm toplarla dokuz Geran IV dronunu dron başına yaklaşık 1.200 euroya düşürdüğünü, her Geran IV'ün ise birkaç yüz bin dolar olduğunu söyledi; aynı oturumda ABD'nin Bahreyn, Katar, Kuveyt ve Suudi Arabistan'ın doğusundaki tesislerini vuran Şahit sınıfı dronlara karşı kabiliyetsiz kaldığı kayda geçti. Buna karşılık yönlendirilmiş enerji ilk kez bedelli bir alım kalemine dönüştü: ABD Hava Kuvvetleri 704. Test Grubu için 30 kW'lık LOCUST X3 lazerine 12,93 milyon dolar bağladı. Danimarka, Ford Ranger üstüne Letonya menşeli BLAZE önleyicisini kuran MODRIN sistemini sahaya sürdü ve karşı-dron ile gözetleme için yaklaşık 2,1 milyar Danimarka kronu ayırdı; Romanya 158,3 milyon euroya iki Airbus SAMOC hava savunma komuta kontrol sistemi alıyor ve ikisinde de namlulu efektör ile mühimmat kalemi yok. Topçu tarafında Mercury, 155 mm sınıfı hassas mühimmat için PGK E5 güdüm modüllerinde L3Harris'ten yeni ve büyük siparişler aldı.",
+    "lead": "ABD Temsilciler Meclisi Dış İlişkiler Komitesi'nin 2 Aralık tarihli oturumunda bir Ukraynalı pilotun 20 mm toplarla dok…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Dolanan Mühimmat",
+      "ABD",
+      "AB",
+      "Körfez"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Namlulu angajman maliyetinin Kongre oturumunda rakamlanması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "ABD Hava Kuvvetleri'nin LOCUST X3 lazer siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Danimarka'nın Ford Ranger üstü MODRIN karşı-dron sistemi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Mercury'nin PGK E5 güdüm modülü siparişleri",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "Romanya'nın iki adetlik Airbus SAMOC alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Lockheed Martin'in IFPC 2. Önleyici fazı",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "Helsing HX-2'nin USSOCOM tarafından alınması",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "KAI'nin K-LUCAS dolanan mühimmatı",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "ASELSAN KILIÇ kamikaze su altı aracının seri üretimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "Zhuhai'de Çin'in sürü karşıtı karşı-dron portföyü",
+        "home": "rakip"
+      }
+    ],
+    "path": "reports/2026-12-10.html"
+  },
+  {
     "date": "2026-12-09",
     "title": "Bir Türk üreticisi 30x113 mm top kapasitesini Birleşik Krallık'ta dört katına çıkarıyor",
     "summary": "Günün ekseni namlulu karşı-dron katmanının hem top hem mühimmat tarafında kalemlere bağlanması: CANiK'in Birleşik Krallık iştiraki AEI Systems, 30x113 mm VENOM LR döner namlulu topunun kapasitesini 2028 ortasına kadar dört katına çıkaracak ve ilk faz Mart 2027'de başlıyor — kalibre, 7 Aralık raporundaki XM1223 karşı-dron merminin kalibresidir. ABD Hava Kuvvetleri çift modlu APKWS'i 145 milyon dolarlık IDIQ ve 200 prototiple, uzun dalga kızılötesi arayıcı ve hedefe özgü tam tesirli yakınlık fünyesi taşıyan bir hava-hava roket sistemi olarak bağladı. Aynı gün angajman maliyeti ilk kez dolarla yayımlandı: karşı-hava APKWS II roketi yaklaşık 35 bin dolar, AIM-9X yaklaşık 450 bin dolar. ABD Ordusu'nun 500 milyon dolarlık karşı-dron sözleşmesi ise yine yalnızca elektro-optik sensördür ve Hanwha, K239 Chunmoo'dan THUNDART güdümlü roketi atma olasılığı için Safran ile MBDA'ya mutabakatla bağlandı.",
