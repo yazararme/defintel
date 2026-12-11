@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-12-11",
+    "title": "Rusya, top ve havada infilak eden 30 mm mühimmatı da içeren bütünleşik karşı-dron paketini ilk kez yurt dışında Güneydoğu Asya'ya açtı",
+    "summary": "Günün ekseni, MKE'nin TOLGA sınıfı kurgusuyla birebir örtüşen bütünleşik bir karşı-dron paketinin bir hedef bölgeye pazarlanması: Rosoboronexport, Anti-Drone Dome'u 10–13 Aralık'ta Hanoi'deki Vietnam Savunma Fuarı'nda ilk kez Rusya dışında sergiledi ve paketin içinde 30 mm havada infilak eden programlanabilir mühimmat atan ZAK-30 Citadel topu, Pantsir-SMD-E füze katmanı ve iki karıştırıcı birlikte yer alıyor; sipariş, fiyat ve teknoloji transferi koşulu açıklanmadı. Barut ve patlayıcı tarafında bir aydır yalnızca itici ve barut kaleminde açık kalan dosya ilk kez bedelle kapanmaya başladı: Teksas merkezli Critical Materials Group, ABD Ordusu DEVCOM'u destekleyen yeni nesil enerjetik malzeme sözleşmelerinde 87 milyon dolar aldı, malzeme ve kalibre verilmedi. Almanya'nın NNbS kapsamındaki FlaRakPz'si ilk kez bir bedele (2024'te 1,2 milyar euro) ve bir prototip tarihine (Mayıs 2029) bağlandı, namlulu unsur yine kendini koruma düzeyinde kaldı. Fransa 155 mm/52 CAESAR NG envanterine 2035'e kadar 41 sistem daha ekliyor ve kalemde ayrı mühimmat yok.",
+    "lead": "Rusya, 30 mm havada infilak eden mühimmatlı topu da içeren bütünleşik karşı-dron paketini 10–13 Aralık'ta Hanoi'de ilk…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Barut ve Patlayıcı",
+      "Topçu",
+      "Güneydoğu Asya",
+      "ABD",
+      "AB"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Rusya'nın Anti-Drone Dome paketinin Vietnam'da sergilenmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G2",
+        "label": "Yeni nesil enerjetik malzemeye 87 milyon dolar",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "FlaRakPz'nin bedeli ve Mayıs 2029 prototip tarihi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Fransa'nın 41 ilave CAESAR NG alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "AeroNous'un 37 milyon şekellik İsrail karşı-dron siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Danimarka'nın FN EVOLYS alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Karman'ın 300 milyon dolarlık roket motoru lülesi anlaşması",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Askalon'un pasif akustik 3B dron takibi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Airbus'ın Tiger için karşı-dron rolü savı",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "Anadrone'un Nellore mühimmat tesisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "ROKETSAN'ın Vietnam fuarı katılımı",
+        "home": "rakip"
+      },
+      {
+        "id": "G12",
+        "label": "COURAGEOUS² Sevilla liman koruma denemeleri",
+        "home": "izleme"
+      },
+      {
+        "id": "G13",
+        "label": "Hindistan'ın ilk nadir toprak mıknatıs tesisi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-11.html"
+  },
+  {
     "date": "2026-12-10",
     "title": "Namlulu karşı-dron katmanının angajman maliyeti ilk kez resmî bir oturumda rakamlandı — 20 mm topla dron başına ~1.200 euro",
     "summary": "Bir aydır izlenen angajman maliyeti dosyası ilk kez namlulu katmanın lehine kapandı: ABD Temsilciler Meclisi Dış İlişkiler Komitesi'nin 2 Aralık oturumunda emekli Tuğamiral Mark Montgomery, bir Ukraynalı pilotun 20 mm toplarla dokuz Geran IV dronunu dron başına yaklaşık 1.200 euroya düşürdüğünü, her Geran IV'ün ise birkaç yüz bin dolar olduğunu söyledi; aynı oturumda ABD'nin Bahreyn, Katar, Kuveyt ve Suudi Arabistan'ın doğusundaki tesislerini vuran Şahit sınıfı dronlara karşı kabiliyetsiz kaldığı kayda geçti. Buna karşılık yönlendirilmiş enerji ilk kez bedelli bir alım kalemine dönüştü: ABD Hava Kuvvetleri 704. Test Grubu için 30 kW'lık LOCUST X3 lazerine 12,93 milyon dolar bağladı. Danimarka, Ford Ranger üstüne Letonya menşeli BLAZE önleyicisini kuran MODRIN sistemini sahaya sürdü ve karşı-dron ile gözetleme için yaklaşık 2,1 milyar Danimarka kronu ayırdı; Romanya 158,3 milyon euroya iki Airbus SAMOC hava savunma komuta kontrol sistemi alıyor ve ikisinde de namlulu efektör ile mühimmat kalemi yok. Topçu tarafında Mercury, 155 mm sınıfı hassas mühimmat için PGK E5 güdüm modüllerinde L3Harris'ten yeni ve büyük siparişler aldı.",

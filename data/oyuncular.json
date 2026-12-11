@@ -9,6 +9,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-11",
+    "u": "/reports/2026-12-11.html#g3"
+   },
+   {
     "g": "2026-12-08",
     "u": "/reports/2026-12-08.html#g5"
    },
@@ -157,7 +161,7 @@
     "u": "/reports/2026-09-14.html#g7"
    }
   ],
-  "son": "2026-12-08",
+  "son": "2026-12-11",
   "sayi_30g": 12
  },
  "nammo": {
@@ -251,7 +255,7 @@
    }
   ],
   "son": "2026-12-06",
-  "sayi_30g": 4
+  "sayi_30g": 3
  },
  "bae-systems": {
   "ad": "BAE Systems",
@@ -986,7 +990,7 @@
    }
   ],
   "son": "2026-12-03",
-  "sayi_30g": 5
+  "sayi_30g": 4
  },
  "northrop-grumman": {
   "ad": "Northrop Grumman",
@@ -1138,6 +1142,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-11",
+    "u": "/reports/2026-12-11.html#g4"
+   },
+   {
     "g": "2026-12-07",
     "u": "/reports/2026-12-07.html#g8"
    },
@@ -1194,7 +1202,7 @@
     "u": "/reports/2026-10-03.html#g10"
    }
   ],
-  "son": "2026-12-07",
+  "son": "2026-12-11",
   "sayi_30g": 6
  },
  "rafael": {
@@ -1205,6 +1213,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/reports/2026-12-11.html#g1"
+   },
    {
     "g": "2026-11-16",
     "u": "/reports/2026-11-16.html#g2"
@@ -1234,8 +1246,8 @@
     "u": "/reports/2026-09-21.html#g3"
    }
   ],
-  "son": "2026-11-16",
-  "sayi_30g": 1
+  "son": "2026-12-11",
+  "sayi_30g": 2
  },
  "iai": {
   "ad": "Israel Aerospace Industries",
@@ -1293,7 +1305,7 @@
    }
   ],
   "son": "2026-12-08",
-  "sayi_30g": 4
+  "sayi_30g": 3
  },
  "anduril": {
   "ad": "Anduril",
@@ -1515,9 +1527,14 @@
   "segmentler": [
    "hafif_silah"
   ],
-  "gunler": [],
-  "son": "",
-  "sayi_30g": 0
+  "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/reports/2026-12-11.html#g6"
+   }
+  ],
+  "son": "2026-12-11",
+  "sayi_30g": 1
  },
  "heckler-koch": {
   "ad": "Heckler & Koch",
@@ -1589,7 +1606,7 @@
    }
   ],
   "son": "2026-11-11",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "iwi": {
   "ad": "Israel Weapon Industries",
@@ -1612,7 +1629,7 @@
    }
   ],
   "son": "2026-11-11",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "cbc-global": {
   "ad": "CBC Global",
@@ -1671,6 +1688,10 @@
    "hava_savunma"
   ],
   "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/haberler/2026-12-11.html?q=Aselsan"
+   },
    {
     "g": "2026-12-10",
     "u": "/reports/2026-12-10.html#g9"
@@ -1936,7 +1957,7 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-12-10",
+  "son": "2026-12-11",
   "sayi_30g": 28
  },
  "roketsan": {
@@ -1946,6 +1967,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/reports/2026-12-11.html#g11"
+   },
    {
     "g": "2026-12-10",
     "u": "/haberler/2026-12-10.html?q=Roketsan"
@@ -2043,8 +2068,8 @@
     "u": "/haberler/2026-09-23.html?q=Roketsan"
    }
   ],
-  "son": "2026-12-10",
-  "sayi_30g": 12
+  "son": "2026-12-11",
+  "sayi_30g": 13
  },
  "repkon": {
   "ad": "Repkon",
@@ -2152,6 +2177,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/haberler/2026-12-11.html?q=Baykar"
+   },
    {
     "g": "2026-12-10",
     "u": "/haberler/2026-12-10.html?q=Baykar"
@@ -2301,8 +2330,8 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-10",
-  "sayi_30g": 17
+  "son": "2026-12-11",
+  "sayi_30g": 18
  },
  "tusas": {
   "ad": "TUSAŞ",
@@ -2358,6 +2387,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/haberler/2026-12-11.html?q=Havelsan"
+   },
    {
     "g": "2026-12-10",
     "u": "/haberler/2026-12-10.html?q=Havelsan"
@@ -2519,14 +2552,18 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-10",
-  "sayi_30g": 15
+  "son": "2026-12-11",
+  "sayi_30g": 16
  },
  "stm": {
   "ad": "STM",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-11",
+    "u": "/haberler/2026-12-11.html?q=STM"
+   },
    {
     "g": "2026-12-07",
     "u": "/haberler/2026-12-07.html?q=STM"
@@ -2616,7 +2653,7 @@
     "u": "/haberler/2026-09-25.html?q=STM"
    }
   ],
-  "son": "2026-12-07",
+  "son": "2026-12-11",
   "sayi_30g": 12
  },
  "asfat": {
@@ -2650,7 +2687,7 @@
    }
   ],
   "son": "2026-12-01",
-  "sayi_30g": 3
+  "sayi_30g": 2
  },
  "fnss": {
   "ad": "FNSS",
