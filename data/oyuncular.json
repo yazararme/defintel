@@ -1984,10 +1984,6 @@
   ],
   "gunler": [
    {
-    "g": "2026-12-12",
-    "u": "/haberler/2026-12-12.html?q=Roketsan"
-   },
-   {
     "g": "2026-12-11",
     "u": "/reports/2026-12-11.html#g11"
    },
@@ -2088,8 +2084,8 @@
     "u": "/haberler/2026-09-23.html?q=Roketsan"
    }
   ],
-  "son": "2026-12-12",
-  "sayi_30g": 14
+  "son": "2026-12-11",
+  "sayi_30g": 13
  },
  "repkon": {
   "ad": "Repkon",
@@ -2197,10 +2193,6 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
-   {
-    "g": "2026-12-12",
-    "u": "/haberler/2026-12-12.html?q=Baykar"
-   },
    {
     "g": "2026-12-11",
     "u": "/haberler/2026-12-11.html?q=Baykar"
@@ -2354,8 +2346,8 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-12",
-  "sayi_30g": 18
+  "son": "2026-12-11",
+  "sayi_30g": 17
  },
  "tusas": {
   "ad": "TUSAŞ",
@@ -2411,10 +2403,6 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
-   {
-    "g": "2026-12-12",
-    "u": "/haberler/2026-12-12.html?q=Havelsan"
-   },
    {
     "g": "2026-12-11",
     "u": "/haberler/2026-12-11.html?q=Havelsan"
@@ -2580,8 +2568,8 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-12",
-  "sayi_30g": 17
+  "son": "2026-12-11",
+  "sayi_30g": 16
  },
  "stm": {
   "ad": "STM",
