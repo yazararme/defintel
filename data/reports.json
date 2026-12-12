@@ -1,5 +1,90 @@
 [
   {
+    "date": "2026-12-12",
+    "title": "Avrupa'nın en büyük kara ordusu topçu ve roket mühimmatını 8 milyar euronun üzerinde tek bir çerçeveye bağlıyor",
+    "summary": "Günün ekseni mühimmatın platformdan ayrı, kendi bedeli ve kendi çerçevesi olan bir kalem olarak kayda geçmesi: Alman tedarik idaresi SMArt 155 akıllı topçu mühimmatı ile 122 mm talim roketi ve EXTRA-S roket mühimmatı için 8 milyar euroyu aşan bir paket hazırladı — GIWS çerçevesi 2045'e, seri teslimler 2029'a, araya giren köprü ise İsrail'den hükümetler arası yaklaşık 1 milyar euroluk alıma bağlı; fonlar gelecek hafta Bütçe Komisyonu'nda. İkinci eksen talep tarafında: Ukraynalı bir üretici Suudi Arabistan'ın hem Sovyet hem NATO standardında mermi piyasasını süpürdüğünü, tedarik zincirinin Avrupa, Pakistan ve Türkiye'ye uzandığını söylüyor; iddia tek kaynaklıdır ve Suudi resmî verisiyle doğrulanmamıştır. ABD Ordusu er seviyesi karşı-dron kabiliyetini ilk kez takvimli bir yarışmaya bağladı — beyaz kitap son tarihi 28 Aralık, Nisan 2027'de Fort Bragg'de er tatbikatı — fakat kalibre ve efektör yazılmadı; aynı alıcı araç üstü karşı-dron için yalnızca kinetik olmayan çözüm arıyor. Namlulu katmanın karşısındaki füze tarafı ise FY2028'den itibaren 11.000 adetlik omuzdan atılan önleyici talebiyle rakamlandı.",
+    "lead": "Alman tedarik idaresi SMArt 155 ile 122 mm talim roketi ve EXTRA-S roket mühimmatını 8 milyar euroyu aşan tek bir paket…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "Topçu",
+      "C-UAS",
+      "Hava Savunma",
+      "ABD",
+      "AB",
+      "Suudi Arabistan"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Bundeswehr'in 8 milyar euroyu aşan SMArt ve roket mühimmatı paketi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Suudi Arabistan'ın mermi piyasasını süpürmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "xTech Dismounted Intercept er seviyesi karşı-dron yarışması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Lockheed QuadStar'ın NGSRI güdümlü atış denemesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "Almanya'da 3 milyar euroluk onay ve ~400 GEM-T",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "ABD Ordusu'nun araç üstü kinetik olmayan karşı-dron çağrısı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Azerbaycan'ın 96 adetlik SAM120 120 mm havanı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Polonya'nın tedarik zincirini özel sektöre açması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G9",
+        "label": "CASIC FK-3000'in 96 önleyicili yapılandırması",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "Dynateq'in modüler bütünleşik karşı-dron platformu",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "Hanwha'nın Suudi Arabistan imalat ve ihracat merkezi stratejisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G12",
+        "label": "Kritik tesislere karşı-dron etkisizleştirme yetkisi talebi",
+        "home": "izleme"
+      },
+      {
+        "id": "G13",
+        "label": "Irak'ta hava savunmasına bütçe dışı özel finansman",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-12.html"
+  },
+  {
     "date": "2026-12-11",
     "title": "Rusya, top ve havada infilak eden 30 mm mühimmatı da içeren bütünleşik karşı-dron paketini ilk kez yurt dışında Güneydoğu Asya'ya açtı",
     "summary": "Günün ekseni, MKE'nin TOLGA sınıfı kurgusuyla birebir örtüşen bütünleşik bir karşı-dron paketinin bir hedef bölgeye pazarlanması: Rosoboronexport, Anti-Drone Dome'u 10–13 Aralık'ta Hanoi'deki Vietnam Savunma Fuarı'nda ilk kez Rusya dışında sergiledi ve paketin içinde 30 mm havada infilak eden programlanabilir mühimmat atan ZAK-30 Citadel topu, Pantsir-SMD-E füze katmanı ve iki karıştırıcı birlikte yer alıyor; sipariş, fiyat ve teknoloji transferi koşulu açıklanmadı. Barut ve patlayıcı tarafında bir aydır yalnızca itici ve barut kaleminde açık kalan dosya ilk kez bedelle kapanmaya başladı: Teksas merkezli Critical Materials Group, ABD Ordusu DEVCOM'u destekleyen yeni nesil enerjetik malzeme sözleşmelerinde 87 milyon dolar aldı, malzeme ve kalibre verilmedi. Almanya'nın NNbS kapsamındaki FlaRakPz'si ilk kez bir bedele (2024'te 1,2 milyar euro) ve bir prototip tarihine (Mayıs 2029) bağlandı, namlulu unsur yine kendini koruma düzeyinde kaldı. Fransa 155 mm/52 CAESAR NG envanterine 2035'e kadar 41 sistem daha ekliyor ve kalemde ayrı mühimmat yok.",

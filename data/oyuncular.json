@@ -191,7 +191,7 @@
    }
   ],
   "son": "2026-12-09",
-  "sayi_30g": 3
+  "sayi_30g": 2
  },
  "knds": {
   "ad": "KNDS",
@@ -367,7 +367,7 @@
    }
   ],
   "son": "2026-12-09",
-  "sayi_30g": 7
+  "sayi_30g": 6
  },
  "elbit": {
   "ad": "Elbit",
@@ -378,6 +378,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2026-12-12",
+    "u": "/reports/2026-12-12.html#g1"
+   },
    {
     "g": "2026-12-04",
     "u": "/reports/2026-12-04.html#g1"
@@ -431,8 +435,8 @@
     "u": "/reports/2026-10-01.html#g11"
    }
   ],
-  "son": "2026-12-04",
-  "sayi_30g": 5
+  "son": "2026-12-12",
+  "sayi_30g": 6
  },
  "hanwha": {
   "ad": "Hanwha",
@@ -443,6 +447,10 @@
    "hava_savunma"
   ],
   "gunler": [
+   {
+    "g": "2026-12-12",
+    "u": "/reports/2026-12-12.html#g11"
+   },
    {
     "g": "2026-12-09",
     "u": "/reports/2026-12-09.html#g5"
@@ -528,8 +536,8 @@
     "u": "/reports/2026-09-14.html#g11"
    }
   ],
-  "son": "2026-12-09",
-  "sayi_30g": 4
+  "son": "2026-12-12",
+  "sayi_30g": 5
  },
  "poongsan": {
   "ad": "Poongsan",
@@ -589,7 +597,7 @@
    }
   ],
   "son": "2026-12-08",
-  "sayi_30g": 3
+  "sayi_30g": 2
  },
  "csg": {
   "ad": "CSG",
@@ -633,7 +641,7 @@
    }
   ],
   "son": "2026-12-09",
-  "sayi_30g": 3
+  "sayi_30g": 2
  },
  "pgz": {
   "ad": "PGZ",
@@ -681,7 +689,7 @@
    }
   ],
   "son": "2026-12-08",
-  "sayi_30g": 7
+  "sayi_30g": 6
  },
  "munitions-india": {
   "ad": "Munitions India",
@@ -808,6 +816,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-12",
+    "u": "/reports/2026-12-12.html#g1"
+   },
+   {
     "g": "2026-12-08",
     "u": "/reports/2026-12-08.html#g5"
    },
@@ -824,7 +836,7 @@
     "u": "/reports/2026-10-03.html#g12"
    }
   ],
-  "son": "2026-12-08",
+  "son": "2026-12-12",
   "sayi_30g": 3
  },
  "junghans": {
@@ -1689,6 +1701,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-12",
+    "u": "/haberler/2026-12-12.html?q=Aselsan"
+   },
+   {
     "g": "2026-12-11",
     "u": "/haberler/2026-12-11.html?q=Aselsan"
    },
@@ -1957,7 +1973,7 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-12-11",
+  "son": "2026-12-12",
   "sayi_30g": 28
  },
  "roketsan": {
@@ -1967,6 +1983,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2026-12-12",
+    "u": "/haberler/2026-12-12.html?q=Roketsan"
+   },
    {
     "g": "2026-12-11",
     "u": "/reports/2026-12-11.html#g11"
@@ -2068,8 +2088,8 @@
     "u": "/haberler/2026-09-23.html?q=Roketsan"
    }
   ],
-  "son": "2026-12-11",
-  "sayi_30g": 13
+  "son": "2026-12-12",
+  "sayi_30g": 14
  },
  "repkon": {
   "ad": "Repkon",
@@ -2177,6 +2197,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-12",
+    "u": "/haberler/2026-12-12.html?q=Baykar"
+   },
    {
     "g": "2026-12-11",
     "u": "/haberler/2026-12-11.html?q=Baykar"
@@ -2330,7 +2354,7 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-11",
+  "son": "2026-12-12",
   "sayi_30g": 18
  },
  "tusas": {
@@ -2387,6 +2411,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-12",
+    "u": "/haberler/2026-12-12.html?q=Havelsan"
+   },
    {
     "g": "2026-12-11",
     "u": "/haberler/2026-12-11.html?q=Havelsan"
@@ -2552,8 +2580,8 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-11",
-  "sayi_30g": 16
+  "son": "2026-12-12",
+  "sayi_30g": 17
  },
  "stm": {
   "ad": "STM",
@@ -2654,7 +2682,7 @@
    }
   ],
   "son": "2026-12-11",
-  "sayi_30g": 12
+  "sayi_30g": 11
  },
  "asfat": {
   "ad": "ASFAT",
@@ -2825,8 +2853,13 @@
   "ad": "Meteksan",
   "rol": "emsal",
   "segmentler": [],
-  "gunler": [],
-  "son": "",
-  "sayi_30g": 0
+  "gunler": [
+   {
+    "g": "2026-12-12",
+    "u": "/haberler/2026-12-12.html?q=Meteksan"
+   }
+  ],
+  "son": "2026-12-12",
+  "sayi_30g": 1
  }
 }
