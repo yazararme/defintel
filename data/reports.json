@@ -1,5 +1,70 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "Savunma sanayiine patlayıcı veren bir devlet tesisinde 11 ölü ve 1.700'den fazla yaralıyla sonuçlanan patlamalar",
+    "summary": "Günün ekseni patlayıcı arzının kendisi: Belgrad'ın güneybatısındaki Barič'te, savunma sanayiine patlayıcı ve malzeme tedarik eden devlet sermayeli Prva Iskra tesisinde 12 Aralık sabahı meydana gelen patlamalarda en az 11 kişi öldü, 1.700'den fazla kişi yaralandı ve yaklaşık 6.000 kişi tahliye edildi; sebep bilinmiyor, görevli savunma bakanı sabotajı dışlamadığını söyledi ve üretim ile ihracata etkisi henüz yayımlanmadı. İkinci eksen ABD'de son katmanın tanımı: FY27 NDAA'nın karşı-dron önleyicileri için beş yıla kadar çok yıllı sözleşme yetkisi veren maddesi yalnızca APKWS, FALCO, Javelin ve GMLRS'i sayıyor — hiçbir kalibre ya da mermi kalemi yok — ve tasarı 10 Aralık'ta usul oylamasının 197-224 düşmesiyle askıda; Kural Komitesi 14 Aralık'ta toplanıyor. Soft-kill tarafında ABD Ordusu, dronu radyo frekansıyla devralıp indiren EnforceAir2 için 200 milyon dolara kadar üç yıllık bir süresiz anlaşma verdi ve ilk sipariş 2,7 milyon dolarlık sensördür. Mühimmat sanayi tabanında Çek CSG, ABD iştiraki üzerinden yedi ABD mühimmat fabrikasının modernizasyonunda beş yıllık bir çerçeveye ve Iowa'da ayda 36.000 adetlik 155 mm dolum kompleksine yerleşti.",
+    "lead": "Barič'teki devlet sermayeli Prva Iskra patlayıcı tesisinde 12 Aralık sabahı meydana gelen patlamalarda en az 11 kişi öl…",
+    "alarm": true,
+    "alarm_title": "Sırbistan'da devlet patlayıcı tesisinde patlama",
+    "tags": [
+      "Barut ve Patlayıcı",
+      "Mühimmat",
+      "C-UAS",
+      "Hava Savunma",
+      "ABD",
+      "Balkanlar",
+      "Tedarik Zinciri"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Sırbistan'da Prva Iskra patlayıcı tesisinde patlama",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "NDAA'nın karşı-dron önleyici çok yıllı maddesinin askıya alınması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "D-Fend'e 200 milyon dolarlık kinetik olmayan karşı-dron anlaşması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "CSG'nin ABD mühimmat fabrikası çerçevesi ve Iowa dolum kompleksi",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "Kosova'nın ilk hava savunma füze sistemi alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Letonya'nın önleyici takımının canlı atış eğitimi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "ABD'de 19 Mart'a kadar geçici bütçe",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Leonardo'nun yeni kara platformları bölümü",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Birleşik Krallık'ta L115A4'ün 2030 hizmetten çıkış tarihi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-13.html"
+  },
+  {
     "date": "2026-12-12",
     "title": "Avrupa'nın en büyük kara ordusu topçu ve roket mühimmatını 8 milyar euronun üzerinde tek bir çerçeveye bağlıyor",
     "summary": "Günün ekseni mühimmatın platformdan ayrı, kendi bedeli ve kendi çerçevesi olan bir kalem olarak kayda geçmesi: Alman tedarik idaresi SMArt 155 akıllı topçu mühimmatı ile 122 mm talim roketi ve EXTRA-S roket mühimmatı için 8 milyar euroyu aşan bir paket hazırladı — GIWS çerçevesi 2045'e, seri teslimler 2029'a, araya giren köprü ise İsrail'den hükümetler arası yaklaşık 1 milyar euroluk alıma bağlı; fonlar gelecek hafta Bütçe Komisyonu'nda. İkinci eksen talep tarafında: Ukraynalı bir üretici Suudi Arabistan'ın hem Sovyet hem NATO standardında mermi piyasasını süpürdüğünü, tedarik zincirinin Avrupa, Pakistan ve Türkiye'ye uzandığını söylüyor; iddia tek kaynaklıdır ve Suudi resmî verisiyle doğrulanmamıştır. ABD Ordusu er seviyesi karşı-dron kabiliyetini ilk kez takvimli bir yarışmaya bağladı — beyaz kitap son tarihi 28 Aralık, Nisan 2027'de Fort Bragg'de er tatbikatı — fakat kalibre ve efektör yazılmadı; aynı alıcı araç üstü karşı-dron için yalnızca kinetik olmayan çözüm arıyor. Namlulu katmanın karşısındaki füze tarafı ise FY2028'den itibaren 11.000 adetlik omuzdan atılan önleyici talebiyle rakamlandı.",
