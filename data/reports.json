@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "Hizmetteki 23 mm hava savunma topu yapay zekâ destekli karşı-dron atış kontrolüyle güncellendi",
+    "summary": "Günün ekseni namlulu katmanın bir alıcıda yeniden değer kazanması: Hindistan, hizmetteki ZU-23 çift namlulu 23 mm hava savunma topuna otomatik tespit, kilitlenme ve sürekli takip veren yapay zekâ destekli bir karşı-dron atış kontrolü ekledi; kalem bir ordu yarışmasında sergilendi, mühimmat tipi, adet ve bedel yazılmadı. Barič'teki patlayıcı tesisinde yangın kontrol altına alındı fakat patlamalar sürüyor, can kaybı 13'e çıktı ve üretim ile ihracat durumu hâlâ yayımlanmadı. Almanya'nın mühimmat paketinde roket topçusu kalemi tek başına 7 milyar euro (7,6 milyar dolar) olarak ayrıştı ve 122 mm talim roketi iz dolgulu ayrı bir ürün kalemi olarak tarif edildi. Afrika'da bir alıcı Çin menşeli güdümlü roket fırlatıcısı ile orta menzilli hava savunma sistemini geçit töreninde sergiledi, ABD'de ise anavatan alçak irtifa savunması yine yalnızca füze fırlatıcısına bağlandı.",
+    "lead": "Hindistan, hizmetteki ZU-23 çift namlulu 23 mm hava savunma topuna otomatik tespit, kilitlenme ve sürekli takip veren y…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Roket ve Füze",
+      "Barut ve Patlayıcı",
+      "Güney Asya",
+      "Afrika"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "ZU-23 topuna yapay zekâ destekli karşı-dron atış kontrolü",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Barič patlayıcı tesisinde yangının kontrol altına alınması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Alman roket topçusu mühimmatının 7 milyar euroyu aşan kalemi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Burkina Faso'nun Çin menşeli roket ve hava savunma sistemleri",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Palm Beach'te sürekli dolu tutulan yer-hava füze fırlatıcıları",
+        "home": "gelismeler"
+      }
+    ],
+    "path": "reports/2026-12-14.html"
+  },
+  {
     "date": "2026-12-13",
     "title": "Savunma sanayiine patlayıcı veren bir devlet tesisinde 11 ölü ve 1.700'den fazla yaralıyla sonuçlanan patlamalar",
     "summary": "Günün ekseni patlayıcı arzının kendisi: Belgrad'ın güneybatısındaki Barič'te, savunma sanayiine patlayıcı ve malzeme tedarik eden devlet sermayeli Prva Iskra tesisinde 12 Aralık sabahı meydana gelen patlamalarda en az 11 kişi öldü, 1.700'den fazla kişi yaralandı ve yaklaşık 6.000 kişi tahliye edildi; sebep bilinmiyor, görevli savunma bakanı sabotajı dışlamadığını söyledi ve üretim ile ihracata etkisi henüz yayımlanmadı. İkinci eksen ABD'de son katmanın tanımı: FY27 NDAA'nın karşı-dron önleyicileri için beş yıla kadar çok yıllı sözleşme yetkisi veren maddesi yalnızca APKWS, FALCO, Javelin ve GMLRS'i sayıyor — hiçbir kalibre ya da mermi kalemi yok — ve tasarı 10 Aralık'ta usul oylamasının 197-224 düşmesiyle askıda; Kural Komitesi 14 Aralık'ta toplanıyor. Soft-kill tarafında ABD Ordusu, dronu radyo frekansıyla devralıp indiren EnforceAir2 için 200 milyon dolara kadar üç yıllık bir süresiz anlaşma verdi ve ilk sipariş 2,7 milyon dolarlık sensördür. Mühimmat sanayi tabanında Çek CSG, ABD iştiraki üzerinden yedi ABD mühimmat fabrikasının modernizasyonunda beş yıllık bir çerçeveye ve Iowa'da ayda 36.000 adetlik 155 mm dolum kompleksine yerleşti.",
