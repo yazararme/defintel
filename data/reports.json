@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "Almanya yaklaşık 400 GEM-T önleyicisini 2,4 milyar euroya imzaladı",
+    "summary": "Günün ekseni alçak ve orta irtifa son katmanının Avrupa'da üst üste mermi dışına yazılması: Almanya, bir aydır teyidi beklenen yaklaşık 400 adetlik PAC-2 GEM-T alımını 2,4 milyar euroya, yaklaşık 570 milyon euroluk peşin ödemeyle imzaladı; Fransa ise önleyici dron geliştirmek üzere sekiz firmayı ELISA yenilik ortaklığında 18,7 milyon euroyla yarıştırmaya başladı ve İsviçre IRIS-T SLM atış birimi sayısını yediye çıkarma kararını güncelledi. Üç kalemin üçünde de namlulu unsur, kalibre ve mühimmat yok. Ters yönde iki kalem var: Birleşik Krallık yeni üretim Storm Shadow için ayrılan fonu düşük maliyetli kitlesel mühimmata kaydırdığını resmî oturumda kayda geçirdi ve Çin'de 400 saldırgan drona karşı 610 önleyici dronla kurgulanan tatbikatta ilk katman karıştırma, aldatma ve top atışı olarak tarif edildi — ancak 100'den fazla saldırgan çekirdek çevreye ulaştı. ABD Deniz Piyadeleri orta sınıf organik hassas atış programının ilk fazında Heaviside'ın TYR dolanan mühimmatını seçti; ilk teslimler 2027 ilkbaharında bekleniyor.",
+    "lead": "Almanya yaklaşık 400 adetlik PAC-2 GEM-T önleyicisini 2,4 milyar euroya, yaklaşık 570 milyon euro peşin ödemeyle Raythe…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Hava Savunma",
+      "C-UAS",
+      "Mühimmat",
+      "Dolanan Mühimmat",
+      "TOLGA",
+      "AB",
+      "ABD"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Almanya'nın 2,4 milyar euroluk GEM-T imzası",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Fransa'nın ELISA önleyici dron ortaklığı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Storm Shadow fonunun düşük maliyetli kitlesel mühimmata kaydırılması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Çin'de 610'a karşı 400 dronlu karşı-dron tatbikatı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "ABD Deniz Piyadeleri'nin TYR dolanan mühimmatı seçimi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "İsviçre'nin iki ilave IRIS-T SLM atış birimi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "STARK'ın bütünleşik karşı-dron sistemi",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "AVIC PLFR-1 yeniden kullanılabilir önleyicisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Elbit'e 500 milyon dolarlık ulusal sözleşme",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "BeephoniX akustik karşı-dron sensörü",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-15.html"
+  },
+  {
     "date": "2026-12-14",
     "title": "Hizmetteki 23 mm hava savunma topu yapay zekâ destekli karşı-dron atış kontrolüyle güncellendi",
     "summary": "Günün ekseni namlulu katmanın bir alıcıda yeniden değer kazanması: Hindistan, hizmetteki ZU-23 çift namlulu 23 mm hava savunma topuna otomatik tespit, kilitlenme ve sürekli takip veren yapay zekâ destekli bir karşı-dron atış kontrolü ekledi; kalem bir ordu yarışmasında sergilendi, mühimmat tipi, adet ve bedel yazılmadı. Barič'teki patlayıcı tesisinde yangın kontrol altına alındı fakat patlamalar sürüyor, can kaybı 13'e çıktı ve üretim ile ihracat durumu hâlâ yayımlanmadı. Almanya'nın mühimmat paketinde roket topçusu kalemi tek başına 7 milyar euro (7,6 milyar dolar) olarak ayrıştı ve 122 mm talim roketi iz dolgulu ayrı bir ürün kalemi olarak tarif edildi. Afrika'da bir alıcı Çin menşeli güdümlü roket fırlatıcısı ile orta menzilli hava savunma sistemini geçit töreninde sergiledi, ABD'de ise anavatan alçak irtifa savunması yine yalnızca füze fırlatıcısına bağlandı.",

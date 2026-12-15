@@ -1,5 +1,10 @@
 [
  {
+  "id": "beephonix-akustik-karsi-dron-sensoru",
+  "name": "BeephoniX akustik karşı-dron sensörü",
+  "son_hareket": "2026-12-15"
+ },
+ {
   "id": "abd-deniz-piyadeleri-drone-round",
   "name": "ABD Deniz Piyadeleri \"Drone Round\" 5,56x45 mm çok parçacıklı mermi",
   "son_hareket": "2026-12-14"
