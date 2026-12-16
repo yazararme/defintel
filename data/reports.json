@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "NATO ajansı dört Avrupa ülkesi için 2,42 milyar euroluk GEM-T önleyicisini beş yıllık çerçeveyle Bavyera'daki ortak girişime bağladı",
+    "summary": "Günün ekseni Avrupa'da önleyici sarf malzemesinin kurumsallaşması: NATO Destek ve Tedarik Ajansı, Almanya, Hollanda, İspanya ve İsveç için 2,42 milyar euroluk (2,6 milyar dolar) PAC-2 GEM-T önleyici siparişini Raytheon–MBDA ortak girişimi COMLOG'a verdi; bu, COMLOG'la yapılan yeni beş yıllık çerçevenin ilk siparişi ve üretim Bavyera'daki yeni tesiste yapılacak — adet açıklanmadı, kalemde top, kalibre ve mermi yok. İkinci eksen maliyet savının alıcı tarafından kurulması: ABD'de Dugway'de 7–14 Aralık'ta yapılan Yönlendirilmiş Enerji Gauntlet ikinci fazında yüksek enerjili lazerler tekil ve sürü hâlindeki dronlara karşı denendi, dört firmaya 1'er milyon dolarlık mühendislik tasarım sözleşmesi verildi ve lazerin gerekçesi açıkça 'pahalı mühimmat' yerine elektrik gücü olarak yazıldı. Tayvan 972,2 milyon dolarlık 2.299 setlik dron ihalesinde Çin menşeini marka adına kadar yasakladı; ABD Savunma Bakanlığı yeniden kullanılabilir bomba bırakıcı dron sınıfını dört kazananla açtı; platform yeniden kullanılabilir, taşınan unsur ise birden çok harp başlığı olarak tarif edildi. Güney Kore'de Hyundai WIA dakikada 30 atışlık, iki robot kolla doldurulan otomatik 81 mm araç üstü havan sistemini tanıttı.",
+    "lead": "NATO Destek ve Tedarik Ajansı dört Avrupa ülkesi için 2,42 milyar euroluk (2,6 milyar dolar) GEM-T önleyici siparişini…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Topçu",
+      "NATO/NSPA",
+      "ABD",
+      "İhale",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "NSPA'nın dört ülkeli 2,42 milyar euroluk GEM-T çerçevesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Dugway Yönlendirilmiş Enerji Gauntlet ikinci fazı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Tayvan'ın marka düzeyinde menşe yasaklı dron ihalesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "ABD'nin yeniden kullanılabilir bomba bırakıcı dron sınıfı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Hyundai WIA otomatik 81 mm araç üstü havanı",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Diehl RAAVEN uzun menzilli efektörü",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "Lockheed Martin'in dört güç sınıfında lazer beyanı",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Türkiye–Mısır savunma iş birliği yol haritası",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-16.html"
+  },
+  {
     "date": "2026-12-15",
     "title": "Almanya yaklaşık 400 GEM-T önleyicisini 2,4 milyar euroya imzaladı",
     "summary": "Günün ekseni alçak ve orta irtifa son katmanının Avrupa'da üst üste mermi dışına yazılması: Almanya, bir aydır teyidi beklenen yaklaşık 400 adetlik PAC-2 GEM-T alımını 2,4 milyar euroya, yaklaşık 570 milyon euroluk peşin ödemeyle imzaladı; Fransa ise önleyici dron geliştirmek üzere sekiz firmayı ELISA yenilik ortaklığında 18,7 milyon euroyla yarıştırmaya başladı ve İsviçre IRIS-T SLM atış birimi sayısını yediye çıkarma kararını güncelledi. Üç kalemin üçünde de namlulu unsur, kalibre ve mühimmat yok. Ters yönde iki kalem var: Birleşik Krallık yeni üretim Storm Shadow için ayrılan fonu düşük maliyetli kitlesel mühimmata kaydırdığını resmî oturumda kayda geçirdi ve Çin'de 400 saldırgan drona karşı 610 önleyici dronla kurgulanan tatbikatta ilk katman karıştırma, aldatma ve top atışı olarak tarif edildi — ancak 100'den fazla saldırgan çekirdek çevreye ulaştı. ABD Deniz Piyadeleri orta sınıf organik hassas atış programının ilk fazında Heaviside'ın TYR dolanan mühimmatını seçti; ilk teslimler 2027 ilkbaharında bekleniyor.",
