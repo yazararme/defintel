@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "Elbit, Almanya'ya 4,9 milyar dolarlık EXTRA ve talim roketi paketini imzaladı ve Diehl ile Almanya'da üretim hattı kuruyor",
+    "summary": "Günün ekseni Avrupa'da roket mühimmatı talebinin tek bir ithal aileye ve ülke içi bir üretim hattına bağlanması: Elbit, Almanya'dan yaklaşık 4,915 milyar dolarlık (4,49 milyar euro) tarihinin en büyük paketini aldı; 955 milyon dolarlık dört yıllık hükümetler arası kısım köprü teslimleri, 3,96 milyar dolarlık on yıllık Diehl çerçevesi ise EXTRA güdümlü füzeleri, talim roketlerini ve EuroPULS fırlatıcısını kapsıyor, üretim ortak girişimle Almanya'ya taşınıyor; kalibre ve adet yazılmadı. İkinci eksen karşı-dron bütçesinin ölçeği: ABD Savaş Bakanı 15 Aralık'taki sanayi gününde FY27 talebinde karşı-dronu 4,9 milyar dolarla sekiz hattın en büyüğü olarak sıraladı — bu, üç taarruz dron hattının toplamı olan 3,2 milyar doların üzerinde, fakat hiçbir hatta top, kalibre ya da mermi yazılmadı. Mühimmat tarafında Almanya, 8,5 milyar euroluk çerçeve altında 1 milyar euronun üzerinde DM141 ve DM151 155 mm mermi ile MTLS DM92 modüler barut çekti; teslim 2029 sonunda bitiyor. Hanoi'deki VIDEX 2026'da Viettel, 25 mm yakınlık fünyeli ve programlanabilir havada infilak eden mühimmat kullanan bir karşı-dron kurgusu ile 37 mm ikiz namlulu araç üstü hava savunma sistemini sergiledi; fünye kalemi bir aydır ilk kez adlandırıldı. AB Savunma Fonu 2027 programında 1 milyar euronun efektör payı 100 kW üstü lazere, railgun'a ve sürüye yazıldı; namlulu hava savunma ve topçu mühimmatı kalemi yok.",
+    "lead": "Elbit, Almanya'dan yaklaşık 4,915 milyar dolarlık (4,49 milyar euro) tarihinin en büyük paketini aldı; 955 milyon dolar…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Roket ve Füze",
+      "AB",
+      "ABD",
+      "Savunma Bütçesi"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Elbit'in Almanya'ya 4,9 milyar dolarlık roket mühimmatı paketi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "FY27 talebinde karşı-dronun sekiz hattın en büyüğü olması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Almanya'nın 1 milyar euroluk 155 mm mermi ve modüler barut çekişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Viettel'in 25 mm fünyeli ve 37 mm namlulu hava savunma kalemleri",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "AB Savunma Fonu 2027 çalışma programı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Almanya'nın 1,9 milyar dolarlık araç üstü Patriot atış birimleri",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "ABD Hava Kuvvetleri'nin 52 üste nokta savunma kariyer alanı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "AVIC PLFR-1'in yeniden kullanılabilirliğinin üreticice teyidi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Saab'ın Moldova kısa menzilli hava savunma sözleşmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "MBDA öncülüğünde HYDIS2dp hipersonik önleyici konsorsiyumu",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "Finlandiya Sınır Muhafaza'nın 76 milyon euroluk karşı-dron kabiliyeti",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-18.html"
+  },
+  {
     "date": "2026-12-17",
     "title": "Rheinmetall 35 mm namlulu Skyranger 35'i adı açıklanmayan yeni bir ihracat müşterisine sattı",
     "summary": "Günün ekseni namlulu hava savunmanın ihracat tarafında bir rakibe yazılması: Rheinmetall, adı açıklanmayan bir uluslararası müşteriden 35x228 mm namlulu Skyranger 35 kısa menzilli hava savunma sistemi siparişi aldı; bedel 'yüksek iki haneli milyon euro', sipariş yedek parça paketi ile ek sistem opsiyonu içeriyor, teslimler 2027 sonunda başlıyor, adet ve müşteri ülke açıklanmadı ve kalemde ayrı bir mühimmat unsuru yok. İkinci eksen lazer savının ölçeğinin daralması: 16 Aralık raporunda firma adları ve güç sınıfları açıklanmamış olan Dugway yarışmasında yedi takımdan dördünün 1'er milyon dolarlık sözleşme aldığı ve sahaya getirilen lazerlerin 3–20 kW aralığında kaldığı yayımlandı — bir rakibin bir gün önce 50–500 kW olarak sıraladığı sınıflarla aynı değil. Lockheed Martin düşük maliyetli JR3 talim roketinin üçüncü denemesinde 24 roketlik tam yaylımı attı; Birleşik Krallık 2026 Silahlı Kuvvetler Kanunu ile savunma personeline onaylı karşı-dron teçhizatı kullanma yetkisi verdi, hiçbir efektör adlandırılmadı; mühimmat üreticisi Global Ordnance Holdings sarf edilebilir dron sürüsü üreticisi AG3 Labs'i satın aldı.",
