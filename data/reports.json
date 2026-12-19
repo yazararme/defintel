@@ -1,5 +1,76 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "Leonardo, Michelangelo Dome'un karşı-dron katmanını 30, 40 ve 76 mm namlulu HYSTRIX ailesiyle açtı ve 30–40 mm tabakaya yakınlık fünyeli programlanabilir mermi yazdı",
+    "summary": "Günün birinci ekseni namlulu karşı-dronun bir ulusal mimarinin ilk katmanı olarak ilan edilmesi: Leonardo, İtalya'nın Michelangelo Dome hava savunma mimarisinin karşı-dron ayağı olarak HYSTRIX 30, HYSTRIX 40 ve HYSTRIX 76 namlulu sistemlerini tanıttı; 30 ve 40 mm tabaka yakınlık fünyeli programlanabilir mermi kullanıyor, 76 mm ise 76/62 Sovraponte deniz topundan türetildi — müşteri, sipariş ve angajman maliyeti yok. İkinci eksen bir rakip grubun enerjetikten fünyeye kadar olan zinciri AB içinde aynı anda kurması: CSG, Estonya devletiyle %49/%51 ortaklıkta Baltıklar'ın ilk RDX fabrikasını 176 milyon euroluk proje bedeliyle kuruyor; aynı grubun yarısına sahip olduğu ZVS Holding'in yedi yıllık ve 58 milyar euro tavanlı Slovak çerçevesine Letonya katılıp 155 mm mermi ve parça için yaklaşık 160 milyon euroluk sipariş verdi; Güney Afrikalı Reunert ise elektronik büyük kalibre topçu fünyesi için Slovakya'da CSG ile %51/%49 ortak girişim kuruyor. Topçu tarafında Bundeswehr, SMArt155 seri üretimi için Rheinmetall–Diehl ortak girişimi GIWS ile yüksek tek haneli milyar euro değerinde bir çerçeve imzaladı; ilk çekiş yüksek üç haneli milyon euro. Karşı-dron bütçesinde ABD, er seviyesi yeni nesil karşı-dron için 500 milyon dolarlık IDIQ'yu 76 teklif arasından karıştırıcı üreticisi DZYNE'a verdi. Finlandiya Deniz Kuvvetleri 1984'ten beri kullandığı sabit 130 mm kule toplarını Elbit ATMOS 155 mm araç üstü obüsle değiştiriyor; Arnavutluk ilk HIMARS fırlatıcılarını imzaladı ve paketin ayrı bir kalemi 72 adet GMLRS roketidir.",
+    "lead": "Leonardo, Michelangelo Dome'un karşı-dron katmanını 30, 40 ve 76 mm namlulu HYSTRIX ailesiyle açtı; 30 ve 40 mm tabaka…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Topçu",
+      "Mühimmat",
+      "Barut ve Patlayıcı",
+      "TOLGA",
+      "AB",
+      "Ortak Üretim"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Leonardo Falcon Shield ER ve HYSTRIX namlulu ailesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G2",
+        "label": "Bundeswehr SMArt155 seri üretim çerçevesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "CSG'nin Estonya'daki RDX fabrikası",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Letonya'nın ZVS çerçevesine katılması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Reunert Fuchs Electronics fünye kapasitesi ve Slovakya ortak girişimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "DZYNE'a 500 milyon dolarlık karşı-dron IDIQ'su",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Finlandiya'nın sabit kıyı toplarını ATMOS 155 mm ile değiştirmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Arnavutluk'un ilk HIMARS ve 72 GMLRS paketi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G9",
+        "label": "MESKO–EURENCO Pionki modüler barut ortak girişimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "İsveç Luleå sınıfı fırkateyn topları",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-19.html"
+  },
+  {
     "date": "2026-12-18",
     "title": "Elbit, Almanya'ya 4,9 milyar dolarlık EXTRA ve talim roketi paketini imzaladı ve Diehl ile Almanya'da üretim hattı kuruyor",
     "summary": "Günün ekseni Avrupa'da roket mühimmatı talebinin tek bir ithal aileye ve ülke içi bir üretim hattına bağlanması: Elbit, Almanya'dan yaklaşık 4,915 milyar dolarlık (4,49 milyar euro) tarihinin en büyük paketini aldı; 955 milyon dolarlık dört yıllık hükümetler arası kısım köprü teslimleri, 3,96 milyar dolarlık on yıllık Diehl çerçevesi ise EXTRA güdümlü füzeleri, talim roketlerini ve EuroPULS fırlatıcısını kapsıyor, üretim ortak girişimle Almanya'ya taşınıyor; kalibre ve adet yazılmadı. İkinci eksen karşı-dron bütçesinin ölçeği: ABD Savaş Bakanı 15 Aralık'taki sanayi gününde FY27 talebinde karşı-dronu 4,9 milyar dolarla sekiz hattın en büyüğü olarak sıraladı — bu, üç taarruz dron hattının toplamı olan 3,2 milyar doların üzerinde, fakat hiçbir hatta top, kalibre ya da mermi yazılmadı. Mühimmat tarafında Almanya, 8,5 milyar euroluk çerçeve altında 1 milyar euronun üzerinde DM141 ve DM151 155 mm mermi ile MTLS DM92 modüler barut çekti; teslim 2029 sonunda bitiyor. Hanoi'deki VIDEX 2026'da Viettel, 25 mm yakınlık fünyeli ve programlanabilir havada infilak eden mühimmat kullanan bir karşı-dron kurgusu ile 37 mm ikiz namlulu araç üstü hava savunma sistemini sergiledi; fünye kalemi bir aydır ilk kez adlandırıldı. AB Savunma Fonu 2027 programında 1 milyar euronun efektör payı 100 kW üstü lazere, railgun'a ve sürüye yazıldı; namlulu hava savunma ve topçu mühimmatı kalemi yok.",
