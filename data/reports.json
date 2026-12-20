@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "Leonardo, HYSTRIX 40 ve 76 ile üç dronu 1.000–2.000 m'de canlı atışla düşürdü ama menzilde patlayıcı dolgu yasak olduğu için parçacıksız mermi kullandı",
+    "summary": "Günün ekseni namlulu karşı-dronun duyuru düzeyinden canlı atışa geçmesi: Leonardo'nun 19 Aralık'ta yayımlanan deneme kaleminde HYSTRIX 40 bir DJI Matrice 300'ü yaklaşık 1.000 m'de üç mermilik seri atışla, bir Icon V2 hibrit VTOL'ü biraz daha uzakta, HYSTRIX 76 ise ikinci bir Matrice 300'ü yaklaşık 2.000 m'de düşürdü; menzilde patlayıcı dolgulu mühimmat yasak olduğu için parça tesirli mermi yerine parçacık üretmeyen flash-no-frag mermi kullanıldı ve kaynak Icon V2'nin parçayla değil basınç ve kablo hasarıyla düştüğünü yazıyor. İkinci eksen aynı mimarinin düşük maliyetli ucu: Güney Afrikalı Centauri'nin TriAD ailesi tespit tarafında RF, radar ve optik, tesir tarafında ise 30x113 mm havada infilak eden mermi, 40 mm bombaatar, 12,7 ve 7,62 mm silahlarla kurulu ve kaynak rakip füze çözümlerinin milyon dolar mertebesinde olduğunu belirtiyor; adlandırılmış müşteri ve sipariş yok. Tedarik tarafında Finlandiya Savunma Bakanlığı, kıyı topçusu ihalesinde askerî gerekleri karşılayan tek sistemin Elbit ATMOS olduğunu açıkladı ve bakan bazı kabiliyetlerde uygun sistemlerin Avrupa'da her zaman bulunmadığını söyledi; Bakanlar Maliye Komitesi alımı 17 Aralık'ta onayladı, adet ve bedel açıklanmadı. ABD Ordusu, Epirus'un yüksek güçlü mikrodalga Leonidas sisteminin araç üstü kurgusu için 18 milyon dolarlık genişletme verdi; 2027 sonuna kadar sürüyor ve hiçbir kalibre taşımıyor. Romanya hava sahasına Karadeniz üzerinden giren bir dron 19 Aralık'ta F-16'larla düşürüldü; kullanılan silah açıklanmadı. Saab, AB Avrupa Barış Kolaylığı finansmanıyla Moldova'ya yaklaşık 300 milyon İsveç kronluk kısa menzilli hava savunma sistemi tedarik edecek.",
+    "lead": "Leonardo'nun namlulu karşı-dron ailesi canlı atışta üç dronu 1.000 ve 2.000 m'de düşürdü, fakat menzilde patlayıcı dolg…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Topçu",
+      "TOLGA",
+      "Dolanan Mühimmat",
+      "Afrika"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Falcon Shield ER canlı atış denemesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G2",
+        "label": "Centauri TriAD 30x113 mm karşı-dron ailesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G3",
+        "label": "Finlandiya'da ATMOS'un tek uygun teklif ilan edilmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Epirus araç üstü Leonidas genişletmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Romanya'da dronun F-16'larla düşürülmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Saab'ın Moldova kısa menzilli hava savunma sözleşmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "ASELSAN TOLUN-F dörtlü salvo denemesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Almanya'nın KNDS'de %50 pay sözleşmesi",
+        "home": "rakip"
+      }
+    ],
+    "path": "reports/2026-12-20.html"
+  },
+  {
     "date": "2026-12-19",
     "title": "Leonardo, Michelangelo Dome'un karşı-dron katmanını 30, 40 ve 76 mm namlulu HYSTRIX ailesiyle açtı ve 30–40 mm tabakaya yakınlık fünyeli programlanabilir mermi yazdı",
     "summary": "Günün birinci ekseni namlulu karşı-dronun bir ulusal mimarinin ilk katmanı olarak ilan edilmesi: Leonardo, İtalya'nın Michelangelo Dome hava savunma mimarisinin karşı-dron ayağı olarak HYSTRIX 30, HYSTRIX 40 ve HYSTRIX 76 namlulu sistemlerini tanıttı; 30 ve 40 mm tabaka yakınlık fünyeli programlanabilir mermi kullanıyor, 76 mm ise 76/62 Sovraponte deniz topundan türetildi — müşteri, sipariş ve angajman maliyeti yok. İkinci eksen bir rakip grubun enerjetikten fünyeye kadar olan zinciri AB içinde aynı anda kurması: CSG, Estonya devletiyle %49/%51 ortaklıkta Baltıklar'ın ilk RDX fabrikasını 176 milyon euroluk proje bedeliyle kuruyor; aynı grubun yarısına sahip olduğu ZVS Holding'in yedi yıllık ve 58 milyar euro tavanlı Slovak çerçevesine Letonya katılıp 155 mm mermi ve parça için yaklaşık 160 milyon euroluk sipariş verdi; Güney Afrikalı Reunert ise elektronik büyük kalibre topçu fünyesi için Slovakya'da CSG ile %51/%49 ortak girişim kuruyor. Topçu tarafında Bundeswehr, SMArt155 seri üretimi için Rheinmetall–Diehl ortak girişimi GIWS ile yüksek tek haneli milyar euro değerinde bir çerçeve imzaladı; ilk çekiş yüksek üç haneli milyon euro. Karşı-dron bütçesinde ABD, er seviyesi yeni nesil karşı-dron için 500 milyon dolarlık IDIQ'yu 76 teklif arasından karıştırıcı üreticisi DZYNE'a verdi. Finlandiya Deniz Kuvvetleri 1984'ten beri kullandığı sabit 130 mm kule toplarını Elbit ATMOS 155 mm araç üstü obüsle değiştiriyor; Arnavutluk ilk HIMARS fırlatıcılarını imzaladı ve paketin ayrı bir kalemi 72 adet GMLRS roketidir.",
