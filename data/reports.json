@@ -1,5 +1,75 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "Almanya yılın son paketinde 20,7 milyar euroluk 15 kalemi onaylarken SMArt155'i yaklaşık 1 milyar euroya, karşı-dron önlemeyi yalnızca 100 milyon euroya yazdı",
+    "summary": "Günün birinci ekseni Avrupa'nın en büyük alıcısının para dağılımı: Bundeswehr'in bütçe komisyonu 16 Aralık'ta 20,7 milyar euroluk 15 projeyi onayladı; paket Patriot fırlatıcı, komuta kabini ve radarlarının 2040'lara taşınmasını, EuroPULS roket topçusunu (EXTRA-S ve MARS 3 ile yaklaşık 7,4 milyar euro), SMArt155'i yaklaşık 1 milyar euro ve 155 mm topçu mühimmatını ayrı kalemler olarak içeriyor — küçük ve mikro dronları önleyip devralan sistemler için ayrılan tutar ise yaklaşık 100 milyon euro ve kalemde hiçbir kalibre yok. İkinci eksen Türkiye menşeli çok kısa menzilli hava savunmanın bir AB ve NATO üyesinde Avrupalı rakibi elemesi: Slovak hükümeti 21 Aralık'taki toplantısında 40 adet Roketsan SUNGUR sistemini yaklaşık 69,8 milyon euroya almayı onayladı; ülke 2023'te 36 fırlatıcılık Piorun'u 65,8 milyon euroyla en iyi seçenek ilan etmişti ve bakanlık Türkiye teklifini daha ileri ve belirgin biçimde daha ucuz buldu, devletten devlete anlaşma henüz imzalanmadı. Topçu tarafında Finlandiya Deniz Kuvvetleri 1984'ten beri kullandığı sabit 130 mm kule toplarının yerine Elbit ATMOS 155 mm araç üstü obüs siparişini verdi; ilk talep 12-20 sistem ve 6 opsiyondu, adet ile bedel açıklanmadı. AB Komisyonu EDIP ortak tedarik kolunda ilk turda 61,2 milyon euroluk hibeyi beş projeye dağıttı ve en az 11,22 milyar euroluk ortak alım bekliyor; kalemlerin yaklaşık %81'i mühimmat, füze ve patlayıcı silahlara gidiyor ve 12 milyon euro deniz dip mayınına ayrıldı. ABD Deniz Piyadeleri dolanan mühimmat programı OPF-M'de 14 Aralık'ta Anduril, Heaviside ve Teledyne'a 2-14 milyon dolar arasında ödüller verdi.",
+    "lead": "Bundeswehr bütçe komisyonu 16 Aralık'ta 20,7 milyar euroluk 15 projeyi onayladı; SMArt155 yaklaşık 1 milyar euro, EuroP…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Mühimmat",
+      "Hava Savunma",
+      "C-UAS",
+      "Topçu",
+      "AB",
+      "Savunma Bütçesi",
+      "İhracat"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Bundeswehr'in 20,7 milyar euroluk Aralık paketi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Slovakya'nın Piorun yerine SUNGUR'u seçmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G3",
+        "label": "Finlandiya'nın ATMOS kıyı topçusu siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "AB EDIP ortak tedarik hibelerinin ilk turu",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "ABD Deniz Piyadeleri OPF-M ödülleri",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Polonya'nın Mały Łowik önleyici dron alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Bulgaristan'ın dron düşürme yetkisi yasası",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Saab'ın Danimarka Arthur D siparişi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "CSIR pasif radarının Suudi müşterisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "Mactung tungsten projesine ek ABD fonu",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-22.html"
+  },
+  {
     "date": "2026-12-21",
     "title": "ABD'de savunma yetki tasarısı 65 yılda ilk kez yılı tamamlayamadı ve çok yıllı tedarik yetkisi 120. Kongre'ye kaldı",
     "summary": "Günün birinci ekseni bütçe: ABD Senatosu 1,15 trilyon dolarlık savunma yetki tasarısında görüşmeyi kapatmak için gereken 60 oyu bulamadı (56 evet) ve tasarı 3 Ocak 2027'de göreve başlayan yeni Kongre'ye kaldı; Temsilciler Meclisi 16 Aralık'ta 205-216 ile reddetmişti. Sonuç, kilit silah hatlarında çok yıllı tedarik yetkisinin yürürlüğe girememesi — bir aydır izlenen 'ilk kesinleşmiş çok yıllı mühimmat sözleşmeleri' dosyasının Aralık son tarihi fiilen kaçtı. İkinci eksen Baltıklar'da 155 mm kapasitesinin yeniden dağılması: Letonya Savunma Bakanlığı, sanayi iş birliği şartlarında anlaşılamadığı için 275 milyon euroluk Rheinmetall ortaklığından vazgeçmeyi önerecek; Estonya aynı teklifi elverişsiz bulup açık rekabete çıkmış ve ihaleyi Türkiye'deki ARCA Defense'e bağlı ARCA Baltics Operations kazanmıştı — 300 milyon euro, 1.000'e kadar istihdam, üretim 2028. Karşı-dron tarafında ABD Ordusu'nun Fly Away Kit yarışmasında 17 Aralık'ta açıklanan 15 finalist beş kulvara bölündü ve kinetik tesir ayrı bir kulvar olarak üç firmayla temsil edildi; er seviyesi değerlendirme 15-26 Şubat 2027'de Fas'ta yapılacak. Hedef pazarda Husiler Cidde'de bir LPG tesisini dronla vurdu; Çek Cumhuriyeti'nin 62 adetlik CAESAR 8x8 programı fabrika kabul testlerini geçti fakat elektromanyetik uyumluluk değerleri devlet testlerini bloke ediyor ve 10,3 milyar kronun 8,9'u ödendiği hâlde tek araç teslim edilmedi. Kolombiya ulusal karşı-dron kalkanı için Ukrayna'dan destek istedi ve yerinde üretimi araştırıyor.",
