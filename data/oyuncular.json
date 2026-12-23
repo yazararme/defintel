@@ -1865,6 +1865,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-23",
+    "u": "/haberler/2026-12-23.html?q=Aselsan"
+   },
+   {
     "g": "2026-12-20",
     "u": "/reports/2026-12-20.html#g7"
    },
@@ -2153,8 +2157,8 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-12-20",
-  "sayi_30g": 22
+  "son": "2026-12-23",
+  "sayi_30g": 23
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -2963,6 +2967,10 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-23",
+    "u": "/haberler/2026-12-23.html?q=FNSS"
+   },
+   {
     "g": "2026-12-08",
     "u": "/haberler/2026-12-08.html?q=FNSS"
    },
@@ -2987,8 +2995,8 @@
     "u": "/haberler/2026-09-17.html?q=FNSS"
    }
   ],
-  "son": "2026-12-08",
-  "sayi_30g": 1
+  "son": "2026-12-23",
+  "sayi_30g": 2
  },
  "otokar": {
   "ad": "Otokar",
