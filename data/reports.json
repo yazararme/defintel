@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "Batılı istihbarat, Avrupa'nın en büyük TNT üreticilerinden Prva Iskra'da 20 kişinin öldüğü 12 Aralık patlamasını Rusya kaynaklı bir dron saldırısına bağlarken, Birleşik Krallık hiper hızlı mermiyi hava savunmada açıkça angajman başına maliyet ölçütüyle değerlendirdiğini açıkladı",
+    "summary": "Günün birinci ekseni mühimmat sanayiinin kendisinin hedef olması: New York Times'ın 22 Aralık'ta Batılı yetkililere dayandırdığı habere göre Sırbistan'ın Barič beldesindeki Prva Iskra patlayıcı tesisinde 12 Aralık'ta en az 20 kişinin ölümüne ve 1.700'den fazla yaralıya yol açan patlamalar, muhtemelen Rusya'nın verdiği bir dron saldırısından kaynaklanıyor; bulgular ön niteliktedir, Sırbistan savcılığı tüm açıklamaları açık tutuyor ve Moskova reddediyor. RFE/RL tesisi Avrupa'nın en büyük TNT üreticilerinden biri olarak tarif ediyor. İkinci eksen mühimmatın hava savunmasına geri dönmesi: Birleşik Krallık Savunma Bakanı Luke Pollard, bir parlamento sorusuna verdiği yanıtta hiper hızlı merminin angajman hızında avantaj sunduğunu, uygunluğunun ise harekât etkinliği, teknolojik olgunluk, entegrasyon ve bilhassa angajman başına maliyete bağlı olduğunu yazdı; mermi ABD denemelerinde 155 mm obüs ve 5 inç deniz topundan atılmıştı. Polonya tarafında Silahlanma Ajansı, PGZ-NAREW konsorsiyumuyla 46 adet Sajna/Hanna çok fonksiyonlu atış kontrol radarı için yaklaşık 8,3 milyar zloti (yaklaşık 2 milyar dolar) tutarında sözleşme imzaladı; teslimler 2030-2036, tespit menzili 180 km. Aynı ülke 21 Aralık'ta 200 set ve 2.000 önleyiciden oluşan Mały Łowik alımını yaklaşık 40 milyon zlotiye bağladı. Irak'ta Askerî Sanayileşme Kurumu yerli bir karşı-dron sistemini denedi; ülke 8 batarya Cheongung-II'yi yaklaşık 2,8 milyar dolara sipariş etti, alçak irtifa ağırlıklı 20 Türk sistemini kesinleştiriyor ve hava savunma modernizasyon takvimini altı yıldan üç yıla indirdi.",
+    "lead": "12 Aralık'ta Prva Iskra'da en az 20 kişi öldü, 1.700'den fazla kişi yaralandı; New York Times 22 Aralık'ta Batılı yetki…",
+    "alarm": true,
+    "alarm_title": "Avrupa'da TNT tesisine dron saldırısı şüphesi",
+    "tags": [
+      "Barut ve Patlayıcı",
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Polonya",
+      "Balkanlar",
+      "Tedarik Zinciri"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Prva Iskra TNT tesisi patlamasının dron saldırısına bağlanması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Birleşik Krallık'ta hiper hızlı merminin değerlendirilmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Polonya'nın 46 Sajna/Hanna radarı sözleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Irak'ın hava savunma takvimini üç yıla indirmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Polonya'nın 2.000 Mały Łowik önleyicisi siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Adani'nin Kanpur büyük kalibre mühimmat tesisi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "EOS'un sipariş defterinin üçe katlanması",
+        "home": "rakip"
+      }
+    ],
+    "path": "reports/2026-12-24.html"
+  },
+  {
     "date": "2026-12-23",
     "title": "İsviçre, 32 namluluk sekiz Skyranger 35 atış birimini ilk mühimmat partisiyle birlikte orta üç haneli milyon frank karşılığında sipariş etti ve programlanabilir havada infilak eden 35 mm mermi ilk kez büyük bir Avrupa sözleşmesinin içine yazıldı",
     "summary": "Günün birinci ekseni namlulu karşı-dronun Avrupa'da büyük bir sözleşmeye dönüşmesi: İsviçre hükümeti 22 Aralık'ta sekiz Skyranger atış birimi sipariş etti; her birim dört araç üstü 35 mm namlu ile bir komuta unsurundan oluşuyor, bedel lojistik ve ilk mühimmat partisi dahil orta üç haneli milyon frank (kaynağa göre yaklaşık 400-600 milyon frank), ilk bileşenler 2028'in dördüncü çeyreğinde, sekiz birimin tamamı 2030'un ilk çeyreğinde tamamlanıyor ve mühimmat tarafında tungsten parçacık püskürten programlanabilir zaman fünyeli AHEAD mermisi veriliyor; aynı ülke önceki hafta Diehl Defence ile iki ilave IRIS-T SLM atış birimi sözleşmesi imzaladı. İkinci eksen AB kredi düzeneği: SAFE ikinci turunda 17 Aralık'ta 10 üye devlete yaklaşık 12,7 milyar euro geçici tahsis edildi, en büyük paylar Slovakya (3 milyar), Romanya (2,6 milyar) ve Çekya (2,3 milyar üzeri) ve ulusal yatırım planları 15 Şubat 2027'ye kadar sunulacak. Hedef pazar tarafında ABD Ordusu 21 Aralık'ta Raytheon'a Mısır için 692,4 milyon dolarlık NASAMS siparişi verdi: dört atış birimi, dört radar, 16 fırlatıcı, füze hariç, tamamlanma 31 Ocak 2031. Romanya'ya iki haftadır gelen müttefik karşı-dron teçhizatının Ocak'ta faal olması bekleniyor; Romanyalı yetkililere göre sistemlerin bir bölümü dronları mermiyle düşürüyor ve kapsama karasularını içeriyor, ülke bu yıl en az yedi dron düşürdü ve ilk üç angajmanda mermi başına yaklaşık 400.000 dolarlık füze kullanıldı. JIATF-401 ile Genelkurmay J7, 21 Aralık'ta 96 sayfalık karşı-dron el kitabını yayımladı: dengenin değişiyor olabileceğini fakat saldırganın hâlâ üstün olduğunu yazıyor ve komutanlara mümkün olan en ucuz aracı kullanmalarını söylüyor.",
