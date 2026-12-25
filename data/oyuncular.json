@@ -182,7 +182,7 @@
    }
   ],
   "son": "2026-12-23",
-  "sayi_30g": 13
+  "sayi_30g": 12
  },
  "nammo": {
   "ad": "Nammo",
@@ -306,6 +306,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-25",
+    "u": "/reports/2026-12-25.html#g4"
+   },
+   {
     "g": "2026-12-23",
     "u": "/reports/2026-12-23.html#g6"
    },
@@ -414,7 +418,7 @@
     "u": "/reports/2026-09-19.html#g3"
    }
   ],
-  "son": "2026-12-23",
+  "son": "2026-12-25",
   "sayi_30g": 6
  },
  "elbit": {
@@ -777,7 +781,7 @@
    }
   ],
   "son": "2026-12-19",
-  "sayi_30g": 5
+  "sayi_30g": 4
  },
  "munitions-india": {
   "ad": "Munitions India",
@@ -970,6 +974,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-25",
+    "u": "/reports/2026-12-25.html#g8"
+   },
+   {
     "g": "2026-12-20",
     "u": "/reports/2026-12-20.html#g1"
    },
@@ -1042,8 +1050,8 @@
     "u": "/reports/2026-09-20.html#g7"
    }
   ],
-  "son": "2026-12-20",
-  "sayi_30g": 5
+  "son": "2026-12-25",
+  "sayi_30g": 6
  },
  "kongsberg": {
   "ad": "Kongsberg",
@@ -1126,7 +1134,7 @@
    }
   ],
   "son": "2026-12-03",
-  "sayi_30g": 2
+  "sayi_30g": 1
  },
  "northrop-grumman": {
   "ad": "Northrop Grumman",
@@ -2158,7 +2166,7 @@
    }
   ],
   "son": "2026-12-23",
-  "sayi_30g": 22
+  "sayi_30g": 21
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -2555,13 +2563,17 @@
    }
   ],
   "son": "2026-12-19",
-  "sayi_30g": 17
+  "sayi_30g": 16
  },
  "tusas": {
   "ad": "TUSAŞ",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-25",
+    "u": "/haberler/2026-12-25.html?q=TUSA%C5%9E"
+   },
    {
     "g": "2026-12-24",
     "u": "/haberler/2026-12-24.html?q=TUSA%C5%9E"
@@ -2619,14 +2631,18 @@
     "u": "/haberler/2026-10-14.html?q=TUSA%C5%9E"
    }
   ],
-  "son": "2026-12-24",
-  "sayi_30g": 4
+  "son": "2026-12-25",
+  "sayi_30g": 5
  },
  "havelsan": {
   "ad": "Havelsan",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-25",
+    "u": "/haberler/2026-12-25.html?q=Havelsan"
+   },
    {
     "g": "2026-12-24",
     "u": "/haberler/2026-12-24.html?q=Havelsan"
@@ -2812,7 +2828,7 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-24",
+  "son": "2026-12-25",
   "sayi_30g": 19
  },
  "stm": {
@@ -2934,7 +2950,7 @@
    }
   ],
   "son": "2026-12-19",
-  "sayi_30g": 10
+  "sayi_30g": 9
  },
  "asfat": {
   "ad": "ASFAT",

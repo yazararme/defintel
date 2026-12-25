@@ -1,5 +1,80 @@
 [
   {
+    "date": "2026-12-25",
+    "title": "ABD'nin yeni önleyici yarışması angajman başına maliyeti ilk kez hesaplanabilir ve resmî bir puanlama ölçütüne dönüştürürken, Finlandiya 1940'lardan bu yana ilk kez bir hava hedefini AMRAAM füzesiyle düşürdü",
+    "summary": "Günün birinci ekseni maliyet ölçütünün ilk kez bir şartnamede hesaplanabilir hâle gelmesi: Savunma İnovasyon Birimi'nin 24 Aralık'ta yayımlanan Drone Dominance – High Speed Intercept çağrısı, jet tahrikli tek yönlü saldırı dronlarını önleyecek çözümleri ayda 100 birimde tam yüklü uçuş maliyeti üzerinden puanlıyor ve isteklilerden tek atışta imha olasılığını da istiyor; böylece angajman başına maliyeti devletin kendisi hesaplıyor. Başvurular 22 Ocak 2027'de kapanıyor, canlı atış Nisan'da, prototip ödülleri Mayıs'ta ve azami 2.500 el öngörülüyor; mevcut 70 mm roket kovanları arzu edilen fırlatıcılar arasında sayılıyor. İkinci eksen aynı maliyet asimetrisinin sahada görünmesi: Finlandiya Hava Kuvvetleri 23 Aralık'ta ülkeye giren tanımlanamayan bir hava aracını F/A-18'den atılan AIM-120 AMRAAM ile düşürdü, bu 1940'lardan bu yana ilk kez oldu ve hedefin dron mu füze mi olduğu hâlâ açıklanmadı. Birleşik Krallık 24 Aralık'ta 155 savunma tesisini daha dronlara kapattı, toplam yaklaşık 200'e çıktı, fakat dron düşürme yetkisi hâlâ yürürlükte değil ve 'onaylı karşı-dron teçhizatı' listesi yayımlanmadı. ABD Hava Kuvvetleri çift modlu arayıcılı 2,75 inç APKWS roketinden 200 prototip daha sipariş etti; Danimarka 18 Aralık'ta Patriot yerine SAMP/T NG'de kaldı ve sekiz bataryalık yaklaşık 7 milyar euroluk mimaride hiçbir namlulu katman anılmadı; Türkiye Millî Savunma Bakanlığı S-400 mülkiyetinden çıkma sürecini başlattığını açıkladı; Estonya 36 K9'un sonuncusunu teslim aldı ve ayrı bir mühimmat kalemi açıklanmadı.",
+    "lead": "ABD'nin yeni önleyici yarışması çözümleri ayda 100 birimde tam yüklü uçuş maliyeti ile tek atışta imha olasılığı üzerin…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Mühimmat",
+      "Hava Savunma",
+      "Topçu",
+      "ABD",
+      "AB",
+      "Türkiye"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "DIU yüksek hızlı önleme yarışması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Finlandiya'nın AMRAAM ile hava hedefi düşürmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Birleşik Krallık'ta 155 tesise daha dron yasağı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "ABD Hava Kuvvetleri'nin ikinci APKWS prototip siparişi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Danimarka'nın Patriot yerine SAMP/T NG'de kalması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Türkiye'nin S-400 mülkiyetinden çıkma süreci",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Estonya'nın son K9 teslimatı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Leonardo'nun orta ve ağır kalibre mühimmat ailesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Neros Bandit önleyicisinin teslimatları",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "ParaZero'nun ilk Alman ağ kapsülü siparişi",
+        "home": "rakip"
+      },
+      {
+        "id": "G11",
+        "label": "ABD-Çin Busan ateşkesinin uzaması",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-25.html"
+  },
+  {
     "date": "2026-12-24",
     "title": "Batılı istihbarat, Avrupa'nın en büyük TNT üreticilerinden Prva Iskra'da 20 kişinin öldüğü 12 Aralık patlamasını Rusya kaynaklı bir dron saldırısına bağlarken, Birleşik Krallık hiper hızlı mermiyi hava savunmada açıkça angajman başına maliyet ölçütüyle değerlendirdiğini açıkladı",
     "summary": "Günün birinci ekseni mühimmat sanayiinin kendisinin hedef olması: New York Times'ın 22 Aralık'ta Batılı yetkililere dayandırdığı habere göre Sırbistan'ın Barič beldesindeki Prva Iskra patlayıcı tesisinde 12 Aralık'ta en az 20 kişinin ölümüne ve 1.700'den fazla yaralıya yol açan patlamalar, muhtemelen Rusya'nın verdiği bir dron saldırısından kaynaklanıyor; bulgular ön niteliktedir, Sırbistan savcılığı tüm açıklamaları açık tutuyor ve Moskova reddediyor. RFE/RL tesisi Avrupa'nın en büyük TNT üreticilerinden biri olarak tarif ediyor. İkinci eksen mühimmatın hava savunmasına geri dönmesi: Birleşik Krallık Savunma Bakanı Luke Pollard, bir parlamento sorusuna verdiği yanıtta hiper hızlı merminin angajman hızında avantaj sunduğunu, uygunluğunun ise harekât etkinliği, teknolojik olgunluk, entegrasyon ve bilhassa angajman başına maliyete bağlı olduğunu yazdı; mermi ABD denemelerinde 155 mm obüs ve 5 inç deniz topundan atılmıştı. Polonya tarafında Silahlanma Ajansı, PGZ-NAREW konsorsiyumuyla 46 adet Sajna/Hanna çok fonksiyonlu atış kontrol radarı için yaklaşık 8,3 milyar zloti (yaklaşık 2 milyar dolar) tutarında sözleşme imzaladı; teslimler 2030-2036, tespit menzili 180 km. Aynı ülke 21 Aralık'ta 200 set ve 2.000 önleyiciden oluşan Mały Łowik alımını yaklaşık 40 milyon zlotiye bağladı. Irak'ta Askerî Sanayileşme Kurumu yerli bir karşı-dron sistemini denedi; ülke 8 batarya Cheongung-II'yi yaklaşık 2,8 milyar dolara sipariş etti, alçak irtifa ağırlıklı 20 Türk sistemini kesinleştiriyor ve hava savunma modernizasyon takvimini altı yıldan üç yıla indirdi.",
