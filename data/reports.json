@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "Avrupa Komisyonu'nun ilk ortak silah alım düzeneğine ilişkin değerlendirmesi, 300-310 milyon euroluk bütçeden 18 üye devlette yaklaşık 11 milyar euroluk ortak tedarik çıktığını ve beş hibenin ikisinin 155 mm topçu mermisi olduğunu kayda geçirdi",
+    "summary": "Günün birinci ekseni AB ortak alımının ilk resmî karnesi: Komisyon'un 17 Aralık tarihli EDIRPA değerlendirme raporu, 300-310 milyon euroluk hibe bütçesinin 18 üye devlette yaklaşık 11 milyar euroluk ortak tedarik doğurduğunu, Kasım 2024'te verilen beş hibeden ikisinin 155 mm topçu mermisi olduğunu, ortak siparişin fiyatı düşürüp teslimi hızlandırdığını ve bazı projelerde ikili ya da üçlü kaynak kullanıldığını yazıyor; eksiklikler arasında bazı hükümetleri dışarıda bırakan uygunluk kuralları sayılıyor, mermi adedi ile üçüncü ülke payı yayımlanmadı. İkinci eksen maliyet ölçütünün yazılıma girmesi: Alman STARK'ın 11 Aralık'ta tanıttığı katmanlı karşı-dron çözümünde Minerva komuta yazılımı her tehdidi en düşük maliyetle etkisiz kılacak efektöre yönlendiriyor; efektörler dikey kalkışlı ve jet tahrikli önleyici, lazer ile 40 ve 70 mm rokettir, namlulu ya da mermili hiçbir katman yok ve angajman başına maliyet rakamı verilmedi. Körfez tarafında Kuveyt 24 Aralık akşamı hava savunmasıyla dron saldırısını önledi ve Dışişleri Bakanlığı saldırıların Irak toprağındaki silahlı gruplarca yapıldığını açıkladı. Belçika askerî istihbaratı 23 Aralık'ta FN Herstal dahil dört savunma firmasını dron ya da kundaklama tehdidine karşı uyardı, Agoria yaklaşık 153 firmaya uyarı gönderdi ve firmalar kendi sahalarında dronla mücadele yetkisi istiyor. Türkiye'de S-400 bileşenlerinin Endonezya'ya sevk için gemilere yüklenmesinin 31 Aralık'ta tamamlanacağı televizyon kaynaklarına dayanarak aktarıldı. Finlandiya'da 23 Aralık'ta düşürülen cismin 35 dakika izlendiği ve ülkenin Haziran 2026'da karşı-dron için 50,2 milyon euro ek ödenek önerdiği kayda geçti.",
+    "lead": "AB'nin ilk ortak silah alım düzeneği 300-310 milyon euroluk hibeyle 18 üye devlette yaklaşık 11 milyar euroluk ortak te…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Mühimmat",
+      "Topçu",
+      "Hava Savunma",
+      "AB",
+      "Körfez",
+      "Türkiye"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "EDIRPA ilk tur değerlendirme raporu",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "STARK'ın en düşük maliyetli efektör seçimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G3",
+        "label": "Kuveyt'te dron saldırısının önlenmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Belçika'da savunma firmalarına dron ve kundaklama uyarısı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "S-400 bileşenlerinin gemilere yüklenmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Finlandiya'nın karşı-dron ek ödeneği",
+        "home": "gelismeler"
+      }
+    ],
+    "path": "reports/2026-12-26.html"
+  },
+  {
     "date": "2026-12-25",
     "title": "ABD'nin yeni önleyici yarışması angajman başına maliyeti ilk kez hesaplanabilir ve resmî bir puanlama ölçütüne dönüştürürken, Finlandiya 1940'lardan bu yana ilk kez bir hava hedefini AMRAAM füzesiyle düşürdü",
     "summary": "Günün birinci ekseni maliyet ölçütünün ilk kez bir şartnamede hesaplanabilir hâle gelmesi: Savunma İnovasyon Birimi'nin 24 Aralık'ta yayımlanan Drone Dominance – High Speed Intercept çağrısı, jet tahrikli tek yönlü saldırı dronlarını önleyecek çözümleri ayda 100 birimde tam yüklü uçuş maliyeti üzerinden puanlıyor ve isteklilerden tek atışta imha olasılığını da istiyor; böylece angajman başına maliyeti devletin kendisi hesaplıyor. Başvurular 22 Ocak 2027'de kapanıyor, canlı atış Nisan'da, prototip ödülleri Mayıs'ta ve azami 2.500 el öngörülüyor; mevcut 70 mm roket kovanları arzu edilen fırlatıcılar arasında sayılıyor. İkinci eksen aynı maliyet asimetrisinin sahada görünmesi: Finlandiya Hava Kuvvetleri 23 Aralık'ta ülkeye giren tanımlanamayan bir hava aracını F/A-18'den atılan AIM-120 AMRAAM ile düşürdü, bu 1940'lardan bu yana ilk kez oldu ve hedefin dron mu füze mi olduğu hâlâ açıklanmadı. Birleşik Krallık 24 Aralık'ta 155 savunma tesisini daha dronlara kapattı, toplam yaklaşık 200'e çıktı, fakat dron düşürme yetkisi hâlâ yürürlükte değil ve 'onaylı karşı-dron teçhizatı' listesi yayımlanmadı. ABD Hava Kuvvetleri çift modlu arayıcılı 2,75 inç APKWS roketinden 200 prototip daha sipariş etti; Danimarka 18 Aralık'ta Patriot yerine SAMP/T NG'de kaldı ve sekiz bataryalık yaklaşık 7 milyar euroluk mimaride hiçbir namlulu katman anılmadı; Türkiye Millî Savunma Bakanlığı S-400 mülkiyetinden çıkma sürecini başlattığını açıkladı; Estonya 36 K9'un sonuncusunu teslim aldı ve ayrı bir mühimmat kalemi açıklanmadı.",

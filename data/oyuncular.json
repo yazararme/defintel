@@ -9,6 +9,10 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-26",
+    "u": "/reports/2026-12-26.html#g1"
+   },
+   {
     "g": "2026-12-23",
     "u": "/reports/2026-12-23.html#g1"
    },
@@ -181,8 +185,8 @@
     "u": "/reports/2026-09-14.html#g7"
    }
   ],
-  "son": "2026-12-23",
-  "sayi_30g": 12
+  "son": "2026-12-26",
+  "sayi_30g": 13
  },
  "nammo": {
   "ad": "Nammo",
@@ -1713,12 +1717,16 @@
   ],
   "gunler": [
    {
+    "g": "2026-12-26",
+    "u": "/reports/2026-12-26.html#g4"
+   },
+   {
     "g": "2026-12-11",
     "u": "/reports/2026-12-11.html#g6"
    }
   ],
-  "son": "2026-12-11",
-  "sayi_30g": 1
+  "son": "2026-12-26",
+  "sayi_30g": 2
  },
  "heckler-koch": {
   "ad": "Heckler & Koch",
@@ -2166,7 +2174,7 @@
    }
   ],
   "son": "2026-12-23",
-  "sayi_30g": 21
+  "sayi_30g": 20
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -2289,7 +2297,7 @@
    }
   ],
   "son": "2026-12-24",
-  "sayi_30g": 10
+  "sayi_30g": 9
  },
  "repkon": {
   "ad": "Repkon",
@@ -2563,13 +2571,17 @@
    }
   ],
   "son": "2026-12-19",
-  "sayi_30g": 16
+  "sayi_30g": 15
  },
  "tusas": {
   "ad": "TUSAŞ",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-26",
+    "u": "/haberler/2026-12-26.html?q=TUSA%C5%9E"
+   },
    {
     "g": "2026-12-25",
     "u": "/haberler/2026-12-25.html?q=TUSA%C5%9E"
@@ -2631,14 +2643,18 @@
     "u": "/haberler/2026-10-14.html?q=TUSA%C5%9E"
    }
   ],
-  "son": "2026-12-25",
-  "sayi_30g": 5
+  "son": "2026-12-26",
+  "sayi_30g": 6
  },
  "havelsan": {
   "ad": "Havelsan",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-26",
+    "u": "/haberler/2026-12-26.html?q=Havelsan"
+   },
    {
     "g": "2026-12-25",
     "u": "/haberler/2026-12-25.html?q=Havelsan"
@@ -2828,7 +2844,7 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-25",
+  "son": "2026-12-26",
   "sayi_30g": 19
  },
  "stm": {
@@ -2950,7 +2966,7 @@
    }
   ],
   "son": "2026-12-19",
-  "sayi_30g": 9
+  "sayi_30g": 8
  },
  "asfat": {
   "ad": "ASFAT",
