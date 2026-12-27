@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "ABD Ordusu hafif kuvvetler için C-130'a sığan paletli hava savunma çözümü arayan M-SHORAD Increment 4 çağrısını açarken, Japonya ölümlü 120 mm kazasının ardından artık geriye kızgın artık bırakmayan yeni bir tank mermisi geliştirip almayı planladığını açıkladı",
+    "summary": "Günün birinci ekseni yeni bir ABD programının kalem tanımı: Ordu 23 Aralık'ta M-SHORAD Increment 4 için çözüm çağrısı yayımladı; aranan şey C-130'a sığan, sökülmeden paraşütle atılabilen ve hafif araçlara yapısal değişiklik gerektirmeden binen, araç bağımsız paletli bir hava savunma sistemidir ve Grup 1-3 dronlar, alçak uçan helikopterler ile sabit kanatlıları etkisiz kılması isteniyor. Yanıtlar 5 Şubat 2027'de kapanıyor, azami dört prototip ödülden 6-8 ay sonra isteniyor, ilk tabur Ekim-Aralık 2029'da teçhizatlandırılıyor ve malî 2027 talebi 108,1 milyon dolardır; çağrı metninde hiçbir silah, kalibre ya da mermili kalem adlandırılmıyor ve maliyet, puanlama ölçütlerinin en sonunda duruyor. İkinci eksen mühimmat kalitesinin bir bütçe kalemine dönüşmesi: Japonya'da 21 Nisan'da bir Type 10 tankının kulesinde infilak eden 120 mm mermi üç kişinin ölümüne yol açmıştı; 19 Kasım'da yayımlanan tespite göre üçüncü atışın lastik sızdırmazlık bandı parçası yatakta kızgın kalmış ve dördüncü merminin yanabilir kovanını tutuşturmuştu. Kara Kuvvetleri artık atıştan sonra kızgın artık bırakmayan ve kovanı daha zor hasar gören bir mühimmat geliştirip almayı planlıyor; kazadaki tanksavar mermisinin atışı Type 10 ile Type 90'da hâlâ askıda, 25 Aralık'ta yayımlanan taslak bütçe ise sekiz Type 10'u 17,9 milyar yene geri koydu. Polonya'nın Hindistan nezdindeki misyon şefi, Varşova'nın obüsleri için Hindistan'dan büyük kalibre mühimmat tedarikine ilgi duyduğunu fakat görüşmelerin keşif safhasında olduğunu ve sevkiyatın başlamadığını söyledi (doğrulanmamış). Fransız Savunma İnovasyon Ajansı EPERVIER çağrısında yaklaşık 80 teklif arasından seçtiği altı projeden birinde, piyade silahından atılabilen kompakt bir önleyici dronu 2027'nin ilk yarısında deneyecek.",
+    "lead": "ABD Ordusu hafif kuvvetler için paletli hava savunma çözümü arıyor; yanıtlar 5 Şubat 2027'de kapanıyor, malî 2027 taleb…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Mühimmat",
+      "Hava Savunma",
+      "Topçu",
+      "ABD",
+      "Polonya",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "M-SHORAD Increment 4 çözüm çağrısı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Japonya'da 120 mm mermi kazasının yeni mühimmat ihtiyacına dönüşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Polonya'nın Hindistan'dan 155 mm mühimmat arayışı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "EPERVIER'de piyade silahından atılan önleyici dron",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Thales Belgium FZ123 Mod 3 çok parçacıklı roketi",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Rostec'te önleyici dron üretimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "İsviçre Skyranger 35 sözleşmesinde mühimmatın pakete dahil edilmesi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-27.html"
+  },
+  {
     "date": "2026-12-26",
     "title": "Avrupa Komisyonu'nun ilk ortak silah alım düzeneğine ilişkin değerlendirmesi, 300-310 milyon euroluk bütçeden 18 üye devlette yaklaşık 11 milyar euroluk ortak tedarik çıktığını ve beş hibenin ikisinin 155 mm topçu mermisi olduğunu kayda geçirdi",
     "summary": "Günün birinci ekseni AB ortak alımının ilk resmî karnesi: Komisyon'un 17 Aralık tarihli EDIRPA değerlendirme raporu, 300-310 milyon euroluk hibe bütçesinin 18 üye devlette yaklaşık 11 milyar euroluk ortak tedarik doğurduğunu, Kasım 2024'te verilen beş hibeden ikisinin 155 mm topçu mermisi olduğunu, ortak siparişin fiyatı düşürüp teslimi hızlandırdığını ve bazı projelerde ikili ya da üçlü kaynak kullanıldığını yazıyor; eksiklikler arasında bazı hükümetleri dışarıda bırakan uygunluk kuralları sayılıyor, mermi adedi ile üçüncü ülke payı yayımlanmadı. İkinci eksen maliyet ölçütünün yazılıma girmesi: Alman STARK'ın 11 Aralık'ta tanıttığı katmanlı karşı-dron çözümünde Minerva komuta yazılımı her tehdidi en düşük maliyetle etkisiz kılacak efektöre yönlendiriyor; efektörler dikey kalkışlı ve jet tahrikli önleyici, lazer ile 40 ve 70 mm rokettir, namlulu ya da mermili hiçbir katman yok ve angajman başına maliyet rakamı verilmedi. Körfez tarafında Kuveyt 24 Aralık akşamı hava savunmasıyla dron saldırısını önledi ve Dışişleri Bakanlığı saldırıların Irak toprağındaki silahlı gruplarca yapıldığını açıkladı. Belçika askerî istihbaratı 23 Aralık'ta FN Herstal dahil dört savunma firmasını dron ya da kundaklama tehdidine karşı uyardı, Agoria yaklaşık 153 firmaya uyarı gönderdi ve firmalar kendi sahalarında dronla mücadele yetkisi istiyor. Türkiye'de S-400 bileşenlerinin Endonezya'ya sevk için gemilere yüklenmesinin 31 Aralık'ta tamamlanacağı televizyon kaynaklarına dayanarak aktarıldı. Finlandiya'da 23 Aralık'ta düşürülen cismin 35 dakika izlendiği ve ülkenin Haziran 2026'da karşı-dron için 50,2 milyon euro ek ödenek önerdiği kayda geçti.",
