@@ -2595,6 +2595,10 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-27",
+    "u": "/haberler/2026-12-27.html?q=TUSA%C5%9E"
+   },
+   {
     "g": "2026-12-26",
     "u": "/haberler/2026-12-26.html?q=TUSA%C5%9E"
    },
@@ -2659,14 +2663,18 @@
     "u": "/haberler/2026-10-14.html?q=TUSA%C5%9E"
    }
   ],
-  "son": "2026-12-26",
-  "sayi_30g": 6
+  "son": "2026-12-27",
+  "sayi_30g": 7
  },
  "havelsan": {
   "ad": "Havelsan",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-27",
+    "u": "/haberler/2026-12-27.html?q=Havelsan"
+   },
    {
     "g": "2026-12-26",
     "u": "/haberler/2026-12-26.html?q=Havelsan"
@@ -2860,8 +2868,8 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-26",
-  "sayi_30g": 19
+  "son": "2026-12-27",
+  "sayi_30g": 20
  },
  "stm": {
   "ad": "STM",
