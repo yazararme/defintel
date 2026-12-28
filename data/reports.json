@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "Ukrayna Hava Kuvvetleri Rus uzun menzilli dron akınlarının jet tahrikli payını asgari üçte iki, bazı akınlarda yüzde 100 olarak verirken, Çin'de hakemli bir makale konvansiyonel topçu mermisinin hata yarıçapını darbeli itkiyle 111 metreden 15 metreye indirdiğini bildirdi",
+    "summary": "Günün birinci ekseni tehdit profilinin kalıcı biçimde hızlanması: Ukrayna Hava Kuvvetleri sözcüsü jet tahrikli dronların Rus uzun menzilli akınlarında asgari üçte iki, bazı akınlarda yüzde 100 pay tuttuğunu söyledi; 26 Aralık gündüz akınında 187 dron ve yemin 147'si, yirmi saatlik bir sayımda 243 dronun 180'i jetti, bu sınıf yaklaşık 500 km/sa hızla ve yaklaşık 5 km irtifada uçuyor, omuzdan atılan füzelerin tavanı ise yaklaşık 4,5 km'dir — rakamlar Ukrayna askerî kaynaklıdır ve ön sayımdır. İkinci eksen topçu mermisinin güdümlenmesinin ucuzlaması: 27 Aralık'ta aktarılan hakemli bir çalışmada, mermiye eklenen kısa süreli itki darbeleri veren küçük bir düzeneğin benzetim ve laboratuvar denemelerinde hedefleme hatasını 111,3 metreden 15 metreye, yüzde 86,5 oranında düşürdüğü bildiriliyor; kalibre, maliyet rakamı ve canlı atış yok. Finlandiya Cumhurbaşkanı 25 Aralık'ta 23 Aralık'ta düşürülen cismin yüksek ihtimalle patlayıcı taşıyan bir Kh-101 seyir füzesi olduğunu açıkladı; cisim Haapajärvi'deki bir mühimmat deposuna doğru düz hat izledi, hedef resmen tespit edilmedi ve teyit sürüyor. Polonya'da Lublin savcılığı 27 Aralık'ta sınır yakınına düşen Rus dronunun düşerken bir patlayıcı dolgunun infilak etmiş olabileceğine dair iz bulduğunu ve Kh-101 ihtimalini elediğini açıkladı; savunma bakanına göre araç ülkeye yaklaşık 20 km girdi ve düşürülmedi. Lockheed Martin, Avustralya'nın Victoria eyaletindeki Avalon'da kuracağı güdümlü silah kompleksinin ABD dışındaki ilk fabrikası olacağını, GMLRS, PrSM ve hipersonik füze üreteceğini ve yurt dışı talebini de karşılayacağını söyledi; bedel, kapasite ve müşteri açıklanmadı. Hindistan, Tanzanya ve Kenya ile Aralık ayında yapılan ortak savunma iş birliği toplantılarında insansız ve karşı-dron sistemlerinde ortak üretim imkânlarını görüştü; imzalanmış anlaşma yok.",
+    "lead": "Rus uzun menzilli dron akınlarında jet tahrikli pay asgari üçte iki, bazı akınlarda yüzde 100 olarak veriliyor; bu sını…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Mühimmat",
+      "Topçu",
+      "Hava Savunma",
+      "Polonya",
+      "Afrika",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Rus akınlarında jet tahrikli dron payı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Topçu mermisini güdümleyen darbeli itki düzeneği",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Finlandiya'da düşürülen cismin Kh-101 olarak tespiti",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Polonya'da düşen dronda infilak izi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Lockheed Martin'in Avalon güdümlü silah kompleksi",
+        "home": "rakip"
+      },
+      {
+        "id": "G6",
+        "label": "Hindistan'ın Tanzanya ve Kenya ile karşı-dron ortak üretim görüşmeleri",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Quantum Systems'ın NSPA Twister çerçevesi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-28.html"
+  },
+  {
     "date": "2026-12-27",
     "title": "ABD Ordusu hafif kuvvetler için C-130'a sığan paletli hava savunma çözümü arayan M-SHORAD Increment 4 çağrısını açarken, Japonya ölümlü 120 mm kazasının ardından artık geriye kızgın artık bırakmayan yeni bir tank mermisi geliştirip almayı planladığını açıkladı",
     "summary": "Günün birinci ekseni yeni bir ABD programının kalem tanımı: Ordu 23 Aralık'ta M-SHORAD Increment 4 için çözüm çağrısı yayımladı; aranan şey C-130'a sığan, sökülmeden paraşütle atılabilen ve hafif araçlara yapısal değişiklik gerektirmeden binen, araç bağımsız paletli bir hava savunma sistemidir ve Grup 1-3 dronlar, alçak uçan helikopterler ile sabit kanatlıları etkisiz kılması isteniyor. Yanıtlar 5 Şubat 2027'de kapanıyor, azami dört prototip ödülden 6-8 ay sonra isteniyor, ilk tabur Ekim-Aralık 2029'da teçhizatlandırılıyor ve malî 2027 talebi 108,1 milyon dolardır; çağrı metninde hiçbir silah, kalibre ya da mermili kalem adlandırılmıyor ve maliyet, puanlama ölçütlerinin en sonunda duruyor. İkinci eksen mühimmat kalitesinin bir bütçe kalemine dönüşmesi: Japonya'da 21 Nisan'da bir Type 10 tankının kulesinde infilak eden 120 mm mermi üç kişinin ölümüne yol açmıştı; 19 Kasım'da yayımlanan tespite göre üçüncü atışın lastik sızdırmazlık bandı parçası yatakta kızgın kalmış ve dördüncü merminin yanabilir kovanını tutuşturmuştu. Kara Kuvvetleri artık atıştan sonra kızgın artık bırakmayan ve kovanı daha zor hasar gören bir mühimmat geliştirip almayı planlıyor; kazadaki tanksavar mermisinin atışı Type 10 ile Type 90'da hâlâ askıda, 25 Aralık'ta yayımlanan taslak bütçe ise sekiz Type 10'u 17,9 milyar yene geri koydu. Polonya'nın Hindistan nezdindeki misyon şefi, Varşova'nın obüsleri için Hindistan'dan büyük kalibre mühimmat tedarikine ilgi duyduğunu fakat görüşmelerin keşif safhasında olduğunu ve sevkiyatın başlamadığını söyledi (doğrulanmamış). Fransız Savunma İnovasyon Ajansı EPERVIER çağrısında yaklaşık 80 teklif arasından seçtiği altı projeden birinde, piyade silahından atılabilen kompakt bir önleyici dronu 2027'nin ilk yarısında deneyecek.",
