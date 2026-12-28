@@ -2676,10 +2676,6 @@
   "segmentler": [],
   "gunler": [
    {
-    "g": "2026-12-28",
-    "u": "/haberler/2026-12-28.html?q=Havelsan"
-   },
-   {
     "g": "2026-12-27",
     "u": "/haberler/2026-12-27.html?q=Havelsan"
    },
@@ -2876,8 +2872,8 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-28",
-  "sayi_30g": 21
+  "son": "2026-12-27",
+  "sayi_30g": 20
  },
  "stm": {
   "ad": "STM",
