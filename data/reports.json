@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "ABD'nin jet tahrikli dronlara karşı 300 bin dolarlık önleyici yarışması tehdidin ağırlık, hız ve irtifa zarfını ilk kez bir şartnameye yazarken, Güney Kore atış başına 1,5 dolar savıyla tanıtılan lazer hava savunma silahında 124 milyon dolarlık ikinci üretim siparişi verdi",
+    "summary": "Günün birinci ekseni, sekiz haftadır izlenen jet tahrikli tehdit dosyasının ilk kez bir alıcı şartnamesine geçmesi: ABD Savunma İnovasyon Birimi'nin PROJ00723 çağrısı Grup 3 jet dronları 56-1.320 libre ağırlık, 500-600 km/sa hız ve 600-30.000 fit irtifa zarfıyla tanımlıyor, 300 bin dolara kadar ödül veriyor, başvuruları 22 Ocak'ta kapatıyor, Nisan 2027'de gösterim yapıyor ve en iyilere 2.500 adede kadar mühimmat ile ayda 100 adetlik üretim hızı şartı koyuyor — adı anılan fırlatıcıların tamamı füze ve roket esaslıdır, namlulu ya da mermili hiçbir katman ile angajman başına maliyet eşiği yoktur. İkinci eksen maliyet savının lazere yazılması: Güney Kore DAPA, Hanwha Systems ile Cheongwang lazer hava savunma silahında yaklaşık 124 milyon dolarlık (165,3 milyar won) ikinci üretim sözleşmesi imzaladı, teslimler 2029 sonuna kadar tamamlanacak ve firma atış başına maliyeti yaklaşık 1,5 dolar olarak veriyor; adet ve birim fiyat açıklanmadı. Üçüncü eksen mevcut mermiyi ucuza güdümleme arayışının üst üste üçüncü güne taşınması: Hindistan Kara Kuvvetleri 155 mm menzilini 100 km'nin ötesine taşımayı hedeflerken yerli sanayiye dağıttığı sorun tanımında, seri üretilebilir ucuz güdüm takımlarıyla hata yarıçapını uzun menzilde 150-250 metreden 30 metrenin altına indirmeyi ve mühimmat sarfını yüzde 70'ten fazla azaltmayı istiyor. Rostec, Malva ve Giatsint-K tekerlekli obüslerin menzili uzatılmış yeni bir güdümlü mermiyle donatıldığını açıkladı (rakamsız). Arnavutluk ABD ile iki M142 HIMARS ve 12 kapsülde 72 GMLRS roketini kapsayan anlaşmayı imzaladı, Estonya ise 60 adetlik 155 mm kundağı motorlu obüs alımını tamamladı.",
+    "lead": "ABD'nin jet dron önleyici çağrısı tehdidi 56-1.320 libre, 500-600 km/sa ve 600-30.000 fit zarfıyla tanımlıyor, 300 bin…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Topçu",
+      "Mühimmat",
+      "ABD",
+      "Güney Asya",
+      "Rakip"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "DIU jet dron önleyici yarışması (PROJ00723)",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Cheongwang lazerinde ikinci üretim sözleşmesi",
+        "home": "rakip"
+      },
+      {
+        "id": "G3",
+        "label": "Hindistan'ın 100 km ötesi topçu ve ucuz güdüm takımı tanımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Rostec'in menzili uzatılmış güdümlü mermisi",
+        "home": "rakip"
+      },
+      {
+        "id": "G5",
+        "label": "Arnavutluk'un HIMARS ve GMLRS anlaşması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Estonya'nın 60 obüslük alımının tamamlanması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Reliance Defence'ın 155 mm M107 deneyleri",
+        "home": "rakip"
+      },
+      {
+        "id": "G8",
+        "label": "Aurelius Archimedes lazer tasarım ödülü",
+        "home": "rakip"
+      }
+    ],
+    "path": "reports/2026-12-29.html"
+  },
+  {
     "date": "2026-12-28",
     "title": "Ukrayna Hava Kuvvetleri Rus uzun menzilli dron akınlarının jet tahrikli payını asgari üçte iki, bazı akınlarda yüzde 100 olarak verirken, Çin'de hakemli bir makale konvansiyonel topçu mermisinin hata yarıçapını darbeli itkiyle 111 metreden 15 metreye indirdiğini bildirdi",
     "summary": "Günün birinci ekseni tehdit profilinin kalıcı biçimde hızlanması: Ukrayna Hava Kuvvetleri sözcüsü jet tahrikli dronların Rus uzun menzilli akınlarında asgari üçte iki, bazı akınlarda yüzde 100 pay tuttuğunu söyledi; 26 Aralık gündüz akınında 187 dron ve yemin 147'si, yirmi saatlik bir sayımda 243 dronun 180'i jetti, bu sınıf yaklaşık 500 km/sa hızla ve yaklaşık 5 km irtifada uçuyor, omuzdan atılan füzelerin tavanı ise yaklaşık 4,5 km'dir — rakamlar Ukrayna askerî kaynaklıdır ve ön sayımdır. İkinci eksen topçu mermisinin güdümlenmesinin ucuzlaması: 27 Aralık'ta aktarılan hakemli bir çalışmada, mermiye eklenen kısa süreli itki darbeleri veren küçük bir düzeneğin benzetim ve laboratuvar denemelerinde hedefleme hatasını 111,3 metreden 15 metreye, yüzde 86,5 oranında düşürdüğü bildiriliyor; kalibre, maliyet rakamı ve canlı atış yok. Finlandiya Cumhurbaşkanı 25 Aralık'ta 23 Aralık'ta düşürülen cismin yüksek ihtimalle patlayıcı taşıyan bir Kh-101 seyir füzesi olduğunu açıkladı; cisim Haapajärvi'deki bir mühimmat deposuna doğru düz hat izledi, hedef resmen tespit edilmedi ve teyit sürüyor. Polonya'da Lublin savcılığı 27 Aralık'ta sınır yakınına düşen Rus dronunun düşerken bir patlayıcı dolgunun infilak etmiş olabileceğine dair iz bulduğunu ve Kh-101 ihtimalini elediğini açıkladı; savunma bakanına göre araç ülkeye yaklaşık 20 km girdi ve düşürülmedi. Lockheed Martin, Avustralya'nın Victoria eyaletindeki Avalon'da kuracağı güdümlü silah kompleksinin ABD dışındaki ilk fabrikası olacağını, GMLRS, PrSM ve hipersonik füze üreteceğini ve yurt dışı talebini de karşılayacağını söyledi; bedel, kapasite ve müşteri açıklanmadı. Hindistan, Tanzanya ve Kenya ile Aralık ayında yapılan ortak savunma iş birliği toplantılarında insansız ve karşı-dron sistemlerinde ortak üretim imkânlarını görüştü; imzalanmış anlaşma yok.",

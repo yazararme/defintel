@@ -190,7 +190,7 @@
    }
   ],
   "son": "2026-12-27",
-  "sayi_30g": 13
+  "sayi_30g": 12
  },
  "nammo": {
   "ad": "Nammo",
@@ -427,7 +427,7 @@
    }
   ],
   "son": "2026-12-25",
-  "sayi_30g": 5
+  "sayi_30g": 4
  },
  "elbit": {
   "ad": "Elbit",
@@ -520,7 +520,7 @@
    }
   ],
   "son": "2026-12-22",
-  "sayi_30g": 11
+  "sayi_30g": 10
  },
  "hanwha": {
   "ad": "Hanwha",
@@ -531,6 +531,10 @@
    "hava_savunma"
   ],
   "gunler": [
+   {
+    "g": "2026-12-29",
+    "u": "/reports/2026-12-29.html#g2"
+   },
    {
     "g": "2026-12-12",
     "u": "/reports/2026-12-12.html#g11"
@@ -620,8 +624,8 @@
     "u": "/reports/2026-09-14.html#g11"
    }
   ],
-  "son": "2026-12-12",
-  "sayi_30g": 3
+  "son": "2026-12-29",
+  "sayi_30g": 4
  },
  "poongsan": {
   "ad": "Poongsan",
@@ -1260,7 +1264,7 @@
    }
   ],
   "son": "2026-12-22",
-  "sayi_30g": 4
+  "sayi_30g": 3
  },
  "mbda": {
   "ad": "MBDA",
@@ -1584,7 +1588,7 @@
    }
   ],
   "son": "2026-12-22",
-  "sayi_30g": 6
+  "sayi_30g": 5
  },
  "epirus": {
   "ad": "Epirus",
@@ -2182,7 +2186,7 @@
    }
   ],
   "son": "2026-12-23",
-  "sayi_30g": 19
+  "sayi_30g": 18
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -2381,7 +2385,7 @@
    }
   ],
   "son": "2026-12-09",
-  "sayi_30g": 2
+  "sayi_30g": 1
  },
  "kalekalip": {
   "ad": "Kalekalıp",
@@ -2413,6 +2417,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-29",
+    "u": "/haberler/2026-12-29.html?q=Baykar"
+   },
    {
     "g": "2026-12-28",
     "u": "/haberler/2026-12-28.html?q=Baykar"
@@ -2590,7 +2598,7 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-28",
+  "son": "2026-12-29",
   "sayi_30g": 17
  },
  "tusas": {
@@ -2873,7 +2881,7 @@
    }
   ],
   "son": "2026-12-27",
-  "sayi_30g": 20
+  "sayi_30g": 19
  },
  "stm": {
   "ad": "STM",
