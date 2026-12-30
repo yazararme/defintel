@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "Hindistan'da bir devlet üreticisi kundağı motorlu namlulu hava savunma aracına takılacak at-unut füze için 1 Ocak'ta kapanan ilgi çağrısı açarken, ABD Ordusu'nun M-SHORAD Increment 4 tanımına ilk kez kinetik silah ibaresi girdi",
+    "summary": "Günün birinci ekseni namlulu hava savunmanın bir alıcı belgesinde korunması: Hindistan'da devlet sermayeli AVNL, Kundağı Motorlu Hava Savunma Top-Füze Sistemi programı için at-unut yer-hava füzesi arayan ilgi çağrısını 1 Ocak 2027'de kapatıyor; ikinci eksen ABD Ordusu'nun M-SHORAD Increment 4 tanımına ilk kez kinetik ve kinetik olmayan silahlar ile elektronik harp ibaresinin girmesi, fakat hâlâ hiçbir kalibre ya da namlulu kalem adlandırılmaması. Yan eksenlerde Hintli bir özel üretici dört keskin nişancı kalibresinde mühimmat tanıtıp kapasitesini 2027'de 80 milyondan 220 milyon fişeğe çıkarmayı planladığını açıkladı, Letonya Sınır Muhafızları dron ve karşı-dron için 36 ayda 40,4 milyon euro ayırdı ve ABD Ordusu 800 küçük taarruz dronunu adedi azami 3.000 dolardan sipariş etti.",
+    "lead": "Hindistan'da bir devlet üreticisi kundağı motorlu hava savunma top-füze aracı için at-unut yer-hava füzesi arayan ilgi…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "Hava Savunma",
+      "C-UAS",
+      "TOLGA",
+      "Mühimmat",
+      "Hafif Silah",
+      "Deniz Sistemleri",
+      "Güney Asya",
+      "ABD"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "AVNL'nin namlulu hava savunma aracına at-unut füze arayışı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "M-SHORAD Increment 4 tanımına kinetik silah ibaresinin girmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Hughes Precision'ın dört kalibreli keskin nişancı mühimmatı",
+        "home": "rakip"
+      },
+      {
+        "id": "G4",
+        "label": "Letonya Sınır Muhafızları'nın karşı-dron ödeneği",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "800 taarruz dronunda adet başına 3.000 dolarlık tavan",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "BHEL'in yerli SRGM deneyi",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "Finlandiya kıyı topçusunun 155 mm'e geçmesi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-30.html"
+  },
+  {
     "date": "2026-12-29",
     "title": "ABD'nin jet tahrikli dronlara karşı 300 bin dolarlık önleyici yarışması tehdidin ağırlık, hız ve irtifa zarfını ilk kez bir şartnameye yazarken, Güney Kore atış başına 1,5 dolar savıyla tanıtılan lazer hava savunma silahında 124 milyon dolarlık ikinci üretim siparişi verdi",
     "summary": "Günün birinci ekseni, sekiz haftadır izlenen jet tahrikli tehdit dosyasının ilk kez bir alıcı şartnamesine geçmesi: ABD Savunma İnovasyon Birimi'nin PROJ00723 çağrısı Grup 3 jet dronları 56-1.320 libre ağırlık, 500-600 km/sa hız ve 600-30.000 fit irtifa zarfıyla tanımlıyor, 300 bin dolara kadar ödül veriyor, başvuruları 22 Ocak'ta kapatıyor, Nisan 2027'de gösterim yapıyor ve en iyilere 2.500 adede kadar mühimmat ile ayda 100 adetlik üretim hızı şartı koyuyor — adı anılan fırlatıcıların tamamı füze ve roket esaslıdır, namlulu ya da mermili hiçbir katman ile angajman başına maliyet eşiği yoktur. İkinci eksen maliyet savının lazere yazılması: Güney Kore DAPA, Hanwha Systems ile Cheongwang lazer hava savunma silahında yaklaşık 124 milyon dolarlık (165,3 milyar won) ikinci üretim sözleşmesi imzaladı, teslimler 2029 sonuna kadar tamamlanacak ve firma atış başına maliyeti yaklaşık 1,5 dolar olarak veriyor; adet ve birim fiyat açıklanmadı. Üçüncü eksen mevcut mermiyi ucuza güdümleme arayışının üst üste üçüncü güne taşınması: Hindistan Kara Kuvvetleri 155 mm menzilini 100 km'nin ötesine taşımayı hedeflerken yerli sanayiye dağıttığı sorun tanımında, seri üretilebilir ucuz güdüm takımlarıyla hata yarıçapını uzun menzilde 150-250 metreden 30 metrenin altına indirmeyi ve mühimmat sarfını yüzde 70'ten fazla azaltmayı istiyor. Rostec, Malva ve Giatsint-K tekerlekli obüslerin menzili uzatılmış yeni bir güdümlü mermiyle donatıldığını açıkladı (rakamsız). Arnavutluk ABD ile iki M142 HIMARS ve 12 kapsülde 72 GMLRS roketini kapsayan anlaşmayı imzaladı, Estonya ise 60 adetlik 155 mm kundağı motorlu obüs alımını tamamladı.",
