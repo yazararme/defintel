@@ -528,7 +528,7 @@
    }
   ],
   "son": "2026-12-30",
-  "sayi_30g": 11
+  "sayi_30g": 10
  },
  "hanwha": {
   "ad": "Hanwha",
@@ -1493,7 +1493,7 @@
    }
   ],
   "son": "2026-12-08",
-  "sayi_30g": 2
+  "sayi_30g": 1
  },
  "anduril": {
   "ad": "Anduril",
@@ -1646,7 +1646,7 @@
    }
   ],
   "son": "2026-12-01",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "weibel": {
   "ad": "Weibel",
@@ -1696,7 +1696,7 @@
    }
   ],
   "son": "2026-12-01",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "tata": {
   "ad": "Tata Advanced Systems",
@@ -1904,6 +1904,10 @@
    "hava_savunma"
   ],
   "gunler": [
+   {
+    "g": "2026-12-31",
+    "u": "/haberler/2026-12-31.html?q=Aselsan"
+   },
    {
     "g": "2026-12-30",
     "u": "/haberler/2026-12-30.html?q=Aselsan"
@@ -2201,7 +2205,7 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-12-30",
+  "son": "2026-12-31",
   "sayi_30g": 18
  },
  "roketsan": {
@@ -2434,6 +2438,10 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-31",
+    "u": "/haberler/2026-12-31.html?q=Baykar"
+   },
+   {
     "g": "2026-12-29",
     "u": "/haberler/2026-12-29.html?q=Baykar"
    },
@@ -2614,7 +2622,7 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-29",
+  "son": "2026-12-31",
   "sayi_30g": 16
  },
  "tusas": {
@@ -2699,6 +2707,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2026-12-31",
+    "u": "/haberler/2026-12-31.html?q=Havelsan"
+   },
    {
     "g": "2026-12-30",
     "u": "/haberler/2026-12-30.html?q=Havelsan"
@@ -2900,7 +2912,7 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-30",
+  "son": "2026-12-31",
   "sayi_30g": 19
  },
  "stm": {
@@ -3022,7 +3034,7 @@
    }
   ],
   "son": "2026-12-19",
-  "sayi_30g": 8
+  "sayi_30g": 7
  },
  "asfat": {
   "ad": "ASFAT",
@@ -3059,7 +3071,7 @@
    }
   ],
   "son": "2026-12-20",
-  "sayi_30g": 2
+  "sayi_30g": 1
  },
  "fnss": {
   "ad": "FNSS",
@@ -3161,7 +3173,7 @@
    }
   ],
   "son": "2026-12-01",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "bmc": {
   "ad": "BMC",
@@ -3215,11 +3227,15 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-31",
+    "u": "/haberler/2026-12-31.html?q=Meteksan"
+   },
+   {
     "g": "2026-12-12",
     "u": "/haberler/2026-12-12.html?q=Meteksan"
    }
   ],
-  "son": "2026-12-12",
-  "sayi_30g": 1
+  "son": "2026-12-31",
+  "sayi_30g": 2
  }
 }

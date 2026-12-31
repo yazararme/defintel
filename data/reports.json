@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "Hindistan 40 mm L/70 toplarını tasfiye etmek yerine 12 topun karşı-dron tespit kabiliyetini yükseltmeye çıkarken, ABD'nin jet dron önleyici yarışmasında efektör tarifi füzeyle sınırlı kaldı ve adedi yaklaşık 2.000 dolarlık bir önleyici dron ABD Özel Harekât Komutanlığı ile Deniz Piyadeleri'ne sevk edilmeye başlandı",
+    "summary": "Günün birinci ekseni namlulu katmanın bir alıcıda tasfiye değil yükseltme konusu olması: Hindistan Askerî İşler Dairesi, Udhampur'daki 12 adet 40 mm L/70 topunun karşı-dron tespit kabiliyetini AESA radar ve Akashteer entegrasyonuyla yükseltmek için ihale açtı, teklifler 24 Aralık'ta kapandı ve hiçbir mühimmat kalemi anılmadı. İkinci eksen efektör tanımının füzede kalması: ABD'nin Gauntlet-1 yarışmasında soğuk fırlatma, TRL 7, ayda 100 adet üretim esaslı fiyatlama ve malî 2027-2028'de 2.500 füzeye kadar opsiyon şartları yazıldı, tek kalibre atfı mevcut bir fırlatıcı olarak anılan 70 mm APKWS II'dir. Üçüncü eksen ucuz angajman savının yine dron katmanına yazılması: adedi yaklaşık 2.000 dolar olarak aktarılan Neros Bandit önleyici dronu SOCOM ile Deniz Piyadeleri'ne sevk edilmeye başlandı, kıyas 15.000 dolardan alınan yaklaşık 13.000 MEROPS önleyicisidir. Yan eksenlerde Finlandiya yaklaşık 80 milyon euroluk dron tespit radarını efektörsüz ayrı bir kalem olarak alıyor, Ukrayna AB kredisinin 2027 diliminden 1 milyar euroyu hava savunma, füze-mühimmat ve dronlara ayırdı (2026 diliminde topçunun payı yüzde 4), Hintli bir özel üretici 374,84 crore rupilik karşı tedbir siparişi aldı ve Türkiye'den S-400'lerin çıkışı teyit edildi.",
+    "lead": "Bir alıcı 12 adet 40 mm L/70 topunun karşı-dron tespit kabiliyetini yükseltmek için ihale açtı; geçici teminat 3,84 cro…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "TOLGA",
+      "İhale",
+      "Güney Asya",
+      "ABD"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Hindistan'ın 40 mm L/70 karşı-dron tespit yükseltmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Gauntlet-1 ve M-SHORAD Increment 4'ün efektör tarifi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Neros Bandit önleyici dronunun sevki",
+        "home": "rakip"
+      },
+      {
+        "id": "G4",
+        "label": "Finlandiya'nın dron tespit radarı alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Ukrayna'nın 1 milyar euroluk EDIP tahsisi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Premier Explosives'in karşı tedbir siparişi",
+        "home": "rakip"
+      },
+      {
+        "id": "G7",
+        "label": "Türkiye'den S-400'lerin çıkışı",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2026-12-31.html"
+  },
+  {
     "date": "2026-12-30",
     "title": "Hindistan'da bir devlet üreticisi kundağı motorlu namlulu hava savunma aracına takılacak at-unut füze için 1 Ocak'ta kapanan ilgi çağrısı açarken, ABD Ordusu'nun M-SHORAD Increment 4 tanımına ilk kez kinetik silah ibaresi girdi",
     "summary": "Günün birinci ekseni namlulu hava savunmanın bir alıcı belgesinde korunması: Hindistan'da devlet sermayeli AVNL, Kundağı Motorlu Hava Savunma Top-Füze Sistemi programı için at-unut yer-hava füzesi arayan ilgi çağrısını 1 Ocak 2027'de kapatıyor; ikinci eksen ABD Ordusu'nun M-SHORAD Increment 4 tanımına ilk kez kinetik ve kinetik olmayan silahlar ile elektronik harp ibaresinin girmesi, fakat hâlâ hiçbir kalibre ya da namlulu kalem adlandırılmaması. Yan eksenlerde Hintli bir özel üretici dört keskin nişancı kalibresinde mühimmat tanıtıp kapasitesini 2027'de 80 milyondan 220 milyon fişeğe çıkarmayı planladığını açıkladı, Letonya Sınır Muhafızları dron ve karşı-dron için 36 ayda 40,4 milyon euro ayırdı ve ABD Ordusu 800 küçük taarruz dronunu adedi azami 3.000 dolardan sipariş etti.",
