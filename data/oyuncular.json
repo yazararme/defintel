@@ -2631,6 +2631,10 @@
   "segmentler": [],
   "gunler": [
    {
+    "g": "2026-12-31",
+    "u": "/haberler/2026-12-31.html?q=TUSA%C5%9E"
+   },
+   {
     "g": "2026-12-27",
     "u": "/haberler/2026-12-27.html?q=TUSA%C5%9E"
    },
@@ -2699,8 +2703,8 @@
     "u": "/haberler/2026-10-14.html?q=TUSA%C5%9E"
    }
   ],
-  "son": "2026-12-27",
-  "sayi_30g": 7
+  "son": "2026-12-31",
+  "sayi_30g": 8
  },
  "havelsan": {
   "ad": "Havelsan",
