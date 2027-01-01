@@ -1,5 +1,71 @@
 [
   {
+    "date": "2027-01-01",
+    "title": "Namlulu hava savunma aynı gün iki zıt kayıt aldı: bir rakip 30 mm'lik kuleyi ilk kez hava hedeflerine karşı atışa tabi tutarken, bir başka rakibin 35 mm modernizasyonu kabul deneylerinden ikinci kez kalıp 8,7 milyon euroluk ilk cezayla 1,5 yıl gecikmeye düştü",
+    "summary": "Günün birinci ekseni, sekiz haftadır izlenen namlulu katman dosyasında beklenen göstergenin ilk kez gerçekleşmesi: Moog, 30 mm XM914 topu ile 12,7 ve 7,62 mm makineli tüfek taşıyan hafif kulesini Aralık'ta hava ve kara hedeflerine karşı ilk canlı atışa tabi tuttu ve sistemi M-SHORAD Increment 4 ile Birlik-Ortak karşı-dron kalemlerine aday olarak künyeledi; sözleşme yok. İkinci eksen aynı katmanın ters yüzü: Romanya'nın 330 milyon euroluk 35 mm GDF-003 modernizasyonunda 24 atış birimi kabul deneylerinden 2026'da iki kez kalınca 8 Kasım tarihli ilk ceza faturası 8,7 milyon euro olarak kesildi, ilk iki sistemin teslimi 30 Haziran 2027'ye, sonraki ikisi 15 Ağustos 2027'ye kaydı ve yüklenici aradaki boşluk için bir Skynex birimini ödünç verecek. Üçüncü eksen Avrupa'nın en büyük roket mühimmatı talebinin üçüncü ülkeye gitmesi: Almanya, EuroPULS için İsrail yapımı EXTRA roketlerini 4,9 milyar dolarlık devletten devlete anlaşmayla alıyor, ilk teslimler 2027'de, Diehl öncülüğünde Alman üretimi 2029'da başlıyor. Yan eksenlerde ABD Ordusu barut tesisinin işletmesi için 22 Aralık'ta 150 milyon dolara kadar köprü sözleşmesi verdi, Hindistan'da bir devlet üreticisi 81 mm'nin yerine araç üstü 120 mm havan için özel sektöre ilgi çağrısı açtı, Litvanya 2027-2029 için yaklaşık 200 milyon euroluk savunma sanayii yatırım yapısını onayladı, Hindistan'da beş firma yılda 5.400 tonluk NdFeB mıknatıs kapasitesi için niyet mektubu aldı ve Leonardo ile Thales Italia Pakistan şube ofislerini kapatıyor.",
+    "lead": "Bir rakip, 30 mm top ile 12,7 ve 7,62 mm makineli tüfek taşıyan 950 librenin altındaki hava savunma kulesini Aralık'ta…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Hava Savunma",
+      "Mühimmat",
+      "Barut ve Patlayıcı",
+      "Topçu",
+      "TOLGA",
+      "ABD",
+      "Balkanlar"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "Moog MR SLED'in ilk canlı atışı",
+        "home": "rakip"
+      },
+      {
+        "id": "G2",
+        "label": "Romanya 35 mm modernizasyonunda ikinci kabul başarısızlığı ve ceza",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Almanya'nın EuroPULS için EXTRA roket alımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Radford barut tesisinde 150 milyon dolarlık köprü sözleşmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "AWEIL'in araç üstü 120 mm havan ilgi çağrısı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Litvanya'nın savunma sanayii yatırım yapısı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Hindistan'ın NdFeB mıknatıs niyet mektupları",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Leonardo ve Thales Italia'nın Pakistan ofislerini kapatması",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Türkiye'nin S-400 sonrası yaptırımların kaldırılması talebi",
+        "home": "izleme"
+      }
+    ],
+    "path": "reports/2027-01-01.html"
+  },
+  {
     "date": "2026-12-31",
     "title": "Hindistan 40 mm L/70 toplarını tasfiye etmek yerine 12 topun karşı-dron tespit kabiliyetini yükseltmeye çıkarken, ABD'nin jet dron önleyici yarışmasında efektör tarifi füzeyle sınırlı kaldı ve adedi yaklaşık 2.000 dolarlık bir önleyici dron ABD Özel Harekât Komutanlığı ile Deniz Piyadeleri'ne sevk edilmeye başlandı",
     "summary": "Günün birinci ekseni namlulu katmanın bir alıcıda tasfiye değil yükseltme konusu olması: Hindistan Askerî İşler Dairesi, Udhampur'daki 12 adet 40 mm L/70 topunun karşı-dron tespit kabiliyetini AESA radar ve Akashteer entegrasyonuyla yükseltmek için ihale açtı, teklifler 24 Aralık'ta kapandı ve hiçbir mühimmat kalemi anılmadı. İkinci eksen efektör tanımının füzede kalması: ABD'nin Gauntlet-1 yarışmasında soğuk fırlatma, TRL 7, ayda 100 adet üretim esaslı fiyatlama ve malî 2027-2028'de 2.500 füzeye kadar opsiyon şartları yazıldı, tek kalibre atfı mevcut bir fırlatıcı olarak anılan 70 mm APKWS II'dir. Üçüncü eksen ucuz angajman savının yine dron katmanına yazılması: adedi yaklaşık 2.000 dolar olarak aktarılan Neros Bandit önleyici dronu SOCOM ile Deniz Piyadeleri'ne sevk edilmeye başlandı, kıyas 15.000 dolardan alınan yaklaşık 13.000 MEROPS önleyicisidir. Yan eksenlerde Finlandiya yaklaşık 80 milyon euroluk dron tespit radarını efektörsüz ayrı bir kalem olarak alıyor, Ukrayna AB kredisinin 2027 diliminden 1 milyar euroyu hava savunma, füze-mühimmat ve dronlara ayırdı (2026 diliminde topçunun payı yüzde 4), Hintli bir özel üretici 374,84 crore rupilik karşı tedbir siparişi aldı ve Türkiye'den S-400'lerin çıkışı teyit edildi.",

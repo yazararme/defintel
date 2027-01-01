@@ -9,6 +9,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-01",
+    "u": "/reports/2027-01-01.html#g2"
+   },
+   {
     "g": "2026-12-27",
     "u": "/reports/2026-12-27.html#g7"
    },
@@ -189,8 +193,8 @@
     "u": "/reports/2026-09-14.html#g7"
    }
   ],
-  "son": "2026-12-27",
-  "sayi_30g": 11
+  "son": "2027-01-01",
+  "sayi_30g": 12
  },
  "nammo": {
   "ad": "Nammo",
@@ -318,6 +322,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-01",
+    "u": "/reports/2027-01-01.html#g4"
+   },
+   {
     "g": "2026-12-25",
     "u": "/reports/2026-12-25.html#g4"
    },
@@ -430,8 +438,8 @@
     "u": "/reports/2026-09-19.html#g3"
    }
   ],
-  "son": "2026-12-25",
-  "sayi_30g": 4
+  "son": "2027-01-01",
+  "sayi_30g": 5
  },
  "elbit": {
   "ad": "Elbit",
@@ -442,6 +450,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/reports/2027-01-01.html#g3"
+   },
    {
     "g": "2026-12-30",
     "u": "/reports/2026-12-30.html#g7"
@@ -527,8 +539,8 @@
     "u": "/reports/2026-10-01.html#g11"
    }
   ],
-  "son": "2026-12-30",
-  "sayi_30g": 10
+  "son": "2027-01-01",
+  "sayi_30g": 11
  },
  "hanwha": {
   "ad": "Hanwha",
@@ -928,6 +940,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-01",
+    "u": "/reports/2027-01-01.html#g3"
+   },
+   {
     "g": "2026-12-23",
     "u": "/reports/2026-12-23.html#g1"
    },
@@ -972,8 +988,8 @@
     "u": "/reports/2026-10-03.html#g12"
    }
   ],
-  "son": "2026-12-23",
-  "sayi_30g": 9
+  "son": "2027-01-01",
+  "sayi_30g": 10
  },
  "junghans": {
   "ad": "Junghans",
@@ -993,6 +1009,10 @@
    "topcu"
   ],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/reports/2027-01-01.html#g8"
+   },
    {
     "g": "2026-12-25",
     "u": "/reports/2026-12-25.html#g8"
@@ -1070,8 +1090,8 @@
     "u": "/reports/2026-09-20.html#g7"
    }
   ],
-  "son": "2026-12-25",
-  "sayi_30g": 6
+  "son": "2027-01-01",
+  "sayi_30g": 7
  },
  "kongsberg": {
   "ad": "Kongsberg",
@@ -1229,7 +1249,7 @@
    }
   ],
   "son": "2026-12-10",
-  "sayi_30g": 2
+  "sayi_30g": 1
  },
  "saab": {
   "ad": "Saab",
@@ -1322,6 +1342,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-01",
+    "u": "/reports/2027-01-01.html#g8"
+   },
+   {
     "g": "2026-12-27",
     "u": "/reports/2026-12-27.html#g5"
    },
@@ -1390,8 +1414,8 @@
     "u": "/reports/2026-10-03.html#g10"
    }
   ],
-  "son": "2026-12-27",
-  "sayi_30g": 4
+  "son": "2027-01-01",
+  "sayi_30g": 5
  },
  "rafael": {
   "ad": "Rafael",
@@ -1462,7 +1486,7 @@
    }
   ],
   "son": "2026-12-02",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "hensoldt": {
   "ad": "Hensoldt",
@@ -2206,7 +2230,7 @@
    }
   ],
   "son": "2026-12-31",
-  "sayi_30g": 18
+  "sayi_30g": 17
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -2329,7 +2353,7 @@
    }
   ],
   "son": "2026-12-24",
-  "sayi_30g": 9
+  "sayi_30g": 8
  },
  "repkon": {
   "ad": "Repkon",
@@ -2437,6 +2461,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/haberler/2027-01-01.html?q=Baykar"
+   },
    {
     "g": "2026-12-31",
     "u": "/haberler/2026-12-31.html?q=Baykar"
@@ -2622,7 +2650,7 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2026-12-31",
+  "son": "2027-01-01",
   "sayi_30g": 16
  },
  "tusas": {
@@ -2630,6 +2658,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/haberler/2027-01-01.html?q=TUSA%C5%9E"
+   },
    {
     "g": "2026-12-31",
     "u": "/haberler/2026-12-31.html?q=TUSA%C5%9E"
@@ -2703,14 +2735,18 @@
     "u": "/haberler/2026-10-14.html?q=TUSA%C5%9E"
    }
   ],
-  "son": "2026-12-31",
-  "sayi_30g": 8
+  "son": "2027-01-01",
+  "sayi_30g": 9
  },
  "havelsan": {
   "ad": "Havelsan",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/haberler/2027-01-01.html?q=Havelsan"
+   },
    {
     "g": "2026-12-31",
     "u": "/haberler/2026-12-31.html?q=Havelsan"
@@ -2916,7 +2952,7 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2026-12-31",
+  "son": "2027-01-01",
   "sayi_30g": 19
  },
  "stm": {
