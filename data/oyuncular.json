@@ -1929,6 +1929,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-01",
+    "u": "/haberler/2027-01-01.html?q=Aselsan"
+   },
+   {
     "g": "2026-12-31",
     "u": "/haberler/2026-12-31.html?q=Aselsan"
    },
@@ -2229,8 +2233,8 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2026-12-31",
-  "sayi_30g": 17
+  "son": "2027-01-01",
+  "sayi_30g": 18
  },
  "roketsan": {
   "ad": "Roketsan",
@@ -2239,6 +2243,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/haberler/2027-01-01.html?q=Roketsan"
+   },
    {
     "g": "2026-12-24",
     "u": "/haberler/2026-12-24.html?q=Roketsan"
@@ -2352,8 +2360,8 @@
     "u": "/haberler/2026-09-23.html?q=Roketsan"
    }
   ],
-  "son": "2026-12-24",
-  "sayi_30g": 8
+  "son": "2027-01-01",
+  "sayi_30g": 9
  },
  "repkon": {
   "ad": "Repkon",
@@ -2372,6 +2380,10 @@
    "hafif_silah"
   ],
   "gunler": [
+   {
+    "g": "2027-01-01",
+    "u": "/haberler/2027-01-01.html?q=Sars%C4%B1lmaz"
+   },
    {
     "g": "2026-11-18",
     "u": "/haberler/2026-11-18.html?q=Sars%C4%B1lmaz"
@@ -2401,8 +2413,8 @@
     "u": "/reports/2026-10-05.html#g13"
    }
   ],
-  "son": "2026-11-18",
-  "sayi_30g": 0
+  "son": "2027-01-01",
+  "sayi_30g": 1
  },
  "canik": {
   "ad": "Canik",
