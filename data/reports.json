@@ -1,5 +1,76 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "Sekiz haftadır mermi tipi yazılmayan namlulu karşı-dron katmanının mühimmatı ilk kez adıyla kayda geçti: 30x113 mm XM1223 programlanabilir yakınlık-havada infilak mermisi, nitelendirme ve üretim safhası 4 Aralık'ta bir rakibe verilmiş hâlde, MR SLED atış kaydının XM914 topuna bağlandı",
+    "summary": "Günün birinci ekseni sekiz haftadır açık duran boşluğun kapanması: 1 Ocak tarihli bir yayın, 1 Ocak raporunda mermi tipi ve fünyesi açıklanmamış olarak kayda geçen namlulu karşı-dron atışındaki XM914 30 mm topunu 30x113 mm XM1223 Çok Modlu Yakınlık Havada İnfilak (MMPA) mermisine bağladı; merminin fünyesi programlanabilir, çok modlu ve dron hedeflerinde isabet esaslı eski mühimmata göre imha olasılığını artıran bir fünye sensörü taşıyor, nitelendirme ve üretim safhası 4 Aralık 2026'da GD-OTS ile L3Harris Fuzing ortaklığına verildi ve bedel, adet ile takvim açıklanmadı. İkinci eksen orta menzilde beş sistemli bir Latin Amerika yarışması: Brezilya Kara Kuvvetleri'nin üç bataryalık ve sekiz fırlatıcılık orta menzil hava savunma alımına IRIS-T SLM, Barak MX, EMADS, SPYDER-MR ve HİSAR-O+ teklif verdi, teklifler 23 Ekim 2026'da kapandı ve seçim ile imza 2027'nin ilk yarısına bekleniyor; şartnamede namlulu katman yok. Üçüncü eksen bir hedef pazarda namlulu donanımın nihayet yazılması: Malezya'nın üç Tunku sınıfı korvetinin 76 mm ana top, 30 mm ikincil top, 16 hücreye kadar K-SAAM ve sekiz Atmaca ile donatıldığı ve teslimlerin Ekim-Aralık 2027'ye planlandığı bildirildi; mühimmat kalemi yine açılmadı. Yan eksenlerde Avrupa'nın 2027 topçu mühimmatı kapasitesi yaklaşık 2-2,5 milyon mermi olarak toplandı ve ASAP fonunun dörtte üçünün patlayıcı ile baruda gittiği yazıldı, Ukrayna 2026'da dron sözleşmelerini 2,3 kat, önleyici dronları beş kat artırdı, Hindistan 300 ilave 155 mm/45 çekili obüs için sözleşme görüşmelerini Mart 2027 öncesine hedefliyor ve Tayvan 20-50 km yarıçapta çarpma esaslı önleyici dronlarını ilk kez sergiledi.",
+    "lead": "Namlulu karşı-dron katmanının mermisi ilk kez adıyla kayda geçti: 30x113 mm XM1223 programlanabilir havada infilak merm…",
+    "alarm": false,
+    "alarm_title": "",
+    "tags": [
+      "C-UAS",
+      "Mühimmat",
+      "Topçu",
+      "Barut ve Patlayıcı",
+      "Hava Savunma",
+      "Deniz Sistemleri",
+      "Malezya",
+      "ABD"
+    ],
+    "developments": [
+      {
+        "id": "G1",
+        "label": "XM1223 30x113 mm havada infilak mermisinin namlulu karşı-dron katmanına bağlanması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G2",
+        "label": "Brezilya orta menzil hava savunma yarışması",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G3",
+        "label": "Tunku sınıfı korvetlerin namlulu ve füze donanımı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G4",
+        "label": "Avrupa'nın 2027 topçu mühimmatı kapasitesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G5",
+        "label": "Ukrayna'nın 2026 dron sözleşme artışı",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G6",
+        "label": "Hindistan'ın 300 ilave Dhanush 155 mm obüsü",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G7",
+        "label": "Tayvan'ın önleyici dronlarının sergilenmesi",
+        "home": "gelismeler"
+      },
+      {
+        "id": "G8",
+        "label": "Hanwha'nın Pine Bluff barut ve sevk barutu kampüsü",
+        "home": "rakip"
+      },
+      {
+        "id": "G9",
+        "label": "Aselsan'ın 30 milyar doları aşan sipariş birikimi",
+        "home": "rakip"
+      },
+      {
+        "id": "G10",
+        "label": "Apollyon Dynamics'in kamikaze insansız deniz aracı",
+        "home": "rakip"
+      }
+    ],
+    "path": "reports/2027-01-02.html"
+  },
+  {
     "date": "2027-01-01",
     "title": "Namlulu hava savunma aynı gün iki zıt kayıt aldı: bir rakip 30 mm'lik kuleyi ilk kez hava hedeflerine karşı atışa tabi tutarken, bir başka rakibin 35 mm modernizasyonu kabul deneylerinden ikinci kez kalıp 8,7 milyon euroluk ilk cezayla 1,5 yıl gecikmeye düştü",
     "summary": "Günün birinci ekseni, sekiz haftadır izlenen namlulu katman dosyasında beklenen göstergenin ilk kez gerçekleşmesi: Moog, 30 mm XM914 topu ile 12,7 ve 7,62 mm makineli tüfek taşıyan hafif kulesini Aralık'ta hava ve kara hedeflerine karşı ilk canlı atışa tabi tuttu ve sistemi M-SHORAD Increment 4 ile Birlik-Ortak karşı-dron kalemlerine aday olarak künyeledi; sözleşme yok. İkinci eksen aynı katmanın ters yüzü: Romanya'nın 330 milyon euroluk 35 mm GDF-003 modernizasyonunda 24 atış birimi kabul deneylerinden 2026'da iki kez kalınca 8 Kasım tarihli ilk ceza faturası 8,7 milyon euro olarak kesildi, ilk iki sistemin teslimi 30 Haziran 2027'ye, sonraki ikisi 15 Ağustos 2027'ye kaydı ve yüklenici aradaki boşluk için bir Skynex birimini ödünç verecek. Üçüncü eksen Avrupa'nın en büyük roket mühimmatı talebinin üçüncü ülkeye gitmesi: Almanya, EuroPULS için İsrail yapımı EXTRA roketlerini 4,9 milyar dolarlık devletten devlete anlaşmayla alıyor, ilk teslimler 2027'de, Diehl öncülüğünde Alman üretimi 2029'da başlıyor. Yan eksenlerde ABD Ordusu barut tesisinin işletmesi için 22 Aralık'ta 150 milyon dolara kadar köprü sözleşmesi verdi, Hindistan'da bir devlet üreticisi 81 mm'nin yerine araç üstü 120 mm havan için özel sektöre ilgi çağrısı açtı, Litvanya 2027-2029 için yaklaşık 200 milyon euroluk savunma sanayii yatırım yapısını onayladı, Hindistan'da beş firma yılda 5.400 tonluk NdFeB mıknatıs kapasitesi için niyet mektubu aldı ve Leonardo ile Thales Italia Pakistan şube ofislerini kapatıyor.",

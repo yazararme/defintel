@@ -9,6 +9,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-02",
+    "u": "/reports/2027-01-02.html#g4"
+   },
+   {
     "g": "2027-01-01",
     "u": "/reports/2027-01-01.html#g2"
    },
@@ -193,8 +197,8 @@
     "u": "/reports/2026-09-14.html#g7"
    }
   ],
-  "son": "2027-01-01",
-  "sayi_30g": 12
+  "son": "2027-01-02",
+  "sayi_30g": 13
  },
  "nammo": {
   "ad": "Nammo",
@@ -540,7 +544,7 @@
    }
   ],
   "son": "2027-01-01",
-  "sayi_30g": 11
+  "sayi_30g": 10
  },
  "hanwha": {
   "ad": "Hanwha",
@@ -551,6 +555,10 @@
    "hava_savunma"
   ],
   "gunler": [
+   {
+    "g": "2027-01-02",
+    "u": "/reports/2027-01-02.html#g8"
+   },
    {
     "g": "2026-12-29",
     "u": "/reports/2026-12-29.html#g2"
@@ -644,8 +652,8 @@
     "u": "/reports/2026-09-14.html#g11"
    }
   ],
-  "son": "2026-12-29",
-  "sayi_30g": 4
+  "son": "2027-01-02",
+  "sayi_30g": 5
  },
  "poongsan": {
   "ad": "Poongsan",
@@ -696,6 +704,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-02",
+    "u": "/reports/2027-01-02.html#g1"
+   },
+   {
     "g": "2026-12-08",
     "u": "/reports/2026-12-08.html#g1"
    },
@@ -708,8 +720,8 @@
     "u": "/reports/2026-11-12.html#g8"
    }
   ],
-  "son": "2026-12-08",
-  "sayi_30g": 1
+  "son": "2027-01-02",
+  "sayi_30g": 2
  },
  "csg": {
   "ad": "CSG",
@@ -772,6 +784,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-02",
+    "u": "/reports/2027-01-02.html#g4"
+   },
+   {
     "g": "2026-12-19",
     "u": "/reports/2026-12-19.html#g9"
    },
@@ -812,8 +828,8 @@
     "u": "/reports/2026-09-21.html#g5"
    }
   ],
-  "son": "2026-12-19",
-  "sayi_30g": 4
+  "son": "2027-01-02",
+  "sayi_30g": 5
  },
  "munitions-india": {
   "ad": "Munitions India",
@@ -1091,7 +1107,7 @@
    }
   ],
   "son": "2027-01-01",
-  "sayi_30g": 7
+  "sayi_30g": 6
  },
  "kongsberg": {
   "ad": "Kongsberg",
@@ -1174,7 +1190,7 @@
    }
   ],
   "son": "2026-12-03",
-  "sayi_30g": 1
+  "sayi_30g": 0
  },
  "northrop-grumman": {
   "ad": "Northrop Grumman",
@@ -1929,6 +1945,10 @@
   ],
   "gunler": [
    {
+    "g": "2027-01-02",
+    "u": "/reports/2027-01-02.html#g9"
+   },
+   {
     "g": "2027-01-01",
     "u": "/haberler/2027-01-01.html?q=Aselsan"
    },
@@ -2233,7 +2253,7 @@
     "u": "/reports/2026-09-14.html#g10"
    }
   ],
-  "son": "2027-01-01",
+  "son": "2027-01-02",
   "sayi_30g": 18
  },
  "roketsan": {
@@ -2243,6 +2263,10 @@
    "roket_bomba"
   ],
   "gunler": [
+   {
+    "g": "2027-01-02",
+    "u": "/haberler/2027-01-02.html?q=Roketsan"
+   },
    {
     "g": "2027-01-01",
     "u": "/haberler/2027-01-01.html?q=Roketsan"
@@ -2360,8 +2384,8 @@
     "u": "/haberler/2026-09-23.html?q=Roketsan"
    }
   ],
-  "son": "2027-01-01",
-  "sayi_30g": 9
+  "son": "2027-01-02",
+  "sayi_30g": 10
  },
  "repkon": {
   "ad": "Repkon",
@@ -2380,6 +2404,10 @@
    "hafif_silah"
   ],
   "gunler": [
+   {
+    "g": "2027-01-02",
+    "u": "/haberler/2027-01-02.html?q=Sars%C4%B1lmaz"
+   },
    {
     "g": "2027-01-01",
     "u": "/haberler/2027-01-01.html?q=Sars%C4%B1lmaz"
@@ -2413,8 +2441,8 @@
     "u": "/reports/2026-10-05.html#g13"
    }
   ],
-  "son": "2027-01-01",
-  "sayi_30g": 1
+  "son": "2027-01-02",
+  "sayi_30g": 2
  },
  "canik": {
   "ad": "Canik",
@@ -2473,6 +2501,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2027-01-02",
+    "u": "/haberler/2027-01-02.html?q=Baykar"
+   },
    {
     "g": "2027-01-01",
     "u": "/haberler/2027-01-01.html?q=Baykar"
@@ -2662,7 +2694,7 @@
     "u": "/haberler/2026-09-22.html?q=Baykar"
    }
   ],
-  "son": "2027-01-01",
+  "son": "2027-01-02",
   "sayi_30g": 16
  },
  "tusas": {
@@ -2670,6 +2702,10 @@
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2027-01-02",
+    "u": "/haberler/2027-01-02.html?q=TUSA%C5%9E"
+   },
    {
     "g": "2027-01-01",
     "u": "/haberler/2027-01-01.html?q=TUSA%C5%9E"
@@ -2747,14 +2783,18 @@
     "u": "/haberler/2026-10-14.html?q=TUSA%C5%9E"
    }
   ],
-  "son": "2027-01-01",
-  "sayi_30g": 9
+  "son": "2027-01-02",
+  "sayi_30g": 10
  },
  "havelsan": {
   "ad": "Havelsan",
   "rol": "emsal",
   "segmentler": [],
   "gunler": [
+   {
+    "g": "2027-01-02",
+    "u": "/haberler/2027-01-02.html?q=Havelsan"
+   },
    {
     "g": "2027-01-01",
     "u": "/haberler/2027-01-01.html?q=Havelsan"
@@ -2964,7 +3004,7 @@
     "u": "/haberler/2026-09-17.html?q=Havelsan"
    }
   ],
-  "son": "2027-01-01",
+  "son": "2027-01-02",
   "sayi_30g": 19
  },
  "stm": {
